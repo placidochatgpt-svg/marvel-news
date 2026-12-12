@@ -1,6 +1,6 @@
 {
   "schema": "marvel-news-published-v1",
-  "exported_at": "2026-12-12T20:46:33+00:00",
+  "exported_at": "2026-12-12T20:48:08+00:00",
   "items": [
     {
       "id": "b46b78f79948f299",
@@ -14,7 +14,9 @@
       "category": "Film",
       "kind": "Notizia",
       "project": "Avengers: Doomsday",
-      "spoiler": false
+      "spoiler": false,
+      "image_url": "media/413c51b120ebaa492a1d65a52acf47c3713464be22c64db129b4bf50c6866297.jpg",
+      "image_credit": "Kai Cenat, foto d'archivio · RaynKal · Wikimedia Commons · CC BY 3.0"
     },
     {
       "id": "f4b4a132389409ad",
