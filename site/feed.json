@@ -1,6 +1,6 @@
 {
   "schema": "marvel-news-published-v1",
-  "exported_at": "2026-12-12T20:48:08+00:00",
+  "exported_at": "2026-12-12T21:03:24.135Z",
   "items": [
     {
       "id": "b46b78f79948f299",
@@ -14,9 +14,7 @@
       "category": "Film",
       "kind": "Notizia",
       "project": "Avengers: Doomsday",
-      "spoiler": false,
-      "image_url": "media/413c51b120ebaa492a1d65a52acf47c3713464be22c64db129b4bf50c6866297.jpg",
-      "image_credit": "Kai Cenat, foto d'archivio · RaynKal · Wikimedia Commons · CC BY 3.0"
+      "spoiler": false
     },
     {
       "id": "f4b4a132389409ad",
@@ -30,9 +28,7 @@
       "category": "Film",
       "kind": "Notizia",
       "project": "Avengers: Doomsday",
-      "spoiler": false,
-      "image_url": "media/9ddeb113fa0f599e1a38dfcee1d99363f22c2597807deba9d87c9609a048b5f5.jpg",
-      "image_credit": "Andrew Garfield nel 2023, foto d'archivio · drlovell (Flickr) · Wikimedia Commons · CC BY-SA 2.0"
+      "spoiler": false
     },
     {
       "id": "c102e3966cdd6bc7",
@@ -60,9 +56,7 @@
       "category": "Film",
       "kind": "Notizia",
       "project": "Avengers: Secret Wars",
-      "spoiler": false,
-      "image_url": "media/faf6c3db4c6adf1037e182b525034795a55766930ee7de659de1dc968d03d4b2.jpg",
-      "image_credit": "Anthony e Joe Russo by Gage Skidmore · Comic-Con 2013, foto d'archivio · Wikimedia Commons · CC BY-SA 3.0"
+      "spoiler": false
     },
     {
       "id": "af024f5d9dbb6bf1",
@@ -114,9 +108,7 @@
       "category": "Altro",
       "kind": "Ufficiale",
       "project": "Avengers: Doomsday",
-      "spoiler": false,
-      "image_url": "media/31e5a6969507f6be815a1d682e6006505110ce1a792f615e7d5db3dcee7a7830.jpg",
-      "image_credit": "Avengers Campus, Disney California Adventure (2023), foto d'archivio · FASTILY · Wikimedia Commons · CC BY-SA 4.0"
+      "spoiler": false
     },
     {
       "id": "35f5911532db2329",
@@ -130,9 +122,7 @@
       "category": "Film",
       "kind": "Notizia",
       "project": "Avengers: Doomsday",
-      "spoiler": false,
-      "image_url": "media/82a0575bf0e64c95e6f521226ff2155011e41257fb224877bc59c70d64222b09.jpg",
-      "image_credit": "Joe Russo & Anthony Russo by Gage Skidmore · Comic-Con 2019, foto d'archivio · Wikimedia Commons · CC BY-SA 3.0"
+      "spoiler": false
     },
     {
       "id": "b13a5b097ac9e5bd",
@@ -165,9 +155,7 @@
       "category": "Film",
       "kind": "Notizia",
       "project": "Avengers: Doomsday",
-      "spoiler": false,
-      "image_url": "media/819090a480e1acd137cd74721d0663008128119ed9ffb86f9d3411d545aca98d.jpg",
-      "image_credit": "Kevin Feige by Gage Skidmore · Comic-Con 2024, foto d'archivio · Wikimedia Commons · CC BY-SA 3.0"
+      "spoiler": false
     },
     {
       "id": "bc9e03724cbb19f5",
@@ -181,9 +169,7 @@
       "category": "Film",
       "kind": "Notizia",
       "project": "Avengers: Doomsday",
-      "spoiler": false,
-      "image_url": "media/043497b072f66bfa2435848f7968a26de1896348999c9f0c748c3d44c4258b4c.jpg",
-      "image_credit": "Sebastian Stan by Gage Skidmore · Comic-Con 2019, foto d'archivio · Wikimedia Commons · CC BY-SA 3.0"
+      "spoiler": false
     }
   ]
 }
