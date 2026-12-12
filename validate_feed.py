@@ -12,7 +12,7 @@ INTERNAL_SHA256={'3d201361199e0b0dcca2698e1ac2d2cfb47ac790a419ee30f3b4232e453bc2
 def internal_ref(obj):
     return any(hashlib.sha256(t.encode()).hexdigest() in INTERNAL_SHA256 for t in re.findall(r'[a-z0-9_]+',json.dumps(obj,ensure_ascii=False).casefold()))
 
-UNVERIFIED='Informazione non verificata'
+NO_LINK_SOURCE='Redazione'
 BLOCKED_HOSTS={'x.com','twitter.com','t.co','bit.ly','tinyurl.com','ow.ly','buff.ly','goo.gl','instagram.com','facebook.com','fb.watch','fb.com','tiktok.com','threads.net','threads.com','youtube.com','youtu.be','reddit.com','bsky.app','pinterest.com','linktr.ee','discord.gg','discord.com','t.me','telegram.me','whatsapp.com','snapchat.com','tumblr.com'}
 def open_host(host):
     host=(host or '').lower()
@@ -21,9 +21,19 @@ def open_host(host):
     return not any(host==b or host.endswith('.'+b) for b in BLOCKED_HOSTS)
 
 EMBED_ACCOUNTS={'x':{'MarvelStudios','Marvel','Avengers','MarvelAnimation','DisneyPlus','SonyPictures','SpiderManMovie','MarvelGames','Disney','DisneyParks','insomniacgames','PlayStation'},'instagram':{'marvelstudios','marvel','avengers','marvelanimation','disneyplus','sonypictures','spidermanmovie','disneyparks'}}
+# v2.3: media del post originale collegati direttamente (hotlink) dai server media di X; mai handle, ID o URL del post.
+TW_PHOTO=re.compile(r'https://pbs\.twimg\.com/media/[A-Za-z0-9_-]{6,64}\?format=(?:jpg|png|webp)&name=(?:small|medium|large|orig)')
+TW_VIDEO=re.compile(r'https://video\.twimg\.com/(?:ext_tw_video|amplify_video|tweet_video)/[A-Za-z0-9_/.-]{6,200}\.mp4(?:\?tag=[0-9]{1,3})?')
+TW_POSTER=re.compile(r'https://pbs\.twimg\.com/(?:(?:ext_tw_video_thumb|amplify_video_thumb|tweet_video_thumb)/[A-Za-z0-9_/.-]{6,200}\.(?:jpg|png)|media/[A-Za-z0-9_-]{6,64}\?format=(?:jpg|png|webp)&name=(?:small|medium|large|orig))')
 def clean_embed(e):
-    """Incorporamento ufficiale: YouTube (nocookie) o post di account ufficiali X/Instagram."""
+    """Incorporamento: YouTube (nocookie), post di account ufficiali X/Instagram, foto/video del post originale (hotlink)."""
     if not isinstance(e,dict): raise ValueError('Embed non valido')
+    p=e.get('provider')
+    if p in ('photo','video'):
+        keys={'provider','url','credit'}|({'poster'} if p=='video' else set())
+        u=e.get('url'); c=e.get('credit')
+        if set(e)!=keys or not isinstance(u,str) or '..' in u or not (TW_PHOTO if p=='photo' else TW_VIDEO).fullmatch(u) or (p=='video' and not (isinstance(e['poster'],str) and '..' not in e['poster'] and TW_POSTER.fullmatch(e['poster']))) or not isinstance(c,str) or not 3<=len(c.strip())<=180 or re.search(r'https?://|[\x00-\x1f]',c,re.I): raise ValueError('Embed non valido')
+        return {k:e[k] for k in ('provider','url','poster','credit') if k in e}
     p=e.get('provider'); keys={'provider','id','credit'}|({'account'} if p in ('x','instagram') else set())
     if set(e)!=keys: raise ValueError('Embed non valido')
     i=e['id']; c=e['credit']
@@ -47,7 +57,7 @@ def validate(data):
         if not isinstance(a['id'],str) or not re.fullmatch('[a-f0-9]{16}',a['id']) or a['id'] in ids: raise ValueError('ID non valido o duplicato')
         date(a['date'])
         if a['source_url']=='':
-            if a['source']!=UNVERIFIED or a['kind']=='Ufficiale': raise ValueError('Fonte non valida o duplicata')
+            if a['source']!=NO_LINK_SOURCE or a['kind']=='Ufficiale': raise ValueError('Fonte non valida o duplicata')
             host=None
         else:
             u=urlsplit(a['source_url']); host=(u.hostname or '').removeprefix('www.')

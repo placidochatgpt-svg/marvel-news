@@ -14,6 +14,10 @@ def credit_html(credit):
     return esc(credit)+' · <a href="https://creativecommons.org/licenses/'+path+'/" rel="noopener noreferrer">Licenza</a>'
 def embed_html(e):
     cap=f'<figcaption>{esc(e["credit"])}</figcaption>'
+    if e['provider']=='photo': return f'<figure class="embed"><img src="{esc(e["url"])}" alt="" loading="lazy" referrerpolicy="no-referrer" style="max-width:100%;height:auto">{cap}</figure>'
+    if e['provider']=='video':
+        doc='<!doctype html><meta name="referrer" content="no-referrer"><style>html,body{margin:0;height:100%;background:#000}video{width:100%;height:100%;object-fit:contain;display:block}</style><video controls playsinline preload="metadata" poster="'+esc(e["poster"])+'" src="'+esc(e["url"])+'"></video>'
+        return f'<figure class="embed"><div style="position:relative;aspect-ratio:16/9;background:#000"><iframe srcdoc="{esc(doc)}" title="{esc(e["credit"])}" loading="lazy" sandbox allow="fullscreen" allowfullscreen style="position:absolute;inset:0;width:100%;height:100%;border:0"></iframe></div>{cap}</figure>'
     if e['provider']=='youtube':
         return f'<figure class="embed"><div style="position:relative;aspect-ratio:16/9;background:#000"><iframe src="https://www.youtube-nocookie.com/embed/{esc(e["id"])}" title="{esc(e["credit"])}" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; fullscreen" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen style="position:absolute;inset:0;width:100%;height:100%;border:0"></iframe></div>{cap}</figure>'
     url=f'https://x.com/{e["account"]}/status/{e["id"]}' if e['provider']=='x' else f'https://www.instagram.com/p/{e["id"]}/'
