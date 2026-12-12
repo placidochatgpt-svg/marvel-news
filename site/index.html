@@ -269,8 +269,7 @@ function renderDetail(all){
   if(a.kind==='Aggiornamento')article.append(el('p','revision-notice','AGGIORNAMENTO · Nuovi sviluppi sul progetto; le notizie precedenti possono non riflettere la situazione attuale.'));
   if(a.project){const projectButton=el('button','quiet project-action','Tutte le notizie su '+a.project);projectButton.onclick=()=>{projectFilter=a.project;category='';$('kind').value='';$('search').value='';document.querySelectorAll('#tabs button').forEach(b=>{b.classList.toggle('active',!b.dataset.cat);b.setAttribute('aria-pressed',String(!b.dataset.cat))});location.hash='';reset();};article.append(projectButton)}
 
-  if(!a.source_url)article.append(el('p','uncertainty','Informazione non verificata: non è stato possibile verificare la fonte originale.'));
-  else if(['Rumor','Leak','Indiscrezione'].includes(a.kind))article.append(el('p','uncertainty','Informazione non confermata: potrebbe cambiare o essere smentita.'));
+  if(['Rumor','Leak','Indiscrezione'].includes(a.kind))article.append(el('p','uncertainty','Rumor / indiscrezione'));
   const source=safeSource(a);if(source){const link=el('a','original-source','Leggi la fonte originale: '+a.source+' ↗');link.href=source;link.target='_blank';link.rel='noopener noreferrer';article.append(link)};
   if(!a.spoiler&&document.querySelector('link[rel=canonical]')){const permanent=el('a','quiet','Versione articolo permanente');permanent.href='notizie/'+a.id+'/';article.append(permanent)}
   if(location.protocol!=='file:'){const copy=el('button','quiet','Copia link alla notizia');copy.onclick=async()=>{try{await navigator.clipboard.writeText(location.href);copy.textContent='Link copiato'}catch{copy.textContent='Copia il link dalla barra degli indirizzi'}};article.append(copy)}
