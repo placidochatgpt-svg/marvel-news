@@ -1,0 +1,44 @@
+name: Publish Marvel News
+on:
+  push:
+    branches: [main]
+    paths: ['site/**', 'validate_feed.py', 'build_site.py', '.github/workflows/pages.yml']
+  schedule:
+    - cron: "27 3 * * *"
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: pages
+  cancel-in-progress: false
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Validate public files
+        run: |
+          python3 validate_feed.py site/feed.json
+          test -f site/index.html && test -f site/feed.json && test -f site/.nojekyll
+      - uses: actions/configure-pages@v5
+        id: pages
+      - name: Build indexable site
+        env:
+          SITE_BASE: ${{ steps.pages.outputs.base_url }}
+        run: python3 build_site.py --output _site --base-url "$SITE_BASE"
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy
+        id: deployment
+        uses: actions/deploy-pages@v4
