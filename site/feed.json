@@ -1,5 +1,48 @@
 {
   "schema": "marvel-news-published-v1",
-  "exported_at": "2026-12-12T12:21:51+00:00",
-  "items": []
+  "exported_at": "2026-12-12T13:38:59+00:00",
+  "items": [
+    {
+      "id": "be901485fb4c7472",
+      "date": "2026-12-11T14:59:36+00:00",
+      "source": "Disney Parks Blog",
+      "source_url": "https://disneyparksblog.com/disney-experiences/avengers-doomsday-at-disney-parks",
+      "featured": false,
+      "breaking": false,
+      "title": "Le streghe Haazareth arrivano nei parchi Disney insieme a Doctor Doom",
+      "summary": "Il Disney Parks Blog annuncia che le Haazareth, trio di streghe di Latveria al servizio di Doctor Doom, saranno presenti per un periodo limitato a Disney California Adventure dall'11 dicembre, a Disneyland Paris dal 16 e a Hong Kong Disneyland dal 17. Al Disneyland Resort Doom e le tre streghe affronteranno Fantastic Four e Avengers in uno scontro serale. L'iniziativa accompagna l'uscita di «Avengers: Doomsday».",
+      "category": "Altro",
+      "kind": "Ufficiale",
+      "project": "Avengers: Doomsday",
+      "spoiler": false
+    },
+    {
+      "id": "35f5911532db2329",
+      "date": "2026-12-11T14:00:00+00:00",
+      "source": "GamesRadar+",
+      "source_url": "https://www.gamesradar.com/entertainment/marvel-movies/the-russo-brothers-say-there-are-so-many-surprises-in-avengers-doomsday-that-havent-been-revealed-including-unannounced-characters-see-this-sooner-rather-than-later",
+      "featured": false,
+      "breaking": false,
+      "title": "Russo: in «Avengers: Doomsday» ci sono ancora sorprese e personaggi non annunciati",
+      "summary": "In un'intervista esclusiva rilasciata a GamesRadar+ a Londra, i fratelli Russo raccontano che il film custodisce ancora molti segreti, tra cui personaggi non ancora annunciati. Secondo Joe Russo, al pubblico arriveranno parecchie novità, e per questo consiglia di vedere il film il prima possibile.",
+      "category": "Film",
+      "kind": "Notizia",
+      "project": "Avengers: Doomsday",
+      "spoiler": false
+    },
+    {
+      "id": "64f205b32ddfb4ff",
+      "date": "2026-12-09T09:15:49+00:00",
+      "source": "ABS-CBN",
+      "source_url": "https://www.abs-cbn.com/entertainment/showbiz/movies-series/2026/12/9/marvel-studios-president-kevin-feige-doom-was-always-part-of-avengers-plan-even-with-kang-1715",
+      "featured": false,
+      "breaking": false,
+      "title": "Feige: Doctor Doom doveva comparire a metà film, in «Doomsday» è il centro di tutto",
+      "summary": "In un'intervista ad ABS-CBN News, Kevin Feige ha raccontato che, secondo i piani originali, Doctor Doom sarebbe entrato in scena a metà film e che il personaggio era destinato a comparire nel capitolo precedente a «Secret Wars». Oggi, ha detto, l'intero film ruota attorno a lui. Feige ha anche spiegato che Marvel ha sempre cambiato strada quando servivano idee migliori o per ragioni di produzione.",
+      "category": "Film",
+      "kind": "Notizia",
+      "project": "Avengers: Doomsday",
+      "spoiler": false
+    }
+  ]
 }
