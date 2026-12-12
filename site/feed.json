@@ -1,6 +1,6 @@
 {
   "schema": "marvel-news-published-v1",
-  "exported_at": "2026-12-12T21:19:21+00:00",
+  "exported_at": "2026-12-12T22:48:58+00:00",
   "items": [
     {
       "id": "b46b78f79948f299",
@@ -114,6 +114,25 @@
         "provider": "photo",
         "url": "https://pbs.twimg.com/media/HZSbDZUa0AAoJXu?format=jpg&name=large",
         "credit": "Foto: via social · fonte citata: GlobalBoxOffice"
+      }
+    },
+    {
+      "id": "73f20dd4b9e4a696",
+      "date": "2026-12-11T20:58:20+00:00",
+      "source": "wdwnt.com",
+      "source_url": "https://wdwnt.com/2026/12/photos-doctor-doom-and-haazareth-witches-meet-greet-debuts-at-avengers-campus",
+      "featured": false,
+      "breaking": false,
+      "title": "Emerald, Amethyst e Heliodor: ecco i nomi delle streghe di Latveria di Doctor Doom",
+      "summary": "Le tre streghe di Latveria al servizio di Doctor Doom in «Avengers: Doomsday» hanno un nome: Haazareth Emerald, Haazareth Amethyst e Haazareth Heliodor. Secondo quanto comunicato da Disney e riportato da WDW News Today, il trio – noto anche come «Haazareth Three» – mette magia e manipolazione al servizio incondizionato di Doom. Il nome Haazareth arriva direttamente dai fumetti Marvel. Il film esce nelle sale il 18 dicembre.",
+      "category": "Film",
+      "kind": "Notizia",
+      "project": "Avengers: Doomsday",
+      "spoiler": false,
+      "embed": {
+        "provider": "photo",
+        "url": "https://pbs.twimg.com/media/HZX4FqIbAAAGb3A?format=jpg&name=large",
+        "credit": "Foto: via social"
       }
     },
     {
