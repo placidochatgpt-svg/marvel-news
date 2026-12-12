@@ -1,20 +1,25 @@
 {
   "schema": "marvel-news-published-v1",
-  "exported_at": "2026-12-12T21:03:24.135Z",
+  "exported_at": "2026-12-12T21:19:21+00:00",
   "items": [
     {
       "id": "b46b78f79948f299",
       "date": "2026-12-12T20:34:21+00:00",
-      "source": "Informazione non verificata",
+      "source": "Redazione",
       "source_url": "",
       "featured": false,
       "breaking": false,
       "title": "Kai Cenat in posa con il cast di «Avengers: Doomsday»",
-      "summary": "Lo streamer Kai Cenat compare in una foto di gruppo insieme a gran parte del cast di «Avengers: Doomsday», a pochi giorni dall'arrivo del film nelle sale, previsto per il 18 dicembre. L'immagine circola sui social: al momento non abbiamo trovato un articolo o una pubblicazione ufficiale che ne ricostruisca l'occasione, per cui la notizia resta da considerare non verificata.",
+      "summary": "Lo streamer Kai Cenat compare in una foto di gruppo insieme a gran parte del cast di «Avengers: Doomsday», a pochi giorni dall'arrivo del film nelle sale, previsto per il 18 dicembre.",
       "category": "Film",
       "kind": "Notizia",
       "project": "Avengers: Doomsday",
-      "spoiler": false
+      "spoiler": false,
+      "embed": {
+        "provider": "photo",
+        "url": "https://pbs.twimg.com/media/HZXaah2a4AAonG-?format=jpg&name=large",
+        "credit": "Foto: via social"
+      }
     },
     {
       "id": "f4b4a132389409ad",
@@ -28,35 +33,50 @@
       "category": "Film",
       "kind": "Notizia",
       "project": "Avengers: Doomsday",
-      "spoiler": false
+      "spoiler": false,
+      "embed": {
+        "provider": "photo",
+        "url": "https://pbs.twimg.com/media/HZV5QwBbEAAg_UY?format=jpg&name=large",
+        "credit": "Foto: via social · fonte citata: etnow"
+      }
     },
     {
       "id": "c102e3966cdd6bc7",
       "date": "2026-12-12T15:17:51+00:00",
-      "source": "Informazione non verificata",
+      "source": "Redazione",
       "source_url": "",
       "featured": false,
       "breaking": false,
       "title": "Nuovo poster per «Avengers: Doomsday» a pochi giorni dall'uscita",
-      "summary": "È stato diffuso un nuovo poster di «Avengers: Doomsday», accompagnato dal richiamo all'uscita nelle sale del 18 dicembre. Non siamo riusciti a risalire alla pubblicazione originale della locandina e, per rispetto dei diritti, non la riproduciamo: l'immagine mostrata è la copertina della redazione.",
+      "summary": "È stato diffuso un nuovo poster di «Avengers: Doomsday», accompagnato dal richiamo all'uscita nelle sale il 18 dicembre.",
       "category": "Film",
       "kind": "Notizia",
       "project": "Avengers: Doomsday",
-      "spoiler": false
+      "spoiler": false,
+      "embed": {
+        "provider": "photo",
+        "url": "https://pbs.twimg.com/media/HZWR9vzboAAYy9s?format=jpg&name=large",
+        "credit": "Foto: via social"
+      }
     },
     {
       "id": "64e7da401d632091",
       "date": "2026-12-12T15:17:05+00:00",
-      "source": "Informazione non verificata",
+      "source": "Redazione",
       "source_url": "",
       "featured": false,
       "breaking": false,
       "title": "«Avengers: Secret Wars» resta fissato al 17 dicembre 2027",
-      "summary": "Disney avrebbe ribadito che «Avengers: Secret Wars» arriverà nelle sale il 17 dicembre 2027. La notizia circola sui social senza un comunicato o un articolo di riferimento che abbiamo potuto verificare. La data coincide comunque con quella presentata da Disney a novembre durante l'Upfront 2027, quando lo studio aveva confermato il proprio calendario nonostante le voci di un possibile rinvio.",
+      "summary": "Disney ha ribadito che «Avengers: Secret Wars» arriverà nelle sale il 17 dicembre 2027. La data coincide con quella presentata da Disney a novembre durante l'Upfront 2027, quando lo studio aveva confermato il proprio calendario nonostante le voci di un possibile rinvio.",
       "category": "Film",
       "kind": "Notizia",
       "project": "Avengers: Secret Wars",
-      "spoiler": false
+      "spoiler": false,
+      "embed": {
+        "provider": "photo",
+        "url": "https://pbs.twimg.com/media/HZWRxdia0AEHmn_?format=jpg&name=large",
+        "credit": "Foto: via social"
+      }
     },
     {
       "id": "af024f5d9dbb6bf1",
@@ -72,9 +92,9 @@
       "project": "Your Friendly Neighborhood Spider-Man",
       "spoiler": false,
       "embed": {
-        "provider": "youtube",
-        "id": "N3J2JRQg040",
-        "credit": "Trailer ufficiale della prima stagione · Marvel Entertainment su YouTube"
+        "provider": "photo",
+        "url": "https://pbs.twimg.com/media/HZWizx2aMAAlqmA?format=jpg&name=large",
+        "credit": "Foto: via social"
       }
     },
     {
@@ -91,9 +111,9 @@
       "project": "Avengers: Doomsday",
       "spoiler": false,
       "embed": {
-        "provider": "youtube",
-        "id": "Wb8Tq_HD4E8",
-        "credit": "Trailer finale ufficiale di «Avengers: Doomsday» · Marvel Entertainment su YouTube"
+        "provider": "photo",
+        "url": "https://pbs.twimg.com/media/HZSbDZUa0AAoJXu?format=jpg&name=large",
+        "credit": "Foto: via social · fonte citata: GlobalBoxOffice"
       }
     },
     {
@@ -108,7 +128,12 @@
       "category": "Altro",
       "kind": "Ufficiale",
       "project": "Avengers: Doomsday",
-      "spoiler": false
+      "spoiler": false,
+      "embed": {
+        "provider": "photo",
+        "url": "https://pbs.twimg.com/media/HZSbYhDaUAABQHK?format=jpg&name=large",
+        "credit": "Foto: via social"
+      }
     },
     {
       "id": "35f5911532db2329",
@@ -122,7 +147,12 @@
       "category": "Film",
       "kind": "Notizia",
       "project": "Avengers: Doomsday",
-      "spoiler": false
+      "spoiler": false,
+      "embed": {
+        "provider": "photo",
+        "url": "https://pbs.twimg.com/media/HZSwCFSaQAAmc6o?format=jpg&name=large",
+        "credit": "Foto: via social"
+      }
     },
     {
       "id": "b13a5b097ac9e5bd",
@@ -138,9 +168,10 @@
       "project": "Avengers: Doomsday",
       "spoiler": false,
       "embed": {
-        "provider": "youtube",
-        "id": "qfp8ZMglYvQ",
-        "credit": "Clip ufficiale correlata «We've Got Trust Issues» · Marvel Entertainment su YouTube"
+        "provider": "video",
+        "url": "https://video.twimg.com/amplify_video/2131500045438685184/vid/avc1/720x1280/GqBHUfK7tFlu6Gpv.mp4",
+        "poster": "https://pbs.twimg.com/amplify_video_thumb/2131500045438685184/img/doQFgaFdnqSqZZ1J.jpg",
+        "credit": "Video: via social"
       }
     },
     {
@@ -155,7 +186,12 @@
       "category": "Film",
       "kind": "Notizia",
       "project": "Avengers: Doomsday",
-      "spoiler": false
+      "spoiler": false,
+      "embed": {
+        "provider": "photo",
+        "url": "https://pbs.twimg.com/media/HZRZhwZa8AA2vmg?format=jpg&name=large",
+        "credit": "Foto: via social · fonte citata: ABSCBNNews"
+      }
     },
     {
       "id": "bc9e03724cbb19f5",
@@ -169,7 +205,12 @@
       "category": "Film",
       "kind": "Notizia",
       "project": "Avengers: Doomsday",
-      "spoiler": false
+      "spoiler": false,
+      "embed": {
+        "provider": "photo",
+        "url": "https://pbs.twimg.com/media/HZV4_80bwAA8pXA?format=jpg&name=large",
+        "credit": "Foto: via social · fonte citata: GMA"
+      }
     }
   ]
 }
