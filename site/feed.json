@@ -1,7 +1,26 @@
 {
   "schema": "marvel-news-published-v1",
-  "exported_at": "2026-12-12T23:05:36+00:00",
+  "exported_at": "2026-12-12T23:34:49+00:00",
   "items": [
+    {
+      "id": "1beb36bc831e962a",
+      "date": "2026-12-12T23:30:01+00:00",
+      "source": "Redazione",
+      "source_url": "",
+      "featured": false,
+      "breaking": false,
+      "title": "Channing Tatum: «Avengers: Doomsday» fa collidere le eredità di tanti personaggi Marvel",
+      "summary": "Per Channing Tatum, che nel film torna nei panni di Gambit, «Avengers: Doomsday» riunisce le eredità di numerosi personaggi Marvel. «È il culmine di tanti personaggi diversi provenienti da film diversi, con tutte le loro eredità che in qualche modo si scontrano, forse letteralmente, in questo momento bellissimo», ha dichiarato l'attore a Good Morning America. Il film arriva nelle sale il 18 dicembre.",
+      "category": "Film",
+      "kind": "Notizia",
+      "project": "Avengers: Doomsday",
+      "spoiler": false,
+      "embed": {
+        "provider": "photo",
+        "url": "https://pbs.twimg.com/media/HZWv7LsaYAAVYD0?format=jpg&name=large",
+        "credit": "Foto: via social"
+      }
+    },
     {
       "id": "541b31db92e0a56f",
       "date": "2026-12-12T23:00:01+00:00",
