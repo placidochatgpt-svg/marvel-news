@@ -19,7 +19,7 @@ def embed_html(e):
     url=f'https://x.com/{e["account"]}/status/{e["id"]}' if e['provider']=='x' else f'https://www.instagram.com/p/{e["id"]}/'
     return f'<figure class="embed"><blockquote><a href="{esc(url)}" rel="noopener noreferrer">Post ufficiale di {esc(e["account"])}</a></blockquote>{cap}</figure>'
 def source_html(a):
-    if not a['source_url']: return '<p>Fonte: informazione non verificata.</p>'
+    if not a['source_url']: return ''
     return f'<p>Fonte originale: <a href="{esc(a["source_url"])}" rel="noopener noreferrer">{esc(a["source"])}</a></p>'
 def tag(ns,name): return '{'+ns+'}'+name
 def elem(parent,ns,name,text): return ET.SubElement(parent,tag(ns,name)) if text is None else _text(ET.SubElement(parent,tag(ns,name)),text)
@@ -56,7 +56,7 @@ def build(source,dest,url,now=None):
         if a.get('image_url'):
             schema['image']=base+a['image_url'];img=f'<figure><img src="{esc(schema["image"])}" alt=""><figcaption>{credit_html(a["image_credit"])}</figcaption></figure>'
         if not img and a.get('embed'): img=embed_html(a['embed'])
-        warning='<p>Informazione non verificata: non è stato possibile verificare la fonte originale.</p>' if not a['source_url'] else ('<p>Informazione non confermata.</p>' if a['kind'] in ('Rumor','Leak','Indiscrezione') else '')
+        warning=''
         body=f'<header><a href="{esc(base)}">Marvel News</a> · <a href="{esc(base+"archivio/")}">Archivio</a></header><main><article><small>{esc(a["kind"])} · {esc(a["category"])} · {esc(a["project"])}</small><h1>{esc(a["title"])}</h1><p>Pubblicato <time datetime="{esc(a["date"])}">{esc(a["date"])}</time></p>{warning}{img}<p>{esc(a["summary"])}</p>{source_html(a)}</article></main><footer>Marvel Italia Fans · Progetto indipendente</footer>'
         folder=dest/'notizie'/a['id'];folder.mkdir(parents=True,exist_ok=True);(folder/'index.html').write_text(page(a['title']+' · Marvel News',a['summary'],url,body,schema,portal_base=base),encoding='utf-8');count+=1
         links.append(f'<li><a href="{esc(url)}">{esc(a["title"])}</a><br><small>{esc(a["kind"])} · {esc(a["date"][:10])}</small></li>');loc(sitemap,url)
