@@ -28,7 +28,7 @@ def validate(data):
         if not isinstance(a['id'],str) or not re.fullmatch('[a-f0-9]{16}',a['id']) or a['id'] in ids: raise ValueError('ID non valido o duplicato')
         date(a['date'])
         u=urlsplit(a['source_url']); host=(u.hostname or '').removeprefix('www.')
-        if u.scheme!='https' or host not in SOURCES or u.netloc not in (host,'www.'+host) or len(u.path.strip('/'))<8 or u.query or u.fragment or a['source']!=SOURCES[host] or (host,u.path.rstrip('/')) in urls: raise ValueError('Fonte non valida o duplicata')
+        if u.scheme!='https' or host not in SOURCES or u.netloc not in (host,'www.'+host) or len(u.path.strip('/'))<8 or (u.query and not (host=='abcnews.com' and re.fullmatch(r'id=[0-9]{1,12}',u.query))) or u.fragment or a['source']!=SOURCES[host] or (host,u.path.rstrip('/'),u.query) in urls: raise ValueError('Fonte non valida o duplicata')
         if a['category'] not in ('Film','Serie TV','Videogiochi','Fumetti','Altro') or a['kind'] not in ('Ufficiale','Notizia','Rumor','Leak','Indiscrezione','Trailer','Smentita','Aggiornamento') or (a['kind']=='Ufficiale' and host not in OFFICIAL): raise ValueError('Categoria o tipologia non valida')
         for k,lo,hi in [('title',8,110),('summary',25,650),('project',0,100)]:
             v=a[k]
@@ -39,7 +39,7 @@ def validate(data):
             credit=a['image_credit']
             if not isinstance(credit,str) or not credit.strip() or len(credit)>180 or re.search(r'https?://|[\x00-\x1f]',credit,re.I): raise ValueError('Credito immagine non valido')
         if internal_ref(a): raise ValueError('Riferimento interno non consentito')
-        ids.add(a['id']);urls.add((host,u.path.rstrip('/')))
+        ids.add(a['id']);urls.add((host,u.path.rstrip('/'),u.query))
     return data
 
 def read(path):
