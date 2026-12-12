@@ -1,7 +1,77 @@
 {
   "schema": "marvel-news-published-v1",
-  "exported_at": "2026-12-12T18:20:30+00:00",
+  "exported_at": "2026-12-12T18:44:43+00:00",
   "items": [
+    {
+      "id": "f4b4a132389409ad",
+      "date": "2026-12-12T15:39:00+00:00",
+      "source": "comicbookmovie.com",
+      "source_url": "https://comicbookmovie.com/avengers/avengers-doomsday/spider-man-no-way-home-star-andrew-garfield-reveals-whether-hes-in-avengers-doomsday-a231480",
+      "featured": false,
+      "breaking": false,
+      "title": "Andrew Garfield: «Non sono in Avengers: Doomsday»",
+      "summary": "Andrew Garfield ha escluso una sua partecipazione ad «Avengers: Doomsday». Sul red carpet del suo nuovo film «Artificial», alla domanda su quale sarebbe la sua prima battuta da Peter Parker nel film, l'attore ha risposto di non farne parte: «Sono entusiasta di vedere il film, ma non ci sono nemmeno lontanamente». L'intervista, diffusa da Entertainment Tonight, è stata ripresa da ComicBookMovie.com, secondo cui al momento l'attore non è atteso nel film.",
+      "category": "Film",
+      "kind": "Notizia",
+      "project": "Avengers: Doomsday",
+      "spoiler": false
+    },
+    {
+      "id": "c102e3966cdd6bc7",
+      "date": "2026-12-12T15:17:51+00:00",
+      "source": "Informazione non verificata",
+      "source_url": "",
+      "featured": false,
+      "breaking": false,
+      "title": "Nuovo poster per «Avengers: Doomsday» a pochi giorni dall'uscita",
+      "summary": "È stato diffuso un nuovo poster di «Avengers: Doomsday», accompagnato dal richiamo all'uscita nelle sale del 18 dicembre. Non siamo riusciti a risalire alla pubblicazione originale della locandina e, per rispetto dei diritti, non la riproduciamo: l'immagine mostrata è la copertina della redazione.",
+      "category": "Film",
+      "kind": "Notizia",
+      "project": "Avengers: Doomsday",
+      "spoiler": false
+    },
+    {
+      "id": "64e7da401d632091",
+      "date": "2026-12-12T15:17:05+00:00",
+      "source": "Informazione non verificata",
+      "source_url": "",
+      "featured": false,
+      "breaking": false,
+      "title": "«Avengers: Secret Wars» resta fissato al 17 dicembre 2027",
+      "summary": "Disney avrebbe ribadito che «Avengers: Secret Wars» arriverà nelle sale il 17 dicembre 2027. La notizia circola sui social senza un comunicato o un articolo di riferimento che abbiamo potuto verificare. La data coincide comunque con quella presentata da Disney a novembre durante l'Upfront 2027, quando lo studio aveva confermato il proprio calendario nonostante le voci di un possibile rinvio.",
+      "category": "Film",
+      "kind": "Notizia",
+      "project": "Avengers: Secret Wars",
+      "spoiler": false
+    },
+    {
+      "id": "af024f5d9dbb6bf1",
+      "date": "2026-12-12T13:00:18+00:00",
+      "source": "screenrant.com",
+      "source_url": "https://screenrant.com/your-friendly-neighborhood-spider-man-season-2-synopsis-venom-gwen-stacy",
+      "featured": false,
+      "breaking": false,
+      "title": "«Your Friendly Neighborhood Spider-Man»: la prima sinossi della seconda stagione",
+      "summary": "Disney+ ha diffuso la sinossi della seconda stagione di «Your Friendly Neighborhood Spider-Man», al via il 13 gennaio 2027. Spider-Man affronta il secondo anno di liceo mentre si radunano forze oscure, tra cui un malvagio simbionte alieno; Lonnie, Harry, Nico e Gwen Stacy vivranno ciascuno la propria trasformazione, mettendo alla prova la loro lealtà. La battaglia più grande di Peter sarà per la sua anima e per il destino delle persone a cui tiene. Il testo è riportato da Screen Rant.",
+      "category": "Serie TV",
+      "kind": "Notizia",
+      "project": "Your Friendly Neighborhood Spider-Man",
+      "spoiler": false
+    },
+    {
+      "id": "90c46b0662134b57",
+      "date": "2026-12-12T04:34:42+00:00",
+      "source": "hindustantimes.com",
+      "source_url": "https://www.hindustantimes.com/entertainment/hollywood/avengers-doomsday-advance-booking-400-million-a-week-before-release-marvel-film-beats-dhurandhar-2-record-in-india-101797048825458.html",
+      "featured": false,
+      "breaking": false,
+      "title": "«Avengers: Doomsday» a quota 400 milioni di dollari di prevendite nel mondo",
+      "summary": "Secondo i tracker globali citati dall'Hindustan Times, entro il 10 dicembre, a una settimana dall'uscita, «Avengers: Doomsday» aveva già raccolto 400 milioni di dollari in prevendite, con numeri record in mercati come India, Cina, Regno Unito e Australia. Gli analisti stimano che il film possa raggiungere già nel weekend d'esordio il punto di pareggio, fissato intorno al miliardo di dollari. Il dato era stato rilanciato anche dall'account specializzato Global Box Office.",
+      "category": "Film",
+      "kind": "Notizia",
+      "project": "Avengers: Doomsday",
+      "spoiler": false
+    },
     {
       "id": "be901485fb4c7472",
       "date": "2026-12-11T14:59:36+00:00",
@@ -33,6 +103,20 @@
       "image_credit": "Joe Russo & Anthony Russo by Gage Skidmore · Comic-Con 2019, foto d'archivio · Wikimedia Commons · CC BY-SA 3.0"
     },
     {
+      "id": "b13a5b097ac9e5bd",
+      "date": "2026-12-10T20:00:08+00:00",
+      "source": "comicbook.com",
+      "source_url": "https://comicbook.com/movies/news/avengers-vs-x-men-fight-revealed-in-new-doomsday-clip-and-cyclops-is-officially-mvp",
+      "featured": false,
+      "breaking": false,
+      "title": "Avengers contro X-Men: una clip più lunga di «Avengers: Doomsday»",
+      "summary": "Marvel Studios ha diffuso una versione estesa della clip di «Avengers: Doomsday» dedicata allo scontro tra Avengers e X-Men nella scuola di Xavier, nell'universo dei film X-Men della Fox. Come riporta ComicBook.com, il filmato è stato affidato in esclusiva al content creator Jenkins Peeler e mette in risalto il Ciclope di James Marsden, che usa i raggi ottici sia per attaccare sia per spostarsi, e uno Shang-Chi sempre più padrone dei Dieci Anelli.",
+      "category": "Film",
+      "kind": "Trailer",
+      "project": "Avengers: Doomsday",
+      "spoiler": false
+    },
+    {
       "id": "64f205b32ddfb4ff",
       "date": "2026-12-09T09:15:49+00:00",
       "source": "ABS-CBN",
@@ -47,6 +131,20 @@
       "spoiler": false,
       "image_url": "media/819090a480e1acd137cd74721d0663008128119ed9ffb86f9d3411d545aca98d.jpg",
       "image_credit": "Kevin Feige by Gage Skidmore · Comic-Con 2024, foto d'archivio · Wikimedia Commons · CC BY-SA 3.0"
+    },
+    {
+      "id": "bc9e03724cbb19f5",
+      "date": "2026-12-08T17:20:00+00:00",
+      "source": "ABC News",
+      "source_url": "https://abcnews.com/GMA/Culture/avengers-doomsday-stars-talks-set-experience-sebastian-stan/story?id=138753975",
+      "featured": false,
+      "breaking": false,
+      "title": "Sebastian Stan: in «Avengers: Doomsday» Bucky assume un ruolo da leader",
+      "summary": "Intervistato da «Good Morning America» a Londra insieme a Simu Liu, Channing Tatum e Vanessa Kirby, Sebastian Stan ha spiegato che il suo Bucky Barnes si è evoluto verso una posizione di leadership con i Thunderbolts, o, come preferisce dire, con i New Avengers, ed è in questa veste che il film lo esplora. L'attore, che interpreta il personaggio da 15 anni, ha aggiunto che c'è un potenziale che potrebbe essere esplorato oppure no. Secondo ABC News, il film arriva nelle sale il 18 dicembre 2026.",
+      "category": "Film",
+      "kind": "Notizia",
+      "project": "Avengers: Doomsday",
+      "spoiler": false
     }
   ]
 }

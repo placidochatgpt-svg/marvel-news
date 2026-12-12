@@ -148,7 +148,8 @@ function renderDetail(all){
   if(a.kind==='Aggiornamento')article.append(el('p','revision-notice','AGGIORNAMENTO · Nuovi sviluppi sul progetto; le notizie precedenti possono non riflettere la situazione attuale.'));
   if(a.project){const projectButton=el('button','quiet project-action','Tutte le notizie su '+a.project);projectButton.onclick=()=>{projectFilter=a.project;category='';$('kind').value='';$('search').value='';document.querySelectorAll('#tabs button').forEach(b=>{b.classList.toggle('active',!b.dataset.cat);b.setAttribute('aria-pressed',String(!b.dataset.cat))});location.hash='';reset();};article.append(projectButton)}
 
-  if(['Rumor','Leak','Indiscrezione'].includes(a.kind))article.append(el('p','uncertainty','Informazione non confermata: potrebbe cambiare o essere smentita.'));
+  if(!a.source_url)article.append(el('p','uncertainty','Informazione non verificata: non è stato possibile verificare la fonte originale.'));
+  else if(['Rumor','Leak','Indiscrezione'].includes(a.kind))article.append(el('p','uncertainty','Informazione non confermata: potrebbe cambiare o essere smentita.'));
   const source=safeSource(a);if(source){const link=el('a','original-source','Leggi la fonte originale: '+a.source+' ↗');link.href=source;link.target='_blank';link.rel='noopener noreferrer';article.append(link)};
   if(!a.spoiler&&document.querySelector('link[rel=canonical]')){const permanent=el('a','quiet','Versione articolo permanente');permanent.href='notizie/'+a.id+'/';article.append(permanent)}
   if(location.protocol!=='file:'){const copy=el('button','quiet','Copia link alla notizia');copy.onclick=async()=>{try{await navigator.clipboard.writeText(location.href);copy.textContent='Link copiato'}catch{copy.textContent='Copia il link dalla barra degli indirizzi'}};article.append(copy)}
@@ -161,6 +162,8 @@ window.addEventListener('hashchange',()=>{render();window.scrollTo(0,0)});
 
 
 
+const UNVERIFIED='Informazione non verificata';
+const blockedHosts=/(^|\.)(x\.com|twitter\.com|t\.co|bit\.ly|tinyurl\.com|ow\.ly|buff\.ly|goo\.gl|instagram\.com|facebook\.com|fb\.watch|fb\.com|tiktok\.com|threads\.net|threads\.com|youtube\.com|youtu\.be|reddit\.com|bsky\.app|pinterest\.com|linktr\.ee|discord\.gg|discord\.com|t\.me|telegram\.me|whatsapp\.com|snapchat\.com|tumblr\.com)$/i;
 const sourceHosts=new Set(['marvel.com','thewaltdisneycompany.com','disney.com','deadline.com','variety.com','hollywoodreporter.com','ew.com','ign.com','empireonline.com','gamesradar.com','playstation.com','insomniac.games','marvelgames.com','disneyparksblog.com','news.disneylandparis.com','abs-cbn.com','abcnews.com','thewrap.com']);
 function publicImage(a){return /^media\/[a-f0-9]{64}\.(jpg|png|webp)$/.test(a.image_url||'')?a.image_url:null}
 function cleanSnapshot(data){
@@ -169,12 +172,14 @@ function cleanSnapshot(data){
  const ids=new Set(),urls=new Set(),out=[];
  for(const a of data.items){
   if(!a||typeof a!=='object'||!(/^[a-f0-9]{16}$/.test(a.id))||ids.has(a.id))throw Error('ID non valido o duplicato');
-  const u=new URL(a.source_url);if(u.protocol!=='https:'||u.username||u.password||u.port||!sourceHosts.has(u.hostname.replace(/^www\./,''))||u.pathname.length<9)throw Error('Fonte non consentita');
-  if(u.search||u.hash||urls.has(u.href))throw Error('Fonte duplicata');
+  let u=null;
+  if(a.source_url===''){if(a.source!==UNVERIFIED||a.kind==='Ufficiale')throw Error('Fonte non consentita')}
+  else{u=new URL(a.source_url);if(u.protocol!=='https:'||u.username||u.password||u.port||blockedHosts.test(u.hostname)||!/^[a-z0-9.-]+\.[a-z]{2,}$/i.test(u.hostname)||u.pathname.length<5)throw Error('Fonte non consentita');
+  if(u.hash||urls.has(u.href))throw Error('Fonte duplicata')}
   if(!['Film','Serie TV','Videogiochi','Fumetti','Altro'].includes(a.category)||!['Ufficiale','Notizia','Rumor','Leak','Indiscrezione','Trailer','Smentita','Aggiornamento'].includes(a.kind)||!Number.isFinite(Date.parse(a.date)))throw Error('Metadati non validi');
   for(const [k,max] of [['title',110],['summary',650],['project',100],['source',80]])if(typeof a[k]!=='string'||a[k].length>max||(k==='title'&&a[k].length<8)||(k==='summary'&&a[k].length<25)||/https?:\/\//i.test(a[k]))throw Error('Testo non valido');
   for(const k of ['featured','breaking','spoiler'])if(typeof a[k]!=='boolean')throw Error('Flag non valido');
-  let image={};if(a.image_url!==undefined||a.image_credit!==undefined){if(typeof a.image_url!=='string'||!/^media\/[a-f0-9]{64}\.(jpg|png|webp)$/.test(a.image_url)||typeof a.image_credit!=='string'||!a.image_credit.trim()||a.image_credit.length>180||/https?:\/\/|[\x00-\x1f]/i.test(a.image_credit))throw Error('Immagine non valida');image={image_url:a.image_url,image_credit:a.image_credit}}ids.add(a.id);urls.add(u.href);out.push({...image,id:a.id,date:a.date,title:a.title,summary:a.summary,project:a.project,source:a.source,source_url:u.href,category:a.category,kind:a.kind,featured:a.featured,breaking:a.breaking,spoiler:a.spoiler});
+  let image={};if(a.image_url!==undefined||a.image_credit!==undefined){if(typeof a.image_url!=='string'||!/^media\/[a-f0-9]{64}\.(jpg|png|webp)$/.test(a.image_url)||typeof a.image_credit!=='string'||!a.image_credit.trim()||a.image_credit.length>180||/https?:\/\/|[\x00-\x1f]/i.test(a.image_credit))throw Error('Immagine non valida');image={image_url:a.image_url,image_credit:a.image_credit}}ids.add(a.id);if(u)urls.add(u.href);out.push({...image,id:a.id,date:a.date,title:a.title,summary:a.summary,project:a.project,source:a.source,source_url:u?u.href:'',category:a.category,kind:a.kind,featured:a.featured,breaking:a.breaking,spoiler:a.spoiler});
  }return out;
 }
 let remoteBusy=false, remoteLoaded=false, remoteGeneration=0;

@@ -12,6 +12,14 @@ INTERNAL_SHA256={'3d201361199e0b0dcca2698e1ac2d2cfb47ac790a419ee30f3b4232e453bc2
 def internal_ref(obj):
     return any(hashlib.sha256(t.encode()).hexdigest() in INTERNAL_SHA256 for t in re.findall(r'[a-z0-9_]+',json.dumps(obj,ensure_ascii=False).casefold()))
 
+UNVERIFIED='Informazione non verificata'
+BLOCKED_HOSTS={'x.com','twitter.com','t.co','bit.ly','tinyurl.com','ow.ly','buff.ly','goo.gl','instagram.com','facebook.com','fb.watch','fb.com','tiktok.com','threads.net','threads.com','youtube.com','youtu.be','reddit.com','bsky.app','pinterest.com','linktr.ee','discord.gg','discord.com','t.me','telegram.me','whatsapp.com','snapchat.com','tumblr.com'}
+def open_host(host):
+    host=(host or '').lower()
+    if not re.fullmatch(r'[a-z0-9]([a-z0-9-]*[a-z0-9])?(\.[a-z0-9]([a-z0-9-]*[a-z0-9])?)+',host) or re.fullmatch(r'[0-9.]+',host) or host.endswith(('.local','.internal','.localhost','.lan','.home','.arpa','.test','.example','.invalid','.onion')): return False
+    if any(('.'+host).find('.'+k+'.')>=0 for k in SOURCES): return False
+    return not any(host==b or host.endswith('.'+b) for b in BLOCKED_HOSTS)
+
 FIELDS=set('id date source source_url featured breaking title summary category kind project spoiler'.split())
 
 def date(s):
@@ -27,9 +35,13 @@ def validate(data):
         if not isinstance(a,dict) or set(a) not in (FIELDS,FIELDS|{'image_url','image_credit'}): raise ValueError('Campi non pubblici o mancanti')
         if not isinstance(a['id'],str) or not re.fullmatch('[a-f0-9]{16}',a['id']) or a['id'] in ids: raise ValueError('ID non valido o duplicato')
         date(a['date'])
-        u=urlsplit(a['source_url']); host=(u.hostname or '').removeprefix('www.')
-        if u.scheme!='https' or host not in SOURCES or u.netloc not in (host,'www.'+host) or len(u.path.strip('/'))<8 or (u.query and not (host=='abcnews.com' and re.fullmatch(r'id=[0-9]{1,12}',u.query))) or u.fragment or a['source']!=SOURCES[host] or (host,u.path.rstrip('/'),u.query) in urls: raise ValueError('Fonte non valida o duplicata')
-        if a['category'] not in ('Film','Serie TV','Videogiochi','Fumetti','Altro') or a['kind'] not in ('Ufficiale','Notizia','Rumor','Leak','Indiscrezione','Trailer','Smentita','Aggiornamento') or (a['kind']=='Ufficiale' and host not in OFFICIAL): raise ValueError('Categoria o tipologia non valida')
+        if a['source_url']=='':
+            if a['source']!=UNVERIFIED or a['kind']=='Ufficiale': raise ValueError('Fonte non valida o duplicata')
+            host=None
+        else:
+            u=urlsplit(a['source_url']); host=(u.hostname or '').removeprefix('www.')
+            if u.scheme!='https' or not (host in SOURCES or open_host(u.hostname)) or u.netloc not in (host,'www.'+host) or len(u.path.strip('/'))<(8 if host in SOURCES else 4) or (u.query and not (host=='abcnews.com' and re.fullmatch(r'id=[0-9]{1,12}',u.query))) or u.fragment or a['source']!=SOURCES.get(host,host) or (host,u.path.rstrip('/'),u.query) in urls: raise ValueError('Fonte non valida o duplicata')
+        if a['category'] not in ('Film','Serie TV','Videogiochi','Fumetti','Altro') or a['kind'] not in ('Ufficiale','Notizia','Rumor','Leak','Indiscrezione','Trailer','Smentita','Aggiornamento') or (a['kind']=='Ufficiale' and (host is None or host not in OFFICIAL)): raise ValueError('Categoria o tipologia non valida')
         for k,lo,hi in [('title',8,110),('summary',25,650),('project',0,100)]:
             v=a[k]
             if not isinstance(v,str) or not lo<=len(v)<=hi or re.search(r'https?://|[\x00-\x1f]',v,re.I): raise ValueError('Testo non valido')
@@ -39,7 +51,7 @@ def validate(data):
             credit=a['image_credit']
             if not isinstance(credit,str) or not credit.strip() or len(credit)>180 or re.search(r'https?://|[\x00-\x1f]',credit,re.I): raise ValueError('Credito immagine non valido')
         if internal_ref(a): raise ValueError('Riferimento interno non consentito')
-        ids.add(a['id']);urls.add((host,u.path.rstrip('/'),u.query))
+        ids.add(a['id']);host is None or urls.add((host,u.path.rstrip('/'),u.query))
     return data
 
 def read(path):
