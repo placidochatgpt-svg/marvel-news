@@ -20,6 +20,17 @@ def open_host(host):
     if any(('.'+host).find('.'+k+'.')>=0 for k in SOURCES): return False
     return not any(host==b or host.endswith('.'+b) for b in BLOCKED_HOSTS)
 
+EMBED_ACCOUNTS={'x':{'MarvelStudios','Marvel','Avengers','MarvelAnimation','DisneyPlus','SonyPictures','SpiderManMovie','MarvelGames','Disney','DisneyParks','insomniacgames','PlayStation'},'instagram':{'marvelstudios','marvel','avengers','marvelanimation','disneyplus','sonypictures','spidermanmovie','disneyparks'}}
+def clean_embed(e):
+    """Incorporamento ufficiale: YouTube (nocookie) o post di account ufficiali X/Instagram."""
+    if not isinstance(e,dict): raise ValueError('Embed non valido')
+    p=e.get('provider'); keys={'provider','id','credit'}|({'account'} if p in ('x','instagram') else set())
+    if set(e)!=keys: raise ValueError('Embed non valido')
+    i=e['id']; c=e['credit']
+    ok=isinstance(i,str) and ((p=='youtube' and re.fullmatch(r'[A-Za-z0-9_-]{11}',i)) or (p=='x' and re.fullmatch(r'[0-9]{5,25}',i) and e['account'] in EMBED_ACCOUNTS['x']) or (p=='instagram' and re.fullmatch(r'[A-Za-z0-9_-]{5,40}',i) and e['account'] in EMBED_ACCOUNTS['instagram']))
+    if not ok or not isinstance(c,str) or not 3<=len(c.strip())<=180 or re.search(r'https?://|[\x00-\x1f]',c,re.I): raise ValueError('Embed non valido')
+    return {k:e[k] for k in ('provider','id','account','credit') if k in e}
+
 FIELDS=set('id date source source_url featured breaking title summary category kind project spoiler'.split())
 
 def date(s):
@@ -32,7 +43,7 @@ def validate(data):
     if not isinstance(data,dict) or set(data)!={'schema','exported_at','items'} or data['schema']!='marvel-news-published-v1' or not isinstance(data['items'],list) or len(data['items'])>500: raise ValueError('Schema pubblico non valido')
     date(data['exported_at']); ids=set(); urls=set()
     for a in data['items']:
-        if not isinstance(a,dict) or set(a) not in (FIELDS,FIELDS|{'image_url','image_credit'}): raise ValueError('Campi non pubblici o mancanti')
+        if not isinstance(a,dict) or not FIELDS<=set(a) or (set(a)-FIELDS) not in (set(),{'image_url','image_credit'},{'embed'},{'image_url','image_credit','embed'}): raise ValueError('Campi non pubblici o mancanti')
         if not isinstance(a['id'],str) or not re.fullmatch('[a-f0-9]{16}',a['id']) or a['id'] in ids: raise ValueError('ID non valido o duplicato')
         date(a['date'])
         if a['source_url']=='':
@@ -50,6 +61,7 @@ def validate(data):
             if not isinstance(a['image_url'],str) or not re.fullmatch(r'media/[a-f0-9]{64}\.(jpg|png|webp)',a['image_url']): raise ValueError('Percorso immagine non valido')
             credit=a['image_credit']
             if not isinstance(credit,str) or not credit.strip() or len(credit)>180 or re.search(r'https?://|[\x00-\x1f]',credit,re.I): raise ValueError('Credito immagine non valido')
+        if 'embed' in a: clean_embed(a['embed'])
         if internal_ref(a): raise ValueError('Riferimento interno non consentito')
         ids.add(a['id']);host is None or urls.add((host,u.path.rstrip('/'),u.query))
     return data

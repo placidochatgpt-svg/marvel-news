@@ -1,6 +1,6 @@
 {
   "schema": "marvel-news-published-v1",
-  "exported_at": "2026-12-12T18:44:43+00:00",
+  "exported_at": "2026-12-12T19:09:19+00:00",
   "items": [
     {
       "id": "f4b4a132389409ad",
@@ -14,7 +14,9 @@
       "category": "Film",
       "kind": "Notizia",
       "project": "Avengers: Doomsday",
-      "spoiler": false
+      "spoiler": false,
+      "image_url": "media/9ddeb113fa0f599e1a38dfcee1d99363f22c2597807deba9d87c9609a048b5f5.jpg",
+      "image_credit": "Andrew Garfield nel 2023, foto d'archivio · drlovell (Flickr) · Wikimedia Commons · CC BY-SA 2.0"
     },
     {
       "id": "c102e3966cdd6bc7",
@@ -42,7 +44,9 @@
       "category": "Film",
       "kind": "Notizia",
       "project": "Avengers: Secret Wars",
-      "spoiler": false
+      "spoiler": false,
+      "image_url": "media/faf6c3db4c6adf1037e182b525034795a55766930ee7de659de1dc968d03d4b2.jpg",
+      "image_credit": "Anthony e Joe Russo by Gage Skidmore · Comic-Con 2013, foto d'archivio · Wikimedia Commons · CC BY-SA 3.0"
     },
     {
       "id": "af024f5d9dbb6bf1",
@@ -56,7 +60,12 @@
       "category": "Serie TV",
       "kind": "Notizia",
       "project": "Your Friendly Neighborhood Spider-Man",
-      "spoiler": false
+      "spoiler": false,
+      "embed": {
+        "provider": "youtube",
+        "id": "N3J2JRQg040",
+        "credit": "Trailer ufficiale della prima stagione · Marvel Entertainment su YouTube"
+      }
     },
     {
       "id": "90c46b0662134b57",
@@ -70,7 +79,12 @@
       "category": "Film",
       "kind": "Notizia",
       "project": "Avengers: Doomsday",
-      "spoiler": false
+      "spoiler": false,
+      "embed": {
+        "provider": "youtube",
+        "id": "Wb8Tq_HD4E8",
+        "credit": "Trailer finale ufficiale di «Avengers: Doomsday» · Marvel Entertainment su YouTube"
+      }
     },
     {
       "id": "be901485fb4c7472",
@@ -84,7 +98,9 @@
       "category": "Altro",
       "kind": "Ufficiale",
       "project": "Avengers: Doomsday",
-      "spoiler": false
+      "spoiler": false,
+      "image_url": "media/31e5a6969507f6be815a1d682e6006505110ce1a792f615e7d5db3dcee7a7830.jpg",
+      "image_credit": "Avengers Campus, Disney California Adventure (2023), foto d'archivio · FASTILY · Wikimedia Commons · CC BY-SA 4.0"
     },
     {
       "id": "35f5911532db2329",
@@ -114,7 +130,12 @@
       "category": "Film",
       "kind": "Trailer",
       "project": "Avengers: Doomsday",
-      "spoiler": false
+      "spoiler": false,
+      "embed": {
+        "provider": "youtube",
+        "id": "qfp8ZMglYvQ",
+        "credit": "Clip ufficiale correlata «We've Got Trust Issues» · Marvel Entertainment su YouTube"
+      }
     },
     {
       "id": "64f205b32ddfb4ff",
@@ -144,7 +165,9 @@
       "category": "Film",
       "kind": "Notizia",
       "project": "Avengers: Doomsday",
-      "spoiler": false
+      "spoiler": false,
+      "image_url": "media/043497b072f66bfa2435848f7968a26de1896348999c9f0c748c3d44c4258b4c.jpg",
+      "image_credit": "Sebastian Stan by Gage Skidmore · Comic-Con 2019, foto d'archivio · Wikimedia Commons · CC BY-SA 3.0"
     }
   ]
 }
