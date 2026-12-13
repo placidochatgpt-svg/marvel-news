@@ -1,7 +1,26 @@
 {
   "schema": "marvel-news-published-v1",
-  "exported_at": "2026-12-13T13:44:59+00:00",
+  "exported_at": "2026-12-13T15:43:55+00:00",
   "items": [
+    {
+      "id": "639c9697bad5e9c1",
+      "date": "2026-12-13T14:13:51+00:00",
+      "source": "cartierfilms24.wixsite.com",
+      "source_url": "https://cartierfilms24.wixsite.com/my-site-1/post/exclusive-rumors-and-details-for-avengers-secret-wars",
+      "featured": false,
+      "breaking": false,
+      "title": "Avengers: Secret Wars, Silver Surfer e Galactus potrebbero tornare",
+      "summary": "Silver Surfer e Galactus potrebbero ricomparire in «Avengers: Secret Wars». Secondo il blog cartierfilms24, che ha raccolto alcune indiscrezioni sul film, i due personaggi visti in «I Fantastici Quattro: Gli inizi» sarebbero tra quelli inclusi nel nuovo capitolo corale dei Marvel Studios, che dovrebbe iniziare le riprese il 6 gennaio.",
+      "category": "Film",
+      "kind": "Rumor",
+      "project": "Avengers: Secret Wars",
+      "spoiler": false,
+      "embed": {
+        "provider": "photo",
+        "url": "https://pbs.twimg.com/media/HZbgI8Vb0AA_Yvh?format=jpg&name=large",
+        "credit": "Foto: via social"
+      }
+    },
     {
       "id": "01fdf285e64155fd",
       "date": "2026-12-13T13:40:26+00:00",
