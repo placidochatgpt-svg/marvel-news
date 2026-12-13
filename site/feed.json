@@ -1,7 +1,27 @@
 {
   "schema": "marvel-news-published-v1",
-  "exported_at": "2026-12-13T13:06:22+00:00",
+  "exported_at": "2026-12-13T13:16:12+00:00",
   "items": [
+    {
+      "id": "6882d493fd94a08c",
+      "date": "2026-12-13T13:09:01+00:00",
+      "source": "Redazione",
+      "source_url": "",
+      "featured": false,
+      "breaking": false,
+      "title": "Avengers: Doomsday, nuovo promo con Kelsey Grammer, David Harbour e James Marsden",
+      "summary": "Un nuovo promo di «Avengers: Doomsday» mette in scena Kelsey Grammer, David Harbour, James Marsden, Hannah John-Kamen e Lewis Pullman. Il video riunisce volti provenienti da angoli diversi dell'universo Marvel a pochi giorni dall'uscita del film dei fratelli Russo, attesa nelle sale statunitensi il 18 dicembre.",
+      "category": "Film",
+      "kind": "Notizia",
+      "project": "Avengers: Doomsday",
+      "spoiler": false,
+      "embed": {
+        "provider": "video",
+        "url": "https://video.twimg.com/amplify_video/2132100231273881600/vid/avc1/1280x720/v789u2e3lSHFiMmx.mp4",
+        "poster": "https://pbs.twimg.com/amplify_video_thumb/2132100231273881600/img/BzAWnNdvMMPwnwzd.jpg",
+        "credit": "Video: via social"
+      }
+    },
     {
       "id": "5a7afbe769215bb3",
       "date": "2026-12-13T13:04:19+00:00",
