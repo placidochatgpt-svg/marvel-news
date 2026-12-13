@@ -1,7 +1,26 @@
 {
   "schema": "marvel-news-published-v1",
-  "exported_at": "2026-12-13T01:02:13+00:00",
+  "exported_at": "2026-12-13T01:50:49+00:00",
   "items": [
+    {
+      "id": "638f22712bb8dcb2",
+      "date": "2026-12-13T01:30:00+00:00",
+      "source": "Redazione",
+      "source_url": "",
+      "featured": false,
+      "breaking": false,
+      "title": "Chris Evans: in «Avengers: Doomsday» Steve Rogers è vestito da civile, «è solo un uomo»",
+      "summary": "Chris Evans ha raccontato un dettaglio del ritorno di Steve Rogers in «Avengers: Doomsday» che lo ha colpito in particolare: il personaggio compare in abiti civili. «C'è qualcosa che mi piace davvero nel fatto che in questo film indossi abiti civili. Si vede che è solo un uomo», ha dichiarato l'attore in un'intervista ad ABS-CBN News.",
+      "category": "Film",
+      "kind": "Notizia",
+      "project": "Avengers: Doomsday",
+      "spoiler": false,
+      "embed": {
+        "provider": "photo",
+        "url": "https://pbs.twimg.com/media/HZWvGTla0AA3vAs?format=jpg&name=large",
+        "credit": "Foto: via social · fonte citata: ABSCBNNews"
+      }
+    },
     {
       "id": "f210b529a8025188",
       "date": "2026-12-13T01:00:03+00:00",
