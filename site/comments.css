@@ -25,3 +25,34 @@
 .mif-comment-remove{font:12px system-ui,sans-serif;color:#c7a6af;border:0;background:transparent;padding:5px 0;cursor:pointer;margin:0}
 .mif-comment-status:empty{display:none}
 @media(max-width:600px){.mif-news-comments{padding:12px;margin:16px 0}.mif-comments-title{font-size:19px}.mif-comment-item{padding:9px;gap:8px}.mif-comment-avatar{width:32px;height:32px;flex-basis:32px}}
+
+/* Social discussions and public profiles, shared by feed and article pages. */
+.mif-comment-thread{min-width:0}.mif-comment-actions{display:flex;align-items:center;gap:6px;flex-wrap:wrap;margin-top:8px}
+.mif-comment-action,.mif-comment-author-link,.mif-comment-profile-button{font:inherit;cursor:pointer;background:transparent;border:0;margin:0;padding:0;color:inherit;min-width:0}
+.mif-comment-action{font-size:12px;padding:5px 8px;min-height:32px;border-radius:6px;color:#b8c5d5;border:1px solid #ffffff20}
+.mif-comment-action:hover,.mif-comment-action:focus-visible{background:#242d3d;color:#fff}.mif-comment-like[aria-pressed=true]{color:#ff8794;border-color:#ff647780}
+.mif-comment-author-link{font-weight:800;font-size:13px;color:#e5b86b;text-align:left;overflow-wrap:anywhere}.mif-comment-author-link:hover{text-decoration:underline}
+.mif-comment-profile-button{flex:none;display:grid;place-items:center;align-self:start;border-radius:50%}
+.mif-comment-profile-button:focus-visible,.mif-comment-author-link:focus-visible{outline:2px solid #e5b86b;outline-offset:3px}
+.mif-comment-replies{border-left:2px solid #ffffff19;margin:8px 0 0 14px;padding-left:9px;display:grid;gap:8px;min-width:0}
+.mif-comment-reply-host:empty{display:none}.mif-comment-reply-host .mif-comment-input{min-height:65px}
+.mif-public-dialog{box-sizing:border-box;width:min(680px,calc(100% - 24px));max-height:88dvh;overflow:auto;border:1px solid #d5a86280;border-radius:15px;background:#141a26;color:#e9edf4;padding:0;font:15px/1.5 system-ui,sans-serif}
+.mif-public-dialog::backdrop{background:#000b;backdrop-filter:blur(4px)}
+.mif-public-dialog-head{position:sticky;top:0;z-index:5;display:flex;align-items:center;justify-content:space-between;gap:10px;padding:12px 16px;background:#141a26;border-bottom:1px solid #ffffff19}
+.mif-public-dialog-head h2{font-size:18px;margin:0}.mif-public-dialog-head button{margin:0}
+.mif-public-dialog-body{padding:14px;min-width:0}.mif-public-banner{min-height:138px;display:flex;align-items:center;gap:30px;padding:28px 25px;box-sizing:border-box;border:1px solid #ffffff25;border-radius:12px;background:#202b3d;background-size:cover;background-position:center;overflow:visible}
+.mif-public-face{position:relative;display:grid;place-items:center;isolation:isolate;width:88px;height:88px;flex:0 0 88px;box-sizing:border-box;border:2px solid transparent;border-radius:50%}
+.mif-public-face.has-frame{border-color:var(--mif-frame);box-shadow:0 0 14px var(--mif-frame)}
+.mif-public-avatar{width:100%;height:100%;object-fit:contain;position:relative;z-index:2;border-radius:50%}
+.mif-public-effect{position:absolute;width:158%;height:158%;top:50%;left:50%;transform:translate(-50%,-50%);pointer-events:none;z-index:1}
+.mif-public-effect svg{width:100%;height:100%;display:block;overflow:visible}
+.mif-public-identity{flex:1;min-width:0}.mif-public-name-row{display:flex;align-items:center;gap:5px;flex-wrap:wrap}.mif-public-name{font-size:22px;overflow-wrap:anywhere;line-height:1.2;margin:0;color:#fff;text-shadow:0 1px 5px #000}
+.mif-public-title{font-size:15px;font-weight:800;margin:6px 0;text-shadow:0 1px 5px #000}.mif-public-level{font-size:12px;font-weight:800;color:#ffd36b}
+.mif-public-insignia{display:inline-grid;place-items:center;width:34px;height:34px;flex:none;min-width:0}.mif-public-insignia img,.mif-public-insignia svg{width:100%;height:100%;object-fit:contain}
+.mif-public-sprite{width:100%;height:100%;background-image:url('/account/insignia/icons-atlas.webp?v=1');background-size:400% 600%;background-repeat:no-repeat}
+.mif-public-objective{display:grid;place-items:center;width:90%;height:90%;border:2px double var(--mif-medal-color);border-radius:50%;color:var(--mif-medal-color);background:#192233;font-size:18px;font-weight:800}
+.mif-public-stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:7px;margin:14px 0}
+.mif-public-stat{min-width:0;text-align:center;padding:10px 4px;background:#0e1420;border:1px solid #ffffff16;border-radius:8px}.mif-public-stat strong,.mif-public-stat small{display:block;overflow-wrap:anywhere}.mif-public-stat strong{font-size:21px;color:#e5b86b}.mif-public-stat small{font-size:11px;color:#b7c4d6}
+.mif-public-profile h4{font-size:15px;color:#e5b86b;margin:18px 0 8px}.mif-public-custom{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px}.mif-public-custom-row{background:#101622;border-radius:7px;padding:8px;min-width:0}.mif-public-custom-row small,.mif-public-custom-row strong{display:block;font-size:11px;overflow-wrap:anywhere}.mif-public-custom-row small{color:#aab8ca}.mif-public-custom-row strong{font-size:12px;color:#e1e9f4}
+.mif-public-medals{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px}.mif-public-medal-card{display:flex;flex-direction:column;align-items:center;text-align:center;gap:4px;padding:8px 3px;background:#101622;border:1px solid #ffffff16;border-radius:8px;min-width:0}.mif-public-medal-card .mif-public-insignia{width:46px;height:46px}.mif-public-medal-card small{font-size:10px;overflow-wrap:anywhere}
+@media(max-width:600px){.mif-comment-replies{margin-left:7px;padding-left:6px}.mif-public-dialog-body{padding:10px}.mif-public-banner{gap:20px;padding:22px 14px}.mif-public-face{width:66px;height:66px;flex-basis:66px}.mif-public-name{font-size:18px}.mif-public-insignia{width:26px;height:26px}.mif-public-medals{grid-template-columns:repeat(3,minmax(0,1fr))}}
