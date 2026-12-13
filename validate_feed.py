@@ -100,8 +100,8 @@ def check_media(path,data):
         ext=p.suffix
         valid=(ext=='.png' and raw.startswith(b'\x89PNG\r\n\x1a\n') and raw.endswith(b'IEND\xaeB`\x82')) or (ext=='.jpg' and raw.startswith(b'\xff\xd8\xff') and raw.endswith(b'\xff\xd9')) or (ext=='.webp' and len(raw)>=16 and raw[:4]==b'RIFF' and raw[8:12]==b'WEBP' and int.from_bytes(raw[4:8],'little')+8==len(raw))
         if not valid: raise ValueError('Formato immagine non valido')
-    allowed={'index.html','feed.json','.nojekyll'}|({'media'} if folder.exists() else set())
-    if {p.name for p in site.iterdir()}!=allowed or any((site/n).is_symlink() or not (site/n).is_file() for n in ('index.html','feed.json','.nojekyll')): raise ValueError('File pubblici inattesi')
+    allowed={'index.html','feed.json','.nojekyll','comments.js','comments.css'}|({'media'} if folder.exists() else set())
+    if {p.name for p in site.iterdir()}!=allowed or any((site/n).is_symlink() or not (site/n).is_file() for n in ('index.html','feed.json','.nojekyll','comments.js','comments.css')): raise ValueError('File pubblici inattesi')
 
 if __name__=='__main__':
     try:
