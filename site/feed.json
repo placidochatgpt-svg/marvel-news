@@ -1,7 +1,46 @@
 {
   "schema": "marvel-news-published-v1",
-  "exported_at": "2026-12-13T18:03:45+00:00",
+  "exported_at": "2026-12-13T18:30:18+00:00",
   "items": [
+    {
+      "id": "d8965108915ab7df",
+      "date": "2026-12-13T18:18:24+00:00",
+      "source": "Redazione",
+      "source_url": "",
+      "featured": false,
+      "breaking": false,
+      "title": "Avengers: Doomsday, nuovo sguardo al Doctor Doom",
+      "summary": "Nuove immagini mostrano il Doctor Doom di «Avengers: Doomsday», il villain al centro del prossimo grande evento dei Marvel Studios. Il film dei fratelli Russo arriverà nelle sale statunitensi il 18 dicembre.",
+      "category": "Film",
+      "kind": "Notizia",
+      "project": "Avengers: Doomsday",
+      "spoiler": false,
+      "embed": {
+        "provider": "video",
+        "url": "https://video.twimg.com/amplify_video/2132178325707894784/vid/avc1/1394x720/iZnDeLI1sMVXAiUo.mp4",
+        "poster": "https://pbs.twimg.com/amplify_video_thumb/2132178325707894784/img/kZzFseYfHGn2YjaY.jpg",
+        "credit": "Video: via social"
+      }
+    },
+    {
+      "id": "ae1ac91ea8f37819",
+      "date": "2026-12-13T18:17:41+00:00",
+      "source": "Redazione",
+      "source_url": "",
+      "featured": false,
+      "breaking": false,
+      "title": "Avengers: Doomsday, ecco il nuovo poster dedicato agli X-Men",
+      "summary": "Gli X-Men si prendono la scena in un nuovo poster di «Avengers: Doomsday». La locandina, dedicata ai mutanti che entreranno nel crossover dei Marvel Studios diretto da Joe e Anthony Russo, arriva a pochi giorni dall'uscita del film, attesa nelle sale statunitensi il 18 dicembre.",
+      "category": "Film",
+      "kind": "Notizia",
+      "project": "Avengers: Doomsday",
+      "spoiler": false,
+      "embed": {
+        "provider": "photo",
+        "url": "https://pbs.twimg.com/media/HZcEu4gaMAANtao?format=jpg&name=large",
+        "credit": "Foto: via social"
+      }
+    },
     {
       "id": "0f787350f77902d7",
       "date": "2026-12-13T18:00:40+00:00",
