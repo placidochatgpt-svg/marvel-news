@@ -1,7 +1,46 @@
 {
   "schema": "marvel-news-published-v1",
-  "exported_at": "2026-12-13T04:17:11+00:00",
+  "exported_at": "2026-12-13T13:06:22+00:00",
   "items": [
+    {
+      "id": "5a7afbe769215bb3",
+      "date": "2026-12-13T13:04:19+00:00",
+      "source": "Redazione",
+      "source_url": "",
+      "featured": false,
+      "breaking": false,
+      "title": "Avengers: Doomsday, nuova immagine di Paul Rudd nei panni di Ant-Man",
+      "summary": "È stata diffusa una nuova immagine di Paul Rudd nei panni di Scott Lang, alias Ant-Man, in «Avengers: Doomsday». L'attore torna così a vestire il costume del supereroe capace di rimpicciolirsi nel nuovo capitolo corale dei Marvel Studios, atteso nelle sale statunitensi il 18 dicembre.",
+      "category": "Film",
+      "kind": "Notizia",
+      "project": "Avengers: Doomsday",
+      "spoiler": false,
+      "embed": {
+        "provider": "photo",
+        "url": "https://pbs.twimg.com/media/HZa9Ai0bIAA1N9C?format=jpg&name=large",
+        "credit": "Foto: via social"
+      }
+    },
+    {
+      "id": "bfb4ebd5f52705cc",
+      "date": "2026-12-13T12:44:52+00:00",
+      "source": "Redazione",
+      "source_url": "",
+      "featured": false,
+      "breaking": false,
+      "title": "Avengers: Doomsday, nuovo sguardo a Thor e Steve Rogers in un video",
+      "summary": "Un nuovo video di «Avengers: Doomsday» offre un altro sguardo a Thor e Steve Rogers, interpretati da Chris Hemsworth e Chris Evans, di nuovo insieme sullo schermo. Il film, diretto da Joe e Anthony Russo, si avvicina all'uscita nelle sale fissata per il 18 dicembre negli Stati Uniti.",
+      "category": "Film",
+      "kind": "Notizia",
+      "project": "Avengers: Doomsday",
+      "spoiler": false,
+      "embed": {
+        "provider": "video",
+        "url": "https://video.twimg.com/amplify_video/2132081546098085888/vid/avc1/640x360/rtiCebSHANZaWNQC.mp4",
+        "poster": "https://pbs.twimg.com/amplify_video_thumb/2132081546098085888/img/UPF9_ub_1f6CYD4j.jpg",
+        "credit": "Video: via social"
+      }
+    },
     {
       "id": "4875d02f0d9fd239",
       "date": "2026-12-13T04:00:00+00:00",
