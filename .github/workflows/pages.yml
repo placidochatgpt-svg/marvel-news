@@ -26,6 +26,33 @@ jobs:
         env:
           SITE_BASE: ${{ steps.pages.outputs.base_url }}
         run: python3 build_site.py --output _site --base-url "$SITE_BASE"
+      - name: Add shared account navigation to all published pages
+        run: |
+          python - <<'PY'
+          import re
+          from pathlib import Path
+          css='<link rel="stylesheet" href="/account/portal-account.css?v=1">'
+          js='<script type="module" src="/account/portal-account.js?v=2"></script>'
+          entry='<div class="mif-account-bar"><a class="mif-account-entry" data-account-entry href="/account/?test=1"><span class="mif-account-icon" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="8" r="3.5"/><path d="M5 20v-2a7 7 0 0 1 14 0v2"/></svg><img hidden width="24" height="24" alt=""></span><span data-account-label>Accedi / Registrati</span><small data-account-beta>Beta</small></a></div>'
+          count=0
+          for p in Path('_site').rglob('*.html'):
+              s=p.read_text(encoding='utf-8')
+              if 'data-account-entry' not in s:
+                  m=re.search(r'<nav\b[^>]*\bid=["\'](?:mif-navigation|mif-article-nav|site-nav)["\'][^>]*>[\s\S]*?</nav>',s)
+                  if not m:
+                      if p==Path('_site/index.html'): raise ValueError('Main navigation missing')
+                      continue
+                  before=s
+                  s=s[:m.end()-6]+entry+s[m.end()-6:]
+                  assert s.count('</head>')==1 and s.count('</body>')==1
+                  s=s.replace('</head>',css+'</head>',1).replace('</body>',js+'</body>',1)
+                  assert s.replace(entry,'',1).replace(css,'',1).replace(js,'',1)==before
+                  p.write_text(s,encoding='utf-8')
+              assert s.count('data-account-entry')==1
+              count+=1
+          assert count>=2
+          print('Account navigation added to',count,'news pages')
+          PY
       - uses: actions/upload-pages-artifact@v3
         with:
           path: _site
