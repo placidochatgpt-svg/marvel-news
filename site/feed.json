@@ -1,7 +1,26 @@
 {
   "schema": "marvel-news-published-v1",
-  "exported_at": "2026-12-13T00:03:56+00:00",
+  "exported_at": "2026-12-13T00:42:22+00:00",
   "items": [
+    {
+      "id": "e0ea98dd5f9dd9a4",
+      "date": "2026-12-13T00:30:00+00:00",
+      "source": "Redazione",
+      "source_url": "",
+      "featured": false,
+      "breaking": false,
+      "title": "Kevin Feige spiega il senso di «Endgame Encore»: ricordare l'esperienza della sala",
+      "summary": "Kevin Feige ha spiegato perché Marvel Studios ha riportato «Avengers: Endgame» con il titolo «Endgame Encore». «Abbiamo ridistribuito Avengers: Endgame e l'abbiamo chiamato Endgame Encore. Il motivo è che volevamo ricordare alle persone com'era quell'esperienza», ha dichiarato il presidente dei Marvel Studios in un'intervista all'emittente sudcoreana YTN, in vista dell'uscita di «Avengers: Doomsday».",
+      "category": "Film",
+      "kind": "Notizia",
+      "project": "Avengers: Endgame",
+      "spoiler": false,
+      "embed": {
+        "provider": "photo",
+        "url": "https://pbs.twimg.com/media/HZWxNvcaYAAMrms?format=jpg&name=large",
+        "credit": "Foto: via social"
+      }
+    },
     {
       "id": "874291314d4b871b",
       "date": "2026-12-13T00:00:02+00:00",
