@@ -1,7 +1,45 @@
 {
   "schema": "marvel-news-published-v1",
-  "exported_at": "2026-12-13T15:49:24+00:00",
+  "exported_at": "2026-12-13T16:01:19+00:00",
   "items": [
+    {
+      "id": "73543cab27362545",
+      "date": "2026-12-13T15:58:10+00:00",
+      "source": "Redazione",
+      "source_url": "",
+      "featured": false,
+      "breaking": false,
+      "title": "Avengers: Secret Wars, Noah Jupe sarebbe Franklin Richards da adulto",
+      "summary": "Noah Jupe potrebbe interpretare una versione adulta di Franklin Richards in «Avengers: Secret Wars». Secondo il blog cartierfilms24, l'attore britannico sarebbe in lizza per il ruolo del figlio di Reed Richards e Sue Storm nel prossimo film corale dei Marvel Studios.",
+      "category": "Film",
+      "kind": "Rumor",
+      "project": "Avengers: Secret Wars",
+      "spoiler": false,
+      "embed": {
+        "provider": "photo",
+        "url": "https://pbs.twimg.com/media/HZbkyJSaAAAdzCz?format=jpg&name=large",
+        "credit": "Foto: via social"
+      }
+    },
+    {
+      "id": "62785c56e41e8b74",
+      "date": "2026-12-13T15:56:07+00:00",
+      "source": "Redazione",
+      "source_url": "",
+      "featured": false,
+      "breaking": false,
+      "title": "Avengers: Doomsday, record di prevendite: oltre 160 milioni di dollari",
+      "summary": "«Avengers: Doomsday» ha già venduto biglietti per oltre 160 milioni di dollari per il weekend d'apertura tra Stati Uniti e Canada. Secondo Global Box Office si tratta di un nuovo record per le prevendite: il film supera «Spider-Man: Brand New Day», fermo a oltre 150 milioni, e «Avengers: Endgame», che aveva superato i 130 milioni.",
+      "category": "Film",
+      "kind": "Notizia",
+      "project": "Avengers: Doomsday",
+      "spoiler": false,
+      "embed": {
+        "provider": "photo",
+        "url": "https://pbs.twimg.com/media/HZbkTykbkAA99n7?format=jpg&name=large",
+        "credit": "Foto: via social"
+      }
+    },
     {
       "id": "d46fd631d681490b",
       "date": "2026-12-13T15:41:42+00:00",
