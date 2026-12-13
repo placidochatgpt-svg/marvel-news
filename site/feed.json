@@ -1,7 +1,45 @@
 {
   "schema": "marvel-news-published-v1",
-  "exported_at": "2026-12-13T15:43:55+00:00",
+  "exported_at": "2026-12-13T15:49:24+00:00",
   "items": [
+    {
+      "id": "d46fd631d681490b",
+      "date": "2026-12-13T15:41:42+00:00",
+      "source": "Redazione",
+      "source_url": "",
+      "featured": false,
+      "breaking": false,
+      "title": "Avengers: Secret Wars, ruolo di primo piano per la Jean Grey di Sadie Sink",
+      "summary": "La Jean Grey di Sadie Sink potrebbe avere un ruolo importante in «Avengers: Secret Wars». Secondo il blog cartierfilms24, il personaggio degli X-Men sarebbe tra quelli inclusi nel film e potrebbe avere «un ruolo più ampio» rispetto ad altri. Lo stesso blog indica che Noah Jupe sarebbe in lizza per una versione adulta di Franklin Richards.",
+      "category": "Film",
+      "kind": "Rumor",
+      "project": "Avengers: Secret Wars",
+      "spoiler": false,
+      "embed": {
+        "provider": "photo",
+        "url": "https://pbs.twimg.com/media/HZbhA2NawAE341P?format=jpg&name=large",
+        "credit": "Foto: via social"
+      }
+    },
+    {
+      "id": "567e6be4afcd772b",
+      "date": "2026-12-13T15:40:38+00:00",
+      "source": "Redazione",
+      "source_url": "",
+      "featured": false,
+      "breaking": false,
+      "title": "Avengers: Secret Wars, Kit Connor potrebbe debuttare come Ciclope",
+      "summary": "Kit Connor potrebbe fare il suo debutto nei panni di Ciclope in «Avengers: Secret Wars». È quanto riporta il blog cartierfilms24, secondo cui il personaggio degli X-Men interpretato dall'attore di «Heartstopper» sarebbe tra quelli che potrebbero comparire nel film dei Marvel Studios, atteso sul set dal 6 gennaio.",
+      "category": "Film",
+      "kind": "Rumor",
+      "project": "Avengers: Secret Wars",
+      "spoiler": false,
+      "embed": {
+        "provider": "photo",
+        "url": "https://pbs.twimg.com/media/HZbgtgyaQAECkhR?format=jpg&name=large",
+        "credit": "Foto: via social"
+      }
+    },
     {
       "id": "639c9697bad5e9c1",
       "date": "2026-12-13T14:13:51+00:00",
