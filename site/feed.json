@@ -1,7 +1,45 @@
 {
   "schema": "marvel-news-published-v1",
-  "exported_at": "2026-12-13T13:35:50+00:00",
+  "exported_at": "2026-12-13T13:44:59+00:00",
   "items": [
+    {
+      "id": "01fdf285e64155fd",
+      "date": "2026-12-13T13:40:26+00:00",
+      "source": "Redazione",
+      "source_url": "",
+      "featured": false,
+      "breaking": false,
+      "title": "Avengers: Doomsday, Doctor Doom avverte: «Incontrerete tutti il vostro destino»",
+      "summary": "«È giunto il momento, incontrerete tutti il vostro Destino»: è la frase pronunciata da Doctor Doom in «Avengers: Doomsday», accompagnata da una nuova immagine del villain interpretato da Robert Downey Jr. Il film dei fratelli Russo debutterà nelle sale statunitensi il 18 dicembre.",
+      "category": "Film",
+      "kind": "Notizia",
+      "project": "Avengers: Doomsday",
+      "spoiler": false,
+      "embed": {
+        "provider": "photo",
+        "url": "https://pbs.twimg.com/media/HZbFRDTb0AAKFHM?format=jpg&name=large",
+        "credit": "Foto: via social"
+      }
+    },
+    {
+      "id": "1a02a7d73bce5e13",
+      "date": "2026-12-13T13:39:49+00:00",
+      "source": "Redazione",
+      "source_url": "",
+      "featured": false,
+      "breaking": false,
+      "title": "Avengers: Doomsday, nuova immagine di Thor",
+      "summary": "Una nuova immagine di «Avengers: Doomsday» mostra Thor, il Dio del Tuono interpretato da Chris Hemsworth, pronto a tornare in azione nel film corale dei Marvel Studios. Diretto da Joe e Anthony Russo, il film arriverà nelle sale statunitensi il 18 dicembre.",
+      "category": "Film",
+      "kind": "Notizia",
+      "project": "Avengers: Doomsday",
+      "spoiler": false,
+      "embed": {
+        "provider": "photo",
+        "url": "https://pbs.twimg.com/media/HZbFIkfa8AAVd0j?format=jpg&name=large",
+        "credit": "Foto: via social"
+      }
+    },
     {
       "id": "7bd981b037751e8e",
       "date": "2026-12-13T13:29:14+00:00",
