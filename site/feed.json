@@ -1,7 +1,26 @@
 {
   "schema": "marvel-news-published-v1",
-  "exported_at": "2026-12-12T23:34:49+00:00",
+  "exported_at": "2026-12-13T00:03:56+00:00",
   "items": [
+    {
+      "id": "874291314d4b871b",
+      "date": "2026-12-13T00:00:02+00:00",
+      "source": "Redazione",
+      "source_url": "",
+      "featured": false,
+      "breaking": false,
+      "title": "Channing Tatum racconta le dimensioni enormi di «Avengers: Doomsday»",
+      "summary": "Channing Tatum descrive la scala imponente della produzione di «Avengers: Doomsday». «Non c'è niente di simile. Letteralmente, non esiste niente di simile. È enorme. E c'erano tipo tre o quattro unità diverse al lavoro contemporaneamente», ha dichiarato l'attore in un'intervista a Kino TV. Il film arriva nelle sale il 18 dicembre.",
+      "category": "Film",
+      "kind": "Notizia",
+      "project": "Avengers: Doomsday",
+      "spoiler": false,
+      "embed": {
+        "provider": "photo",
+        "url": "https://pbs.twimg.com/media/HZWwU0GaMAAMeHT?format=jpg&name=large",
+        "credit": "Foto: via social"
+      }
+    },
     {
       "id": "1beb36bc831e962a",
       "date": "2026-12-12T23:30:01+00:00",
