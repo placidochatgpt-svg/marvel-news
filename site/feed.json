@@ -1,7 +1,26 @@
 {
   "schema": "marvel-news-published-v1",
-  "exported_at": "2026-12-13T02:48:58+00:00",
+  "exported_at": "2026-12-13T03:02:52+00:00",
   "items": [
+    {
+      "id": "341d9a4b714dd0d1",
+      "date": "2026-12-13T03:00:03+00:00",
+      "source": "Redazione",
+      "source_url": "",
+      "featured": false,
+      "breaking": false,
+      "title": "Kevin Feige: in «Avengers: Doomsday» ci sono «30 o 40 star del cinema»",
+      "summary": "Riunire il cast di «Avengers: Doomsday» è stata una sfida: secondo Kevin Feige, nel film compaiono «circa 30 o 40 star del cinema». «Questa è la difficoltà, ma è anche il divertimento, perché è quando li metti insieme sul set che nasce qualcosa di davvero speciale», ha dichiarato il presidente dei Marvel Studios in un'intervista all'emittente sudcoreana YTN.",
+      "category": "Film",
+      "kind": "Notizia",
+      "project": "Avengers: Doomsday",
+      "spoiler": false,
+      "embed": {
+        "provider": "photo",
+        "url": "https://pbs.twimg.com/media/HZWy0K_aEAACC8u?format=jpg&name=large",
+        "credit": "Foto: via social"
+      }
+    },
     {
       "id": "65cf347ee79c08b9",
       "date": "2026-12-13T02:30:01+00:00",
