@@ -1,7 +1,26 @@
 {
   "schema": "marvel-news-published-v1",
-  "exported_at": "2026-12-13T23:34:44+00:00",
+  "exported_at": "2026-12-13T23:43:18+00:00",
   "items": [
+    {
+      "id": "e14f95abd67dbc3a",
+      "date": "2026-12-13T23:30:00+00:00",
+      "source": "Redazione",
+      "source_url": "",
+      "featured": false,
+      "breaking": false,
+      "title": "Avengers: Doomsday racconterà luci e ombre del multiverso, dicono i Russo",
+      "summary": "«Avengers: Doomsday» esplorerà sia le opportunità sia i problemi del multiverso. Lo hanno spiegato Joe e Anthony Russo: «Ci sono cose meravigliose, cose entusiasmanti, possibilità uniche che nessuno di noi avrebbe potuto immaginare e che si possono trovare nel multiverso, ma ci sono anche dei problemi», hanno dichiarato i registi parlando del nuovo film dei Marvel Studios.",
+      "category": "Film",
+      "kind": "Notizia",
+      "project": "Avengers: Doomsday",
+      "spoiler": false,
+      "embed": {
+        "provider": "photo",
+        "url": "https://pbs.twimg.com/media/HZb9LWSbgAAqFZ-?format=jpg&name=large",
+        "credit": "Foto: via social"
+      }
+    },
     {
       "id": "1ad0c45430e85166",
       "date": "2026-12-13T19:18:06+00:00",
