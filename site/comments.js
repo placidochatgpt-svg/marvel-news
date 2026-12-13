@@ -1,7 +1,7 @@
 /* Shared discussion for feed detail and permanent article pages. */
 import {COSMETIC_REWARDS,OBJECTIVE_MEDALS,THRESHOLDS,passState} from '/account/site-progression.js?v=7';
 import {effectMarkup} from '/account/pass-effects.js?v=5';
-import {insigniaArt,illustratedIconLevels,atlasIconLevels} from '/account/pass-insignia.js?v=3';
+import {insigniaArt,illustratedIconLevels,atlasIconLevels} from '/account/pass-insignia.js?v=4';
 const selector='[data-mif-comments]',drafts=new Map(),mounted=new WeakMap(),live=new Set();
 let client=null,session=null,sessionReady=false,authEpoch=0,subscription=null;
 const el=(tag,cls='',text='')=>{const n=document.createElement(tag);if(cls)n.className=cls;if(text)n.textContent=text;return n};
@@ -81,8 +81,7 @@ const publicRewards=[...COSMETIC_REWARDS,...OBJECTIVE_MEDALS];
 function cosmetic(type,level){return publicRewards.find(r=>r.type===type&&r.level===Number(level))||null;}
 function profileInsignia(r){
  const box=el('span','mif-public-insignia');box.title=r.name;box.setAttribute('role','img');box.setAttribute('aria-label',r.name);box.style.setProperty('--mif-medal-color',r.color);
- if(r.extra){box.append(el('span','mif-public-objective',r.mark));}
- else if(r.type==='icon'&&illustratedIconLevels.has(r.level)){const img=el('img');img.src='/account/insignia/icon-'+r.level+'.webp?v=1';img.alt='';box.append(img);}
+ if(r.type==='icon'&&illustratedIconLevels.has(r.level)){const img=el('img');img.src='/account/insignia/icon-'+r.level+'.webp?v=1';img.alt='';box.append(img);}
  else if(r.type==='icon'&&atlasIconLevels.has(r.level)){const n=atlasIconLevels.get(r.level),sprite=el('span','mif-public-sprite');sprite.style.backgroundPosition=((n%4)*100/3)+'% '+(Math.floor(n/4)*20)+'%';box.append(sprite);}
  else box.innerHTML=insigniaArt(r,'mifpub'+(++profileSerial))||'';
  return box;
