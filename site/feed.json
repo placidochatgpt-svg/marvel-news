@@ -1,7 +1,26 @@
 {
   "schema": "marvel-news-published-v1",
-  "exported_at": "2026-12-13T03:02:52+00:00",
+  "exported_at": "2026-12-13T03:36:24+00:00",
   "items": [
+    {
+      "id": "52ffbeaeeb305d43",
+      "date": "2026-12-13T03:30:01+00:00",
+      "source": "Redazione",
+      "source_url": "",
+      "featured": false,
+      "breaking": false,
+      "title": "Channing Tatum: «Sul set di Avengers: Doomsday guardavo Patrick Stewart e Ian McKellen a bocca aperta»",
+      "summary": "Channing Tatum racconta di essere rimasto senza parole davanti a Patrick Stewart e Ian McKellen sul set di «Avengers: Doomsday». «Mi sedevo sul pavimento e li guardavo dal basso, entrambi con i loro costumi addosso: era qualcosa di totalmente surreale», ha dichiarato l'attore in un'intervista a Kino TV.",
+      "category": "Film",
+      "kind": "Notizia",
+      "project": "Avengers: Doomsday",
+      "spoiler": false,
+      "embed": {
+        "provider": "photo",
+        "url": "https://pbs.twimg.com/media/HZWzWEXbcAA2X07?format=jpg&name=large",
+        "credit": "Foto: via social"
+      }
+    },
     {
       "id": "341d9a4b714dd0d1",
       "date": "2026-12-13T03:00:03+00:00",
