@@ -1,7 +1,65 @@
 {
   "schema": "marvel-news-published-v1",
-  "exported_at": "2026-12-13T13:16:12+00:00",
+  "exported_at": "2026-12-13T13:35:50+00:00",
   "items": [
+    {
+      "id": "7bd981b037751e8e",
+      "date": "2026-12-13T13:29:14+00:00",
+      "source": "Redazione",
+      "source_url": "",
+      "featured": false,
+      "breaking": false,
+      "title": "Avengers: Doomsday, una nuova immagine dal film",
+      "summary": "Prosegue la promozione di «Avengers: Doomsday» con una nuova immagine tratta dal film dei Marvel Studios. Il kolossal diretto da Joe e Anthony Russo debutterà nelle sale statunitensi il 18 dicembre.",
+      "category": "Film",
+      "kind": "Notizia",
+      "project": "Avengers: Doomsday",
+      "spoiler": false,
+      "embed": {
+        "provider": "photo",
+        "url": "https://pbs.twimg.com/media/HZbCtPcbAAAVXAE?format=jpg&name=large",
+        "credit": "Foto: via social"
+      }
+    },
+    {
+      "id": "890cb3fca6252578",
+      "date": "2026-12-13T13:20:24+00:00",
+      "source": "Redazione",
+      "source_url": "",
+      "featured": false,
+      "breaking": false,
+      "title": "Avengers: Doomsday, nuova immagine di Ciclope",
+      "summary": "Una nuova immagine di «Avengers: Doomsday» mostra Ciclope, il leader degli X-Men interpretato da James Marsden, che torna nel ruolo nel film dei fratelli Russo. L'uscita nelle sale statunitensi è fissata per il 18 dicembre.",
+      "category": "Film",
+      "kind": "Notizia",
+      "project": "Avengers: Doomsday",
+      "spoiler": false,
+      "embed": {
+        "provider": "photo",
+        "url": "https://pbs.twimg.com/media/HZbAsJ5bMAImWQ2?format=jpg&name=large",
+        "credit": "Foto: via social"
+      }
+    },
+    {
+      "id": "c64f8a19fe37fc30",
+      "date": "2026-12-13T13:16:26+00:00",
+      "source": "Redazione",
+      "source_url": "",
+      "featured": false,
+      "breaking": false,
+      "title": "Avengers: Doomsday, ecco un nuovo teaser del film dei Marvel Studios",
+      "summary": "È arrivato un nuovo teaser di «Avengers: Doomsday», l'ennesimo video promozionale diffuso nella settimana che precede il debutto. Il nuovo capitolo corale dei Marvel Studios, diretto da Joe e Anthony Russo, arriverà nelle sale statunitensi il 18 dicembre.",
+      "category": "Film",
+      "kind": "Notizia",
+      "project": "Avengers: Doomsday",
+      "spoiler": false,
+      "embed": {
+        "provider": "video",
+        "url": "https://video.twimg.com/amplify_video/2132102298717556736/vid/avc1/1280x720/CaH5Lshn_yqEunO_.mp4",
+        "poster": "https://pbs.twimg.com/amplify_video_thumb/2132102298717556736/img/1frP9vRp-R2eQlbB.jpg",
+        "credit": "Video: via social"
+      }
+    },
     {
       "id": "6882d493fd94a08c",
       "date": "2026-12-13T13:09:01+00:00",
