@@ -1,7 +1,26 @@
 {
   "schema": "marvel-news-published-v1",
-  "exported_at": "2026-12-13T00:42:22+00:00",
+  "exported_at": "2026-12-13T01:02:13+00:00",
   "items": [
+    {
+      "id": "f210b529a8025188",
+      "date": "2026-12-13T01:00:03+00:00",
+      "source": "Redazione",
+      "source_url": "",
+      "featured": false,
+      "breaking": false,
+      "title": "Chris Evans: «Non è lo scudo a fare di Steve Rogers Captain America»",
+      "summary": "Chris Evans torna a riflettere su Steve Rogers, il personaggio che riprende in «Avengers: Doomsday». «Ciò che rendeva Steve Captain America non era uno scudo. Non era una stella sul petto. Era chi era», ha dichiarato l'attore in un'intervista ad ABS-CBN News, rilasciata durante il tour promozionale del film.",
+      "category": "Film",
+      "kind": "Notizia",
+      "project": "Avengers: Doomsday",
+      "spoiler": false,
+      "embed": {
+        "provider": "photo",
+        "url": "https://pbs.twimg.com/media/HZWt4SSbQAAFbUt?format=jpg&name=large",
+        "credit": "Foto: via social · fonte citata: ABSCBNNews"
+      }
+    },
     {
       "id": "e0ea98dd5f9dd9a4",
       "date": "2026-12-13T00:30:00+00:00",
