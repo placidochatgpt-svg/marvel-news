@@ -16,8 +16,7 @@ def embed_html(e):
     cap=f'<figcaption>{esc(e["credit"])}</figcaption>'
     if e['provider']=='photo': return f'<figure class="embed"><img src="{esc(e["url"])}" alt="" loading="lazy" referrerpolicy="no-referrer" style="max-width:100%;height:auto">{cap}</figure>'
     if e['provider']=='video':
-        doc='<!doctype html><meta name="referrer" content="no-referrer"><style>html,body{margin:0;height:100%;background:#000}video{width:100%;height:100%;object-fit:contain;display:block}</style><video controls playsinline preload="metadata" poster="'+esc(e["poster"])+'" src="'+esc(e["url"])+'"></video>'
-        return f'<figure class="embed"><div style="position:relative;aspect-ratio:16/9;background:#000"><iframe srcdoc="{esc(doc)}" title="{esc(e["credit"])}" loading="lazy" sandbox allow="fullscreen" allowfullscreen style="position:absolute;inset:0;width:100%;height:100%;border:0"></iframe></div>{cap}</figure>'
+        return f'<figure class="embed"><video controls playsinline webkit-playsinline preload="none" poster="{esc(e["poster"])}" aria-label="{esc(e["credit"])}" style="display:block;width:100%;aspect-ratio:16/9;object-fit:contain;background:#000"><source src="{esc(e["url"])}" type="video/mp4"></video>{cap}<a href="{esc(e["url"])}" target="_blank" rel="noopener noreferrer">Apri il video originale ↗</a></figure>'
     if e['provider']=='youtube':
         return f'<figure class="embed"><div style="position:relative;aspect-ratio:16/9;background:#000"><iframe src="https://www.youtube-nocookie.com/embed/{esc(e["id"])}" title="{esc(e["credit"])}" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; fullscreen" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen style="position:absolute;inset:0;width:100%;height:100%;border:0"></iframe></div>{cap}</figure>'
     url=f'https://x.com/{e["account"]}/status/{e["id"]}' if e['provider']=='x' else f'https://www.instagram.com/p/{e["id"]}/'
@@ -61,7 +60,7 @@ def build(source,dest,url,now=None):
         img=''
         if a.get('image_url'):
             schema['image']=base+a['image_url'];img=f'<figure><img src="{esc(schema["image"])}" alt=""><figcaption>{credit_html(a["image_credit"])}</figcaption></figure>'
-        if not img and a.get('embed'): img=embed_html(a['embed'])
+        if a.get('embed') and (not img or a['embed']['provider'] in ('video','youtube')): img=embed_html(a['embed'])
         warning=''
         body=f'<header><a href="{esc(base)}">Marvel News</a> · <a href="{esc(base+"archivio/")}">Archivio</a></header><main><article><small>{esc(a["kind"])} · {esc(a["category"])} · {esc(a["project"])}</small><h1>{esc(a["title"])}</h1><p>Pubblicato <time datetime="{esc(a["date"])}">{esc(a["date"])}</time></p>{warning}{img}<p>{esc(a["summary"])}</p>{source_html(a)}</article><section class="mif-news-comments" data-mif-comments="{esc(a["id"])}"></section></main><footer>Marvel Italia Fans · Progetto indipendente</footer>'
         folder=dest/'notizie'/a['id'];folder.mkdir(parents=True,exist_ok=True);(folder/'index.html').write_text(page(a['title']+' · Marvel News',a['summary'],url,body,schema,portal_base=base),encoding='utf-8');count+=1
