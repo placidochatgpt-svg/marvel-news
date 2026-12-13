@@ -32,7 +32,7 @@ jobs:
           import re
           from pathlib import Path
           css='<link rel="stylesheet" href="/account/portal-account.css?v=3">'
-          js='<script type="module" src="/account/portal-account.js?v=9"></script>'
+          js='<script type="module" src="/account/portal-account.js?v=10"></script>'
           entry='<div class="mif-account-bar"><a class="mif-account-entry" data-account-entry href="/account/?test=1"><span class="mif-account-icon" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="8" r="3.5"/><path d="M5 20v-2a7 7 0 0 1 14 0v2"/></svg><img hidden width="24" height="24" alt=""></span><span data-account-label>Accedi / Registrati</span><small data-account-beta>Beta</small></a></div>'
           count=0
           for p in Path('_site').rglob('*.html'):
