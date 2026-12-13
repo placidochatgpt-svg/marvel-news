@@ -1,7 +1,123 @@
 {
   "schema": "marvel-news-published-v1",
-  "exported_at": "2026-12-13T18:49:32+00:00",
+  "exported_at": "2026-12-13T19:28:30+00:00",
   "items": [
+    {
+      "id": "1ad0c45430e85166",
+      "date": "2026-12-13T19:18:06+00:00",
+      "source": "Redazione",
+      "source_url": "",
+      "featured": false,
+      "breaking": false,
+      "title": "James Marsden: «Non pensavo che \"To me, my X-Men\" sarebbe stata la battuta del trailer»",
+      "summary": "James Marsden, che torna nei panni di Ciclope in «Avengers: Doomsday», ha commentato il successo della sua battuta «To me, my X-Men» nel trailer del film: «Non mi aspettavo che sarebbe diventata la frase più importante del trailer. È emozionante, entusiasmante e travolgente. Mi rende orgoglioso», ha dichiarato l'attore.",
+      "category": "Film",
+      "kind": "Notizia",
+      "project": "Avengers: Doomsday",
+      "spoiler": false,
+      "embed": {
+        "provider": "photo",
+        "url": "https://pbs.twimg.com/media/HZcSjoZaYAAF-m0?format=jpg&name=large",
+        "credit": "Foto: via social"
+      }
+    },
+    {
+      "id": "60e30be7149c54ad",
+      "date": "2026-12-13T19:14:09+00:00",
+      "source": "Redazione",
+      "source_url": "",
+      "featured": false,
+      "breaking": false,
+      "title": "Avengers: Doomsday, una nuova immagine di Robert Downey Jr. come Doctor Doom",
+      "summary": "È stato diffuso un nuovo sguardo a Robert Downey Jr. nei panni di Doctor Doom, il villain di «Avengers: Doomsday». Il crossover dei Marvel Studios diretto da Joe e Anthony Russo debutterà nelle sale statunitensi il 18 dicembre.",
+      "category": "Film",
+      "kind": "Notizia",
+      "project": "Avengers: Doomsday",
+      "spoiler": false,
+      "embed": {
+        "provider": "video",
+        "url": "https://video.twimg.com/amplify_video/2132192354115457024/vid/avc1/1394x720/__WMq1PITQNBE_aX.mp4",
+        "poster": "https://pbs.twimg.com/amplify_video_thumb/2132192354115457024/img/nHDJjtg3iJ2Hs0av.jpg",
+        "credit": "Video: via social"
+      }
+    },
+    {
+      "id": "60aaa2f57b9fbec8",
+      "date": "2026-12-13T19:12:32+00:00",
+      "source": "Redazione",
+      "source_url": "",
+      "featured": false,
+      "breaking": false,
+      "title": "Avengers: Doomsday, Robert Downey Jr.: Doctor Doom è lo Stregone Supremo",
+      "summary": "Robert Downey Jr. ha rivelato che in «Avengers: Doomsday» il suo Doctor Doom ricopre il ruolo di Stregone Supremo, titolo che nel Marvel Cinematic Universe è legato ai più potenti maestri delle arti mistiche. Il film dei fratelli Russo arriverà nelle sale il 18 dicembre.",
+      "category": "Film",
+      "kind": "Notizia",
+      "project": "Avengers: Doomsday",
+      "spoiler": false,
+      "embed": {
+        "provider": "photo",
+        "url": "https://pbs.twimg.com/media/HZcRRTmaoAAMMr3?format=jpg&name=large",
+        "credit": "Foto: via social"
+      }
+    },
+    {
+      "id": "d842f48297689990",
+      "date": "2026-12-13T18:55:41+00:00",
+      "source": "Redazione",
+      "source_url": "",
+      "featured": false,
+      "breaking": false,
+      "title": "Avengers: Doomsday, Magneto sfida Doctor Doom: «Sarò la tua fine»",
+      "summary": "In un nuovo estratto di «Avengers: Doomsday», Magneto affronta Doctor Doom con una battuta destinata a far discutere: «Non sono un uomo, sono un mutante e sarò la tua fine». Lo scontro tra i due personaggi è uno dei momenti più attesi del crossover dei Marvel Studios, in sala dal 18 dicembre.",
+      "category": "Film",
+      "kind": "Notizia",
+      "project": "Avengers: Doomsday",
+      "spoiler": false,
+      "embed": {
+        "provider": "photo",
+        "url": "https://pbs.twimg.com/media/HZcNaSFbsAEP9Kq?format=jpg&name=large",
+        "credit": "Foto: via social"
+      }
+    },
+    {
+      "id": "9765b29fdfa24300",
+      "date": "2026-12-13T18:55:03+00:00",
+      "source": "Redazione",
+      "source_url": "",
+      "featured": false,
+      "breaking": false,
+      "title": "Avengers: Doomsday, un nuovo sguardo ai poteri magici di Doctor Doom",
+      "summary": "Un nuovo filmato di «Avengers: Doomsday» mostra in azione la magia di Doctor Doom, il villain interpretato da Robert Downey Jr. Il film dei Marvel Studios debutterà nelle sale statunitensi il 18 dicembre.",
+      "category": "Film",
+      "kind": "Notizia",
+      "project": "Avengers: Doomsday",
+      "spoiler": false,
+      "embed": {
+        "provider": "photo",
+        "url": "https://pbs.twimg.com/media/HZcNSORacAAEzJd?format=jpg&name=large",
+        "credit": "Foto: via social"
+      }
+    },
+    {
+      "id": "3c7f799105a6776b",
+      "date": "2026-12-13T18:53:24+00:00",
+      "source": "Redazione",
+      "source_url": "",
+      "featured": false,
+      "breaking": false,
+      "title": "Avengers: Doomsday, ecco una nuova clip del film",
+      "summary": "È stata diffusa una nuova clip di «Avengers: Doomsday», il crossover dei Marvel Studios diretto da Joe e Anthony Russo con Robert Downey Jr. nei panni di Doctor Doom. Il film arriverà nelle sale statunitensi il 18 dicembre.",
+      "category": "Film",
+      "kind": "Notizia",
+      "project": "Avengers: Doomsday",
+      "spoiler": false,
+      "embed": {
+        "provider": "video",
+        "url": "https://video.twimg.com/amplify_video/2132187123788943360/vid/avc1/1280x720/RrfcYLI2SfirM9du.mp4",
+        "poster": "https://pbs.twimg.com/amplify_video_thumb/2132187123788943360/img/XYQsdzqiTn1WVtoS.jpg",
+        "credit": "Video: via social"
+      }
+    },
     {
       "id": "cc30ff19d2885569",
       "date": "2026-12-13T18:35:57+00:00",
