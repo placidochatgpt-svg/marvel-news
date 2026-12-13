@@ -1,6 +1,6 @@
 {
   "schema": "marvel-news-published-v1",
-  "exported_at": "2026-12-13T01:50:49+00:00",
+  "exported_at": "2026-12-13T02:15:55+00:00",
   "items": [
     {
       "id": "638f22712bb8dcb2",
@@ -305,6 +305,25 @@
         "url": "https://video.twimg.com/amplify_video/2131500045438685184/vid/avc1/720x1280/GqBHUfK7tFlu6Gpv.mp4",
         "poster": "https://pbs.twimg.com/amplify_video_thumb/2131500045438685184/img/doQFgaFdnqSqZZ1J.jpg",
         "credit": "Video: via social"
+      }
+    },
+    {
+      "id": "73385e712f13cccf",
+      "date": "2026-12-10T10:00:00+00:00",
+      "source": "omelete.com.br",
+      "source_url": "https://www.omelete.com.br/filmes/vingadores-doutor-destino-irmaos-russo-dizem-que-doutor-destino-sera-inspirado-por-dracula-e-frankenstein",
+      "featured": false,
+      "breaking": false,
+      "title": "I Russo: il Doctor Doom di «Avengers: Doomsday» nasce dalla narrativa gotica",
+      "summary": "Joe e Anthony Russo spiegano l'atmosfera cupa che circonda Victor von Doom in «Avengers: Doomsday». «Amiamo anche la narrativa gotica», ha dichiarato Joe Russo in un'intervista al sito brasiliano Omelete, citando come riferimenti i personaggi di Bram Stoker e Mary Shelley, cioè Dracula e Frankenstein. Secondo il regista, attorno a Doom c'è un'aura che «solo Robert Downey poteva portare» e che porta il personaggio agli «estremi gotici». L'obiettivo, ha aggiunto, era costruire un villain «nella grande tradizione» di quelle figure.",
+      "category": "Film",
+      "kind": "Notizia",
+      "project": "Avengers: Doomsday",
+      "spoiler": false,
+      "embed": {
+        "provider": "photo",
+        "url": "https://pbs.twimg.com/media/HZWxyK_aoAAKPyO?format=jpg&name=large",
+        "credit": "Foto: via social · fonte citata: omelete"
       }
     },
     {
