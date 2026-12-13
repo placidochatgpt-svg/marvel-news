@@ -1,7 +1,26 @@
 {
   "schema": "marvel-news-published-v1",
-  "exported_at": "2026-12-13T02:15:55+00:00",
+  "exported_at": "2026-12-13T02:48:58+00:00",
   "items": [
+    {
+      "id": "65cf347ee79c08b9",
+      "date": "2026-12-13T02:30:01+00:00",
+      "source": "Redazione",
+      "source_url": "",
+      "featured": false,
+      "breaking": false,
+      "title": "Kevin Feige: per vedere «Avengers: Doomsday» non servono compiti a casa",
+      "summary": "Per godersi «Avengers: Doomsday» non è necessario recuperare tutto il Marvel Cinematic Universe. «Se avete visto un film degli Avengers, probabilmente è sufficiente per venire a vederne un altro. Questa è la nostra linea ufficiale», ha dichiarato Kevin Feige, presidente dei Marvel Studios, in un'intervista all'emittente sudcoreana YTN.",
+      "category": "Film",
+      "kind": "Notizia",
+      "project": "Avengers: Doomsday",
+      "spoiler": false,
+      "embed": {
+        "provider": "photo",
+        "url": "https://pbs.twimg.com/media/HZWyKZza0AAogFC?format=jpg&name=large",
+        "credit": "Foto: via social"
+      }
+    },
     {
       "id": "638f22712bb8dcb2",
       "date": "2026-12-13T01:30:00+00:00",
