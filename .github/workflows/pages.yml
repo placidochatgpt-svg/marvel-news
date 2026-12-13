@@ -24,7 +24,7 @@ jobs:
         id: pages
       - name: Build indexable site
         env:
-          SITE_BASE: ${{ steps.pages.outputs.base_url }}
+          SITE_BASE: https://marvelitaliafans.it/marvel-news/
         run: python3 build_site.py --output _site --base-url "$SITE_BASE"
       - name: Add shared account navigation to all published pages
         run: |
