@@ -1,6 +1,6 @@
 {
   "schema": "marvel-news-published-v1",
-  "exported_at": "2026-12-13T19:28:30+00:00",
+  "exported_at": "2026-12-13T23:34:44+00:00",
   "items": [
     {
       "id": "1ad0c45430e85166",
@@ -843,6 +843,25 @@
       "embed": {
         "provider": "photo",
         "url": "https://pbs.twimg.com/media/HZWxyK_aoAAKPyO?format=jpg&name=large",
+        "credit": "Foto: via social · fonte citata: omelete"
+      }
+    },
+    {
+      "id": "a33c0ad642debe7f",
+      "date": "2026-12-09T10:00:00+00:00",
+      "source": "omelete.com.br",
+      "source_url": "https://www.omelete.com.br/filmes/vingadores-doutor-destino-irmaos-russo-multiverso-opiniao-fas-entrevista",
+      "featured": false,
+      "breaking": false,
+      "title": "Avengers: Doomsday, i Russo: «Il film è un giudizio sul multiverso»",
+      "summary": "Joe e Anthony Russo considerano «Avengers: Doomsday» una resa dei conti con il multiverso. In un'intervista esclusiva a Omelete realizzata a Londra, Joe Russo ha spiegato che il Victor von Doom di Robert Downey Jr. è un personaggio capace di incarnare l'idea stessa del multiverso, ricordando che anche nei fumetti ha «un problema multiversale». «Credo che questo film sia una riflessione e un giudizio sul multiverso», ha dichiarato il regista, ammettendo che la Saga del Multiverso ha diviso i fan del MCU.",
+      "category": "Film",
+      "kind": "Notizia",
+      "project": "Avengers: Doomsday",
+      "spoiler": false,
+      "embed": {
+        "provider": "photo",
+        "url": "https://pbs.twimg.com/media/HZb5hdObcAAQQWg?format=jpg&name=large",
         "credit": "Foto: via social · fonte citata: omelete"
       }
     },
