@@ -38,7 +38,7 @@ def portal_nav(base):
 def page(title,desc,canonical,body,schema=None,portal_base=None):
     if portal_base: body=portal_nav(portal_base)+'<div class="article-page-content">'+body+'</div>'
     progress_scope='<script src="/account/progress-scope.js?v=1"></script><script>window.MIFProgress.watch();</script>' if portal_base else ''
-    progress_script='<script type="module" src="/account/portal-account.js?v=17"></script>' if portal_base else ''
+    progress_script='<script type="module" src="/account/portal-account.js?v=18"></script>' if portal_base else ''
     comments_assets='' if schema is None else '<link rel="stylesheet" href="/marvel-news/comments.css?v=2">'
     comments_script='' if schema is None else '<script type="module" src="/marvel-news/comments.js?v=4"></script>'
     ld='' if schema is None else '<script type="application/ld+json">'+json.dumps(schema,ensure_ascii=False).replace('<','\\u003c').replace('>','\\u003e').replace('&','\\u0026')+'</script>'
