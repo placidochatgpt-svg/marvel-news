@@ -1,6 +1,6 @@
 {
   "schema": "marvel-news-published-v1",
-  "exported_at": "2026-12-14T10:36:11+00:00",
+  "exported_at": "2026-12-14T11:00:30+00:00",
   "items": [
     {
       "id": "5455c25b66a9a794",
@@ -1093,6 +1093,408 @@
       }
     },
     {
+      "id": "a602e40e0b724e11",
+      "date": "2026-12-11T13:47:00+00:00",
+      "source": "comicbookmovie.com",
+      "source_url": "https://comicbookmovie.com/avengers/avengers-secret-wars/benedict-cumberbatch-cant-talk-about-avengers-doomsday-but-pretty-much-confirms-secret-wars-return-a231463",
+      "featured": false,
+      "breaking": false,
+      "title": "Benedict Cumberbatch lascia intendere il ritorno di Doctor Strange in «Avengers: Secret Wars»",
+      "summary": "Benedict Cumberbatch ha raccontato di stare preparando un paio di progetti per il prossimo anno: «Uno è uno spettacolo teatrale e l'altro è un film in cui potrei esserci o non esserci». L'attore ha aggiunto di dover restare misterioso; il film a cui si riferisce è «Avengers: Secret Wars», dove tornerebbe nei panni di Doctor Strange.",
+      "category": "Film",
+      "kind": "Notizia",
+      "project": "Avengers: Secret Wars",
+      "spoiler": false,
+      "embed": {
+        "provider": "photo",
+        "url": "https://pbs.twimg.com/media/HZOEAY7bkAA_Ba_?format=jpg&name=large",
+        "credit": "Foto: via social"
+      }
+    },
+    {
+      "id": "7c925df413158025",
+      "date": "2026-12-11T06:30:00+00:00",
+      "source": "Redazione",
+      "source_url": "",
+      "featured": false,
+      "breaking": false,
+      "title": "Chris Hemsworth: in «Doomsday» torna un Thor più maturo e stoico",
+      "summary": "Chris Hemsworth descrive il Thor di «Avengers: Doomsday» come più maturo: «Questo film è un ritorno a una versione più matura e stoica, con la comprensione del bisogno di farsi avanti e di essere un leader, ma anche un padre», ha dichiarato in dichiarazioni riportate da ABS-CBN News.",
+      "category": "Film",
+      "kind": "Notizia",
+      "project": "Avengers: Doomsday",
+      "spoiler": false,
+      "embed": {
+        "provider": "photo",
+        "url": "https://pbs.twimg.com/media/HZO9IPGbQAAzHCt?format=jpg&name=large",
+        "credit": "Foto: via social · fonte citata: ABSCBNNews"
+      }
+    },
+    {
+      "id": "49c7376eb22dc257",
+      "date": "2026-12-11T06:00:02+00:00",
+      "source": "Redazione",
+      "source_url": "",
+      "featured": false,
+      "breaking": false,
+      "title": "Chris Hemsworth: Captain America che solleva Mjolnir fu un'aggiunta dell'ultimo minuto in «Endgame»",
+      "summary": "Secondo Chris Hemsworth, la scena di «Avengers: Endgame» in cui Captain America solleva Mjolnir è stata aggiunta all'ultimo momento. «Credo sia stata una cosa davvero dell'ultimo minuto, che hanno infilato nella sceneggiatura», ha detto l'attore a Nine.",
+      "category": "Film",
+      "kind": "Notizia",
+      "project": "Avengers: Endgame",
+      "spoiler": false,
+      "embed": {
+        "provider": "photo",
+        "url": "https://pbs.twimg.com/media/HZO9BeGbYAAT54A?format=jpg&name=large",
+        "credit": "Foto: via social · fonte citata: ninecomau"
+      }
+    },
+    {
+      "id": "3772bcc51a9010f0",
+      "date": "2026-12-11T05:20:49+00:00",
+      "source": "Redazione",
+      "source_url": "",
+      "featured": false,
+      "breaking": false,
+      "title": "Avengers: Doomsday, nuovo sguardo a Doctor Doom in una breve animazione",
+      "summary": "Nuovo sguardo a Doctor Doom in «Avengers: Doomsday», con una breve animazione dedicata al personaggio interpretato da Robert Downey Jr.",
+      "category": "Film",
+      "kind": "Notizia",
+      "project": "Avengers: Doomsday",
+      "spoiler": false,
+      "embed": {
+        "provider": "video",
+        "url": "https://video.twimg.com/tweet_video/HZO_uT_agAA3LcW.mp4",
+        "poster": "https://pbs.twimg.com/tweet_video_thumb/HZO_uT_agAA3LcW.jpg",
+        "credit": "Video: via social"
+      }
+    },
+    {
+      "id": "164df2ea7d3533de",
+      "date": "2026-12-11T05:17:49+00:00",
+      "source": "Redazione",
+      "source_url": "",
+      "featured": false,
+      "breaking": false,
+      "title": "Avengers: Doomsday, un altro teaser prima dell'uscita del 18 dicembre",
+      "summary": "Un altro teaser di «Avengers: Doomsday» è stato pubblicato a pochi giorni dall'arrivo del film nelle sale, previsto per il 18 dicembre.",
+      "category": "Film",
+      "kind": "Trailer",
+      "project": "Avengers: Doomsday",
+      "spoiler": false,
+      "embed": {
+        "provider": "video",
+        "url": "https://video.twimg.com/amplify_video/2131257105298640896/vid/avc1/1280x720/co5VnKgwIuovz9Ax.mp4",
+        "poster": "https://pbs.twimg.com/amplify_video_thumb/2131257105298640896/img/WhxQtLg2JhT_UYDC.jpg",
+        "credit": "Video: via social"
+      }
+    },
+    {
+      "id": "73a51f00c5805261",
+      "date": "2026-12-11T05:13:12+00:00",
+      "source": "Redazione",
+      "source_url": "",
+      "featured": false,
+      "breaking": false,
+      "title": "Disponibile la colonna sonora originale di «Avengers: Doomsday»",
+      "summary": "È disponibile in streaming la colonna sonora originale di «Avengers: Doomsday», in vista dell'uscita del film nelle sale il 18 dicembre.",
+      "category": "Film",
+      "kind": "Notizia",
+      "project": "Avengers: Doomsday",
+      "spoiler": false,
+      "embed": {
+        "provider": "photo",
+        "url": "https://pbs.twimg.com/media/HZO9_vLbQAAZycq?format=jpg&name=large",
+        "credit": "Foto: via social"
+      }
+    },
+    {
+      "id": "cec87ce4dedff895",
+      "date": "2026-12-11T05:00:01+00:00",
+      "source": "Redazione",
+      "source_url": "",
+      "featured": false,
+      "breaking": false,
+      "title": "Hayley Atwell: tornare nel MCU come Peggy Carter è «un privilegio e una responsabilità»",
+      "summary": "Hayley Atwell ha raccontato cosa significa tornare nel MCU nei panni di Peggy Carter: «È un onore e una cosa piuttosto insolita, per un'attrice, poter continuare a tornare», ha detto a Good Morning America, definendo il ritorno un privilegio e una responsabilità.",
+      "category": "Film",
+      "kind": "Notizia",
+      "project": "Avengers: Doomsday",
+      "spoiler": false,
+      "embed": {
+        "provider": "photo",
+        "url": "https://pbs.twimg.com/media/HZN7mHxbIAAl5ZN?format=jpg&name=large",
+        "credit": "Foto: via social · fonte citata: GMA"
+      }
+    },
+    {
+      "id": "25b1c98e45d70309",
+      "date": "2026-12-11T04:30:00+00:00",
+      "source": "Redazione",
+      "source_url": "",
+      "featured": false,
+      "breaking": false,
+      "title": "Willem Dafoe è aperto a tornare nei panni di Green Goblin",
+      "summary": "Willem Dafoe è disponibile a interpretare di nuovo Green Goblin. «Ho avuto un'ottima esperienza con Green Goblin. E se ricapitasse e avesse senso, probabilmente lo rifarei, perché è un bel personaggio», ha dichiarato l'attore a E! News.",
+      "category": "Film",
+      "kind": "Notizia",
+      "project": "Spider-Man",
+      "spoiler": false,
+      "embed": {
+        "provider": "photo",
+        "url": "https://pbs.twimg.com/media/HZOsW9xb0AARcAD?format=jpg&name=large",
+        "credit": "Foto: via social · fonte citata: enews"
+      }
+    },
+    {
+      "id": "d62cbba69ad62738",
+      "date": "2026-12-11T04:00:00+00:00",
+      "source": "Redazione",
+      "source_url": "",
+      "featured": false,
+      "breaking": false,
+      "title": "Simu Liu, prima del MCU faceva l'Uomo Ragno alle feste di compleanno dei bambini",
+      "summary": "Simu Liu ha rivelato di aver lavorato come animatore vestito da Spider-Man alle feste di compleanno dei bambini prima di entrare nel MCU. «Ero un attore squattrinato e senza lavoro, e uno dei lavori che ho fatto è stato travestirmi da Spider-Man per le feste dei bambini, per soldi», ha raccontato a Good Morning America.",
+      "category": "Film",
+      "kind": "Notizia",
+      "project": "Spider-Man",
+      "spoiler": false,
+      "embed": {
+        "provider": "photo",
+        "url": "https://pbs.twimg.com/media/HZN5vd9bgAAOM-u?format=jpg&name=large",
+        "credit": "Foto: via social · fonte citata: GMA"
+      }
+    },
+    {
+      "id": "8e185a475be73b47",
+      "date": "2026-12-11T03:30:02+00:00",
+      "source": "Redazione",
+      "source_url": "",
+      "featured": false,
+      "breaking": false,
+      "title": "Vanessa Kirby: «Ho sviluppato un profondo rispetto per i fumetti dei Fantastici Quattro»",
+      "summary": "Vanessa Kirby ha spiegato di aver sviluppato un profondo rispetto per i fumetti dei Fantastici Quattro mentre si preparava a interpretare Sue Storm: «Quando vedi un personaggio evolversi attraverso gli anni Sessanta, Settanta, Ottanta, Novanta e tanti illustratori e narratori diversi, riflette il decennio». Le parole sono state raccolte da Good Morning America.",
+      "category": "Film",
+      "kind": "Notizia",
+      "project": "Fantastici Quattro",
+      "spoiler": false,
+      "embed": {
+        "provider": "photo",
+        "url": "https://pbs.twimg.com/media/HZN4wUBagAAzEgW?format=jpg&name=large",
+        "credit": "Foto: via social · fonte citata: GMA"
+      }
+    },
+    {
+      "id": "09eb676aeeb396f8",
+      "date": "2026-12-11T03:03:46+00:00",
+      "source": "outputlag.com",
+      "source_url": "https://outputlag.com/news/doctor-doom-joins-marvel-rivals-on-january-8-2027-revealed-at-the-game-awards-2026",
+      "featured": false,
+      "breaking": false,
+      "title": "Robert Downey Jr. presenta Doctor Doom in «Marvel Rivals» ai Game Awards: giocabile dall'8 gennaio",
+      "summary": "Robert Downey Jr. è apparso ai Game Awards per presentare Doctor Doom in «Marvel Rivals». Il personaggio sarà giocabile dall'8 gennaio 2027, con il lancio della Stagione 12 del gioco.",
+      "category": "Videogiochi",
+      "kind": "Notizia",
+      "project": "Marvel Rivals",
+      "spoiler": false,
+      "embed": {
+        "provider": "photo",
+        "url": "https://pbs.twimg.com/media/HZOhG6xbIAEEIa0?format=jpg&name=large",
+        "credit": "Foto: via social"
+      }
+    },
+    {
+      "id": "9ef547d2b20cf7c7",
+      "date": "2026-12-11T03:00:05+00:00",
+      "source": "Redazione",
+      "source_url": "",
+      "featured": false,
+      "breaking": false,
+      "title": "Tom Hiddleston: prima di «Avengers: Doomsday» bisogna guardare «Loki»",
+      "summary": "Tom Hiddleston invita a recuperare «Loki» prima del film: «Loki ora è il dio delle storie. Se non avete visto Loki, tornate indietro e guardatelo, perché darà forma alla vostra prospettiva», ha detto a Good Morning America.",
+      "category": "Film",
+      "kind": "Notizia",
+      "project": "Avengers: Doomsday",
+      "spoiler": false,
+      "embed": {
+        "provider": "photo",
+        "url": "https://pbs.twimg.com/media/HZN3hGXbcAA__Z8?format=jpg&name=large",
+        "credit": "Foto: via social · fonte citata: GMA"
+      }
+    },
+    {
+      "id": "a28c9e33dcbec290",
+      "date": "2026-12-11T02:30:00+00:00",
+      "source": "Redazione",
+      "source_url": "",
+      "featured": false,
+      "breaking": false,
+      "title": "Kevin Feige: i Marvel Studios sono nati per adattarsi e cambiare i propri piani",
+      "summary": "«Siamo sempre stati costruiti per adattarci al cambiamento, che è quello che i fumetti fanno da decenni», ha dichiarato Kevin Feige in dichiarazioni riportate da ABS-CBN News, parlando dell'approccio dei Marvel Studios.",
+      "category": "Film",
+      "kind": "Notizia",
+      "project": "Marvel Studios",
+      "spoiler": false,
+      "embed": {
+        "provider": "photo",
+        "url": "https://pbs.twimg.com/media/HZNxFCRaMAAvOMl?format=jpg&name=large",
+        "credit": "Foto: via social · fonte citata: ABSCBNNews"
+      }
+    },
+    {
+      "id": "b9b8a83c8e0a7fbf",
+      "date": "2026-12-11T01:30:00+00:00",
+      "source": "Redazione",
+      "source_url": "",
+      "featured": false,
+      "breaking": false,
+      "title": "Winston Duke: la Marvel tiene il cast di «Doomsday» all'oscuro fino all'ultimo",
+      "summary": "Secondo Winston Duke, i Marvel Studios custodiscono con grande riservatezza i dettagli del film. «Ci tengono all'oscuro di molte cose fino all'ultimo secondo. Anche con le sceneggiature ne riceviamo solo delle parti», ha dichiarato l'attore a Virgin Radio UK.",
+      "category": "Film",
+      "kind": "Notizia",
+      "project": "Avengers: Doomsday",
+      "spoiler": false,
+      "embed": {
+        "provider": "photo",
+        "url": "https://pbs.twimg.com/media/HZNxb0da0AAgDsO?format=jpg&name=large",
+        "credit": "Foto: via social · fonte citata: VirginRadioUK"
+      }
+    },
+    {
+      "id": "28e07a85c9ef694e",
+      "date": "2026-12-11T01:15:00+00:00",
+      "source": "Redazione",
+      "source_url": "",
+      "featured": false,
+      "breaking": false,
+      "title": "Chris Evans: nessun pitch su Steve Rogers lo aveva entusiasmato quanto quello di «Doomsday»",
+      "summary": "Chris Evans ha raccontato di aver ascoltato negli anni diverse idee della Marvel su possibili film con Steve Rogers, ma nessuna lo aveva coinvolto come quella di «Avengers: Doomsday». «Niente era entusiasmante quanto questo pitch», ha detto l'attore a Good Morning America.",
+      "category": "Film",
+      "kind": "Notizia",
+      "project": "Avengers: Doomsday",
+      "spoiler": false,
+      "embed": {
+        "provider": "photo",
+        "url": "https://pbs.twimg.com/media/HZNvvVQacAAwd0p?format=jpg&name=large",
+        "credit": "Foto: via social · fonte citata: GMA"
+      }
+    },
+    {
+      "id": "b809bddc65812a47",
+      "date": "2026-12-11T00:38:26+00:00",
+      "source": "outputlag.com",
+      "source_url": "https://outputlag.com/news/marvels-wolverine-wins-innovation-in-accessibility-at-the-game-awards-2026",
+      "featured": false,
+      "breaking": false,
+      "title": "«Marvel's Wolverine» vince il premio per l'innovazione nell'accessibilità ai Game Awards",
+      "summary": "Il videogioco «Marvel's Wolverine» di Insomniac Games ha vinto il premio Innovation in Accessibility ai Game Awards 2026, davanti a titoli come «Forza Horizon 6» e «Gears of War: E-Day».",
+      "category": "Videogiochi",
+      "kind": "Notizia",
+      "project": "Marvel's Wolverine",
+      "spoiler": false,
+      "embed": {
+        "provider": "photo",
+        "url": "https://pbs.twimg.com/media/HZOBr9UaoAAPEmr?format=jpg&name=large",
+        "credit": "Foto: via social"
+      }
+    },
+    {
+      "id": "2dda29913b61372d",
+      "date": "2026-12-11T00:19:42+00:00",
+      "source": "Redazione",
+      "source_url": "",
+      "featured": false,
+      "breaking": false,
+      "title": "Avengers: Doomsday, nuovo sguardo a Steve Rogers e alla Cosa",
+      "summary": "Nuova immagine di «Avengers: Doomsday» con Steve Rogers e la Cosa, il personaggio dei Fantastici Quattro, nel film dei Marvel Studios in uscita il 18 dicembre.",
+      "category": "Film",
+      "kind": "Notizia",
+      "project": "Avengers: Doomsday",
+      "spoiler": true,
+      "embed": {
+        "provider": "photo",
+        "url": "https://pbs.twimg.com/media/HZN60oZagAAQj2h?format=jpg&name=large",
+        "credit": "Foto: via social"
+      }
+    },
+    {
+      "id": "d0eb27f9cf17be11",
+      "date": "2026-12-10T23:23:14+00:00",
+      "source": "Redazione",
+      "source_url": "",
+      "featured": false,
+      "breaking": false,
+      "title": "«Vi inginocchierete tutti davanti a Doom»: la frase di Doctor Doom in Doomsday",
+      "summary": "Nuova immagine promozionale di «Avengers: Doomsday» con una battuta di Doctor Doom: «You shall all kneel before Doom», ovvero «Vi inginocchierete tutti davanti a Doom».",
+      "category": "Film",
+      "kind": "Notizia",
+      "project": "Avengers: Doomsday",
+      "spoiler": false,
+      "embed": {
+        "provider": "photo",
+        "url": "https://pbs.twimg.com/media/HZNt5IQbsAADbMq?format=jpg&name=large",
+        "credit": "Foto: via social"
+      }
+    },
+    {
+      "id": "5e488bb6ccdae882",
+      "date": "2026-12-10T23:20:45+00:00",
+      "source": "Redazione",
+      "source_url": "",
+      "featured": false,
+      "breaking": false,
+      "title": "Avengers: Doomsday, è online un nuovo teaser del film",
+      "summary": "Nuovo teaser per «Avengers: Doomsday», il film dei Marvel Studios nelle sale dal 18 dicembre.",
+      "category": "Film",
+      "kind": "Trailer",
+      "project": "Avengers: Doomsday",
+      "spoiler": false,
+      "embed": {
+        "provider": "video",
+        "url": "https://video.twimg.com/amplify_video/2131167231065341952/vid/avc1/1280x720/7eFoyymi8qpE8j4i.mp4",
+        "poster": "https://pbs.twimg.com/amplify_video_thumb/2131167231065341952/img/_iMH6chLEx4GmpXW.jpg",
+        "credit": "Video: via social"
+      }
+    },
+    {
+      "id": "d86e0b4300c253a2",
+      "date": "2026-12-10T22:26:52+00:00",
+      "source": "Redazione",
+      "source_url": "",
+      "featured": false,
+      "breaking": false,
+      "title": "Doomsday al Tokyo Comic-Con: una nuova installazione con Deadpool, Wolverine, Steve Rogers e Thor",
+      "summary": "Al Tokyo Comic-Con è stata allestita una nuova installazione dedicata a «Avengers: Doomsday», con Deadpool, Wolverine, Steve Rogers, Thor e Captain America. Il film dei Marvel Studios arriva nelle sale il 18 dicembre.",
+      "category": "Film",
+      "kind": "Notizia",
+      "project": "Avengers: Doomsday",
+      "spoiler": false,
+      "embed": {
+        "provider": "photo",
+        "url": "https://pbs.twimg.com/media/HZNg_lObQAA7ipt?format=jpg&name=large",
+        "credit": "Foto: via social"
+      }
+    },
+    {
+      "id": "ae0ff80f795d0542",
+      "date": "2026-12-10T21:47:09+00:00",
+      "source": "darkhorizons.com",
+      "source_url": "https://www.darkhorizons.com/third-dune-losing-screens-to-avengers",
+      "featured": false,
+      "breaking": false,
+      "title": "Alcuni cinema sostituiscono le proiezioni di «Dune: Parte Tre» con «Avengers: Doomsday»",
+      "summary": "A una settimana dall'uscita, alcune sale stanno togliendo schermi e orari a «Dune: Part Three» per assegnarli ad «Avengers: Doomsday», secondo quanto riportato da Collider ed EmpireCityBoxOffice. Il film dei Marvel Studios arriva nelle sale il 18 dicembre.",
+      "category": "Film",
+      "kind": "Notizia",
+      "project": "Avengers: Doomsday",
+      "spoiler": false,
+      "embed": {
+        "provider": "photo",
+        "url": "https://pbs.twimg.com/media/HZN6PacaYAAzB7q?format=jpg&name=large",
+        "credit": "Foto: via social · fonte citata: Collider"
+      }
+    },
+    {
       "id": "b13a5b097ac9e5bd",
       "date": "2026-12-10T20:00:08+00:00",
       "source": "comicbook.com",
@@ -1110,6 +1512,25 @@
         "url": "https://video.twimg.com/amplify_video/2131500045438685184/vid/avc1/720x1280/GqBHUfK7tFlu6Gpv.mp4",
         "poster": "https://pbs.twimg.com/amplify_video_thumb/2131500045438685184/img/doQFgaFdnqSqZZ1J.jpg",
         "credit": "Video: via social"
+      }
+    },
+    {
+      "id": "fa8c8867e475e9a4",
+      "date": "2026-12-10T13:48:50+00:00",
+      "source": "murphysmultiverse.com",
+      "source_url": "https://www.murphysmultiverse.com/avengers-doomsday-domestic-presales-200-million-400-million-opening-weekend",
+      "featured": false,
+      "breaking": false,
+      "title": "«Avengers: Doomsday» supera i 200 milioni di dollari di prevendite negli Stati Uniti e batte «Brand New Day»",
+      "summary": "Secondo quanto riportato, «Avengers: Doomsday» ha superato i 200 milioni di dollari di prevendite sul mercato nordamericano, battendo il record di «Spider-Man: Brand New Day». Le stime indicano un totale tra i 300 e i 350 milioni di dollari, o anche più. Le cifre sono state poi superate: le prevendite mondiali hanno oltrepassato i 400 e, di recente, i 500 milioni di dollari.",
+      "category": "Film",
+      "kind": "Notizia",
+      "project": "Avengers: Doomsday",
+      "spoiler": false,
+      "embed": {
+        "provider": "photo",
+        "url": "https://pbs.twimg.com/media/HZPLNrhaIAEpZWQ?format=jpg&name=large",
+        "credit": "Foto: via social · fonte citata: Itsjat32"
       }
     },
     {
@@ -1243,6 +1664,25 @@
         "provider": "photo",
         "url": "https://pbs.twimg.com/media/HZcD-_pbgAAMdc7?format=jpg&name=large",
         "credit": "Foto: via social"
+      }
+    },
+    {
+      "id": "24c432d8457d2c24",
+      "date": "2026-12-07T06:24:18+00:00",
+      "source": "koreaherald.com",
+      "source_url": "https://www.koreaherald.com/article/10961496",
+      "featured": false,
+      "breaking": false,
+      "title": "Kevin Feige: i fan sudcoreani vedranno «Avengers: Doomsday» due giorni prima del resto del mondo",
+      "summary": "Kevin Feige ha spiegato che il pubblico della Corea del Sud potrà vedere «Avengers: Doomsday» con due giorni di anticipo rispetto alla maggior parte del mondo. «Sarete i primi al mondo a vederlo», ha detto il presidente dei Marvel Studios, aggiungendo di aver chiesto di poter andare in Corea per ritrovare quei fan.",
+      "category": "Film",
+      "kind": "Notizia",
+      "project": "Avengers: Doomsday",
+      "spoiler": false,
+      "embed": {
+        "provider": "photo",
+        "url": "https://pbs.twimg.com/media/HZNukB3bMAA3bq9?format=jpg&name=large",
+        "credit": "Foto: via social · fonte citata: ABSCBNNews"
       }
     }
   ]
