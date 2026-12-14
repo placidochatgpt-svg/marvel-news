@@ -1,7 +1,26 @@
 {
   "schema": "marvel-news-published-v1",
-  "exported_at": "2026-12-13T23:43:18+00:00",
+  "exported_at": "2026-12-14T00:14:10+00:00",
   "items": [
+    {
+      "id": "1e1f9222789c6a58",
+      "date": "2026-12-14T00:00:02+00:00",
+      "source": "Redazione",
+      "source_url": "",
+      "featured": false,
+      "breaking": false,
+      "title": "Kevin Feige: «Qualche anno fa Marvel produceva troppo, ora puntiamo sui grandi titoli»",
+      "summary": "Kevin Feige ammette che i Marvel Studios hanno esagerato con la quantità di uscite. In un'intervista concessa all'emittente sudcoreana YTN, il presidente dello studio ha dichiarato: «C'è stato un periodo, circa quattro o cinque anni fa, in cui producevamo troppa roba. Ridimensioniamoci e concentriamoci su quelli grandi». Una linea che lo studio sta seguendo con un calendario più ridotto, in vista di «Avengers: Doomsday».",
+      "category": "Film",
+      "kind": "Notizia",
+      "project": "Marvel Studios",
+      "spoiler": false,
+      "embed": {
+        "provider": "photo",
+        "url": "https://pbs.twimg.com/media/HZb9594aEAAQT1R?format=jpg&name=large",
+        "credit": "Foto: via social"
+      }
+    },
     {
       "id": "e14f95abd67dbc3a",
       "date": "2026-12-13T23:30:00+00:00",
