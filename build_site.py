@@ -39,8 +39,8 @@ def page(title,desc,canonical,body,schema=None,portal_base=None):
     if portal_base: body=portal_nav(portal_base)+'<div class="article-page-content">'+body+'</div>'
     progress_scope='<script src="/account/progress-scope.js?v=1"></script><script>window.MIFProgress.watch();</script>' if portal_base else ''
     progress_script='<script type="module" src="/account/portal-account.js?v=19"></script>' if portal_base else ''
-    comments_assets='' if schema is None else '<link rel="stylesheet" href="/marvel-news/comments.css?v=2">'
-    comments_script='' if schema is None else '<script type="module" src="/marvel-news/comments.js?v=4"></script>'
+    comments_assets='' if schema is None else '<link rel="stylesheet" href="/marvel-news/comments.css?v=3">'
+    comments_script='' if schema is None else '<script type="module" src="/marvel-news/comments.js?v=5"></script>'
     ld='' if schema is None else '<script type="application/ld+json">'+json.dumps(schema,ensure_ascii=False).replace('<','\\u003c').replace('>','\\u003e').replace('&','\\u0026')+'</script>'
     return f'<!doctype html><html lang="it"><head>{progress_scope}<meta charset="utf-8"><meta name="referrer" content="no-referrer"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{esc(title)}</title><meta name="description" content="{esc(desc)}"><link rel="canonical" href="{esc(canonical)}"><meta property="og:title" content="{esc(title)}"><meta property="og:description" content="{esc(desc)}"><meta property="og:url" content="{esc(canonical)}">{ld}<style>{STYLE}body{{max-width:none;padding:0}}.article-page-content{{max-width:780px;margin:0 auto;padding:28px;box-sizing:border-box}}@media(max-width:600px){{.article-page-content{{padding:10px}}}}</style><link rel="stylesheet" href="/portal-navigation-v4.css">{comments_assets}</head><body>{body}{progress_script}{comments_script}</body></html>'
 def build(source,dest,url,now=None):

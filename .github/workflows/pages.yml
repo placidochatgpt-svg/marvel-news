@@ -2,7 +2,7 @@ name: Publish Marvel News
 on:
   push:
     branches: [main]
-    paths: ['site/**', 'validate_feed.py', 'build_site.py', '.github/workflows/pages.yml']
+    paths: ['site/**', 'tests/**', 'validate_feed.py', 'build_site.py', '.github/workflows/pages.yml']
   schedule:
     - cron: "27 3 * * *"
   workflow_dispatch:
@@ -16,6 +16,11 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Test comment session isolation
+        run: node --test tests/*.test.mjs
       - name: Validate public files
         run: |
           python3 validate_feed.py site/feed.json

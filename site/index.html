@@ -167,7 +167,7 @@ html{scroll-padding-top:72px}
 #news-home>.hero .hero-news-art svg{display:block;width:100%;height:auto;max-height:250px;filter:drop-shadow(0 10px 20px #11101a55);animation:none!important}
 @media(min-width:701px) and (max-width:950px){#news-home>.hero .hero-news-art{flex-basis:29%}#news-home>.hero h1{font-size:clamp(62px,10vw,95px)}}
 @media(max-width:700px){#news-home>.hero .hero-copy{flex:0 0 auto;max-width:100%}#news-home>.hero .hero-news-art{position:absolute;right:-20px;bottom:-13px;width:42%;max-width:185px;opacity:.18;z-index:0}#news-home>.hero .hero-news-art svg{filter:none}}
-</style><link rel="stylesheet" href="/marvel-news/comments.css?v=2"><style>
+</style><link rel="stylesheet" href="/marvel-news/comments.css?v=3"><style>
 /* Native mobile video: no sandbox or decorative layer intercepting touches. */
 .cardtop:has(.embed-native){padding:0;aspect-ratio:16/9;height:auto;background:#000;isolation:isolate}
 .cardtop:has(.embed-native)::before,.cardtop:has(.embed-native)::after,.cardtop:has(.embed-native)>span{display:none!important}
@@ -494,4 +494,4 @@ q('jj-focus').onclick=goTo;
 document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!panel.hidden)close()});
 for(const [i,t] of topics.entries()){const b=document.createElement('button');b.type='button';b.textContent=t[0];b.onclick=()=>show(i);q('jj-topics').append(b)}
 q('jj-form').onsubmit=e=>{e.preventDefault();const input=q('jj-question'),s=input.value.toLocaleLowerCase('it').trim();if(!s)return;input.value='';if(/invent|fing|fals[oaie]/.test(s)){say('Vuoi sapere come distinguere una notizia ufficiale da un rumor? Ti mostro le categorie e le fonti.');return}const table=[[/spoiler/,6],[/rumor|leak|font|ufficial|verific/,5],[/breaking|urgent|notific/,1],[/evidenza/,2],[/trend|tendenza/,3],[/salv|seguit|preferit/,7],[/archivi|data|storico/,8],[/articol|legger|dettagli|correlat/,9],[/cerc|filtr/,4],[/aggiorn|ultim|online|notizi/,0]];let match=table.find(x=>x[0].test(s));if(match){show(match[1])}else say('Posso aiutarti a orientarti nel notiziario! Scegli un argomento qui sotto oppure chiedimi come trovare, filtrare o salvare una notizia.');};
-})();</script><script type="module" src="/account/portal-account.js?v=19"></script><script type="module" src="/marvel-news/comments.js?v=4"></script></body></html>
+})();</script><script type="module" src="/account/portal-account.js?v=19"></script><script type="module" src="/marvel-news/comments.js?v=5"></script></body></html>

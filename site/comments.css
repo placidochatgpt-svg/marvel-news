@@ -56,3 +56,9 @@
 .mif-public-profile h4{font-size:15px;color:#e5b86b;margin:18px 0 8px}.mif-public-custom{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px}.mif-public-custom-row{background:#101622;border-radius:7px;padding:8px;min-width:0}.mif-public-custom-row small,.mif-public-custom-row strong{display:block;font-size:11px;overflow-wrap:anywhere}.mif-public-custom-row small{color:#aab8ca}.mif-public-custom-row strong{font-size:12px;color:#e1e9f4}
 .mif-public-medals{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px}.mif-public-medal-card{display:flex;flex-direction:column;align-items:center;text-align:center;gap:4px;padding:8px 3px;background:#101622;border:1px solid #ffffff16;border-radius:8px;min-width:0}.mif-public-medal-card .mif-public-insignia{width:46px;height:46px}.mif-public-medal-card small{font-size:10px;overflow-wrap:anywhere}
 @media(max-width:600px){.mif-comment-replies{margin-left:7px;padding-left:6px}.mif-public-dialog-body{padding:10px}.mif-public-banner{gap:20px;padding:22px 14px}.mif-public-face{width:66px;height:66px;flex-basis:66px}.mif-public-name{font-size:18px}.mif-public-insignia{width:26px;height:26px}.mif-public-medals{grid-template-columns:repeat(3,minmax(0,1fr))}}
+
+/* More comfortable touch targets and keyboard focus in threaded discussions. */
+.mif-comment-action:focus-visible,.mif-comment-link:focus-visible{outline:2px solid #ff8794;outline-offset:2px}
+.mif-comment-action:disabled{opacity:.55;cursor:default}
+@media(pointer:coarse){.mif-comment-action,.mif-comment-button{min-height:44px}}
+@media(prefers-reduced-motion:reduce){.mif-news-comments *, .mif-public-dialog *{animation:none!important;transition:none!important;scroll-behavior:auto!important}}

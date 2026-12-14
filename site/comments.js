@@ -1,15 +1,16 @@
 /* Shared discussion for feed detail and permanent article pages. */
-import {COSMETIC_REWARDS,OBJECTIVE_MEDALS,THRESHOLDS,passState} from '/account/site-progression.js?v=7';
+import {COSMETIC_REWARDS,OBJECTIVE_MEDALS,passState} from '/account/site-progression.js?v=9';
 import {effectMarkup} from '/account/pass-effects.js?v=5';
 import {insigniaArt,illustratedIconLevels,atlasIconLevels} from '/account/pass-insignia.js?v=4';
 const selector='[data-mif-comments]',drafts=new Map(),mounted=new WeakMap(),live=new Set();
-let client=null,session=null,sessionReady=false,authEpoch=0,subscription=null;
+let client=null,session=null,sessionReady=false,authEpoch=0,sessionGeneration=0,subscription=null;
+const currentSession=(uid,generation)=>session?.id===uid&&sessionGeneration===generation;
 const el=(tag,cls='',text='')=>{const n=document.createElement(tag);if(cls)n.className=cls;if(text)n.textContent=text;return n};
 const validId=id=>/^[A-Za-z0-9-]{1,80}$/.test(id||'');
 const avatarKey=k=>/^(tva|arc|web|cosmic|gamma|mystic|tiktok|pass-(10|20|30|50|53|70|78|90|100))$/.test(k||'')?k:'tva';
 const avatarUrl=k=>'/account/avatars/'+(avatarKey(k)==='tiktok'?'tiktok-community':avatarKey(k))+'.webp'+(k==='pass-10'?'?v=2':'');
 function button(text,cls='mif-comment-button'){const b=el('button',cls,text);b.type='button';return b;}
-function accountLink(text){const a=el('a','mif-comment-link',text);a.href='/account/';return a;}
+function accountLink(text){const a=el('a','mif-comment-link',text);a.href='/account/?test=1';return a;}
 function errorMessage(error){const m=String(error?.message||'');if(m.includes('COMMENT_MODERATION'))return 'Commento non pubblicato: evita insulti, parolacce, bestemmie, minacce e discriminazioni. Modifica il testo e riprova.';if(m.includes('PROFILE_REQUIRED'))return 'Imposta prima il tuo nome utente nel profilo.';if(m.includes('EMAIL_REQUIRED'))return 'Conferma la tua email prima di commentare.';if(m.includes('RATE_LIMIT'))return 'Hai raggiunto il limite di pubblicazione. Riprova più tardi.';if(m.includes('DUPLICATE_COMMENT'))return 'Hai già pubblicato questo commento.';return 'Operazione non riuscita. Riprova.';}
 function mount(root){
  const id=root.dataset.mifComments;if(!validId(id)||mounted.has(root))return;
@@ -28,11 +29,11 @@ function mount(root){
   else if(!session.email_confirmed_at){gate.append(el('span','','Conferma la tua email per commentare.'),accountLink('Il mio profilo'));}
   else{form.hidden=false;gate.textContent='Scrivi con il tuo profilo Marvel Italia Fans.';}count();};
  state.render=()=>{list.replaceChildren();for(const r of state.rows)list.append(renderComment(state,r,0));if(!state.rows.length&&!state.loading)list.append(el('p','mif-comment-empty','Non ci sono ancora commenti. Inizia la discussione!'));};
- form.onsubmit=async e=>{e.preventDefault();const body=input.value.trim(),uid=session?.id;if(state.busy||!uid||!session.email_confirmed_at||!client||!body||body.length>1000)return;
+ form.onsubmit=async e=>{e.preventDefault();const body=input.value.trim(),uid=session?.id,generation=sessionGeneration;if(state.busy||!uid||!session.email_confirmed_at||!client||!body||body.length>1000)return;
   state.busy=true;count();formStatus.textContent='Pubblicazione…';
-  try{const {error}=await client.rpc('mif_news_reply',{p_article:id,p_body:body,p_parent:null});if(error)throw error;if(session?.id!==uid)return;drafts.delete(id);input.value='';formStatus.textContent='Commento pubblicato.';await load(state,true);for(const other of live)if(other!==state&&other.id===id&&other.root.isConnected)void load(other,true);}
-  catch(e){if(session?.id===uid){formStatus.textContent=errorMessage(e);if(String(e?.message).includes('PROFILE_REQUIRED')){formStatus.append(document.createTextNode(' '),accountLink('Imposta username'));}}}
-  finally{state.busy=false;count();}};
+  try{const {error}=await client.rpc('mif_news_reply',{p_article:id,p_body:body,p_parent:null});if(error)throw error;if(!currentSession(uid,generation)||!root.isConnected)return;drafts.delete(id);input.value='';formStatus.textContent='Commento pubblicato.';await load(state,true);for(const other of live)if(other!==state&&other.id===id&&other.root.isConnected)void load(other,true);}
+  catch(e){if(currentSession(uid,generation)&&root.isConnected){formStatus.textContent=errorMessage(e);if(String(e?.message).includes('PROFILE_REQUIRED')){formStatus.append(document.createTextNode(' '),accountLink('Imposta username'));}}}
+  finally{if(currentSession(uid,generation)&&root.isConnected){state.busy=false;count();}}};
  more.onclick=()=>load(state,false);retry.onclick=()=>{if(client)void load(state,true);else connect();};
  state.updateForm();if(client)void load(state,true);else{listStatus.textContent='Caricamento commenti…';setTimeout(()=>{if(!client&&root.isConnected){listStatus.textContent='Servizio commenti momentaneamente non disponibile.';retry.hidden=false;}},12000);}
 }
@@ -70,10 +71,10 @@ function renderComment(state,r,depth){
  showReplies.onclick=()=>{if(branchOpen){++branchVersion;branchOpen=false;branch.hidden=true;showReplies.setAttribute('aria-expanded','false');updateReplyLabel();}else void refreshBranch(true);};
  if(!r.is_deleted){
   const like=button('','mif-comment-action mif-comment-like');const paintLike=()=>{like.textContent=(r.liked?'♥':'♡')+' '+Number(r.like_count||0);like.setAttribute('aria-pressed',String(!!r.liked));like.setAttribute('aria-label',(r.liked?'Rimuovi Mi piace':'Mi piace')+', '+Number(r.like_count||0));};paintLike();
-  like.onclick=async()=>{if(!canParticipate()){status.replaceChildren(accountLink('Accedi e verifica la tua email per mettere Mi piace'));return;}const uid=session.id,wanted=!r.liked;like.disabled=true;try{const {data,error}=await client.rpc('mif_news_like',{p_id:r.id,p_liked:wanted});if(error||data!==wanted)throw error||Error('like failed');if(session?.id!==uid)return;r.like_count=Math.max(0,Number(r.like_count||0)+(wanted?1:-1));r.liked=wanted;paintLike();status.textContent='';}catch(e){status.textContent=errorMessage(e);}finally{like.disabled=false;}};
+  like.onclick=async()=>{if(!canParticipate()){status.replaceChildren(accountLink('Accedi e verifica la tua email per mettere Mi piace'));return;}const uid=session.id,generation=sessionGeneration,wanted=!r.liked;like.disabled=true;try{const {data,error}=await client.rpc('mif_news_like',{p_id:r.id,p_liked:wanted});if(error||data!==wanted)throw error||Error('like failed');if(!currentSession(uid,generation)||!wrap.isConnected)return;r.like_count=Math.max(0,Number(r.like_count||0)+(wanted?1:-1));r.liked=wanted;paintLike();status.textContent='';}catch(e){if(currentSession(uid,generation)&&wrap.isConnected)status.textContent=errorMessage(e);}finally{if(currentSession(uid,generation)&&wrap.isConnected)like.disabled=false;}};
   actions.append(like);
-  if(depth<3){const reply=button('Rispondi','mif-comment-action');reply.onclick=()=>{if(!canParticipate()){status.replaceChildren(accountLink('Accedi e verifica la tua email per rispondere'));return;}if(replyHost.childElementCount){replyHost.replaceChildren();return;}const form=el('form','mif-comment-form'),input=el('textarea','mif-comment-input'),bar=el('div','mif-comment-formbar'),cancel=button('Annulla','mif-comment-action'),send=button('Pubblica risposta');input.rows=2;input.maxLength=1000;input.required=true;input.placeholder='Rispondi a '+r.author_name+'…';input.setAttribute('aria-label',input.placeholder);send.type='submit';cancel.onclick=()=>replyHost.replaceChildren();bar.append(cancel,send);form.append(input,bar);replyHost.append(form);input.focus();form.onsubmit=async ev=>{ev.preventDefault();const body=input.value.trim(),uid=session?.id;if(!canParticipate()||!body||body.length>1000||send.disabled)return;send.disabled=true;try{const {error}=await client.rpc('mif_news_reply',{p_article:state.id,p_body:body,p_parent:r.id});if(error)throw error;if(session?.id!==uid)return;replyHost.replaceChildren();r.reply_count=Number(r.reply_count||0)+1;status.textContent='Risposta pubblicata.';await refreshBranch(true);}catch(e){status.textContent=errorMessage(e);send.disabled=false;}};};actions.append(reply);}
-  if(session&&r.can_delete){const remove=button('Elimina','mif-comment-action mif-comment-remove');remove.onclick=async()=>{if(!confirm('Eliminare questo commento?'))return;remove.disabled=true;try{const {data,error}=await client.rpc('mif_news_remove_comment',{p_id:r.id});if(error||data!==true)throw error||Error('not removed');r.is_deleted=true;r.body='';if(!r.reply_count)wrap.remove();else wrap.replaceWith(renderComment(state,r,depth));}catch(e){status.textContent=errorMessage(e);remove.disabled=false;}};actions.append(remove);}
+  if(depth<3){const reply=button('Rispondi','mif-comment-action');reply.onclick=()=>{if(!canParticipate()){status.replaceChildren(accountLink('Accedi e verifica la tua email per rispondere'));return;}if(replyHost.childElementCount){replyHost.replaceChildren();return;}const form=el('form','mif-comment-form'),input=el('textarea','mif-comment-input'),bar=el('div','mif-comment-formbar'),cancel=button('Annulla','mif-comment-action'),send=button('Pubblica risposta');input.rows=2;input.maxLength=1000;input.required=true;input.placeholder='Rispondi a '+r.author_name+'…';input.setAttribute('aria-label',input.placeholder);send.type='submit';cancel.onclick=()=>replyHost.replaceChildren();bar.append(cancel,send);form.append(input,bar);replyHost.append(form);input.focus();form.onsubmit=async ev=>{ev.preventDefault();const body=input.value.trim(),uid=session?.id,generation=sessionGeneration;if(!canParticipate()||!body||body.length>1000||send.disabled)return;send.disabled=true;try{const {error}=await client.rpc('mif_news_reply',{p_article:state.id,p_body:body,p_parent:r.id});if(error)throw error;if(!currentSession(uid,generation)||!wrap.isConnected)return;replyHost.replaceChildren();r.reply_count=Number(r.reply_count||0)+1;status.textContent='Risposta pubblicata.';await refreshBranch(true);}catch(e){if(currentSession(uid,generation)&&wrap.isConnected){status.textContent=errorMessage(e);send.disabled=false;}}};};actions.append(reply);}
+  if(session&&r.can_delete){const remove=button('Elimina','mif-comment-action mif-comment-remove');remove.onclick=async()=>{if(!canParticipate()||!confirm('Eliminare questo commento?'))return;const uid=session.id,generation=sessionGeneration;remove.disabled=true;try{const {data,error}=await client.rpc('mif_news_remove_comment',{p_id:r.id});if(error||data!==true)throw error||Error('not removed');if(!currentSession(uid,generation)||!wrap.isConnected)return;r.is_deleted=true;r.body='';if(!r.reply_count)wrap.remove();else wrap.replaceWith(renderComment(state,r,depth));}catch(e){if(currentSession(uid,generation)&&wrap.isConnected){status.textContent=errorMessage(e);remove.disabled=false;}}};actions.append(remove);}
  }
  actions.append(showReplies);updateReplyLabel();content.append(actions,status,replyHost);wrap.append(item,branch);return wrap;
 }
@@ -106,11 +107,29 @@ function buildProfile(p){
 async function openProfile(id,trigger){
  if(!client)return;if(profileDialog?.open)profileDialog.close();
  const dialog=el('dialog','mif-public-dialog');profileDialog=dialog;const header=el('div','mif-public-dialog-head'),close=button('Chiudi','mif-comment-button mif-comment-secondary'),body=el('div','mif-public-dialog-body','Caricamento profilo…');
- header.append(el('h2','','Profilo community'),close);dialog.append(header,body);document.body.append(dialog);close.onclick=()=>dialog.close();dialog.addEventListener('close',()=>{++profileVersion;dialog.remove();if(profileDialog===dialog)profileDialog=null;trigger?.focus?.();},{once:true});dialog.addEventListener('click',e=>{if(e.target===dialog)dialog.close();});dialog.showModal();const version=++profileVersion;
- try{const {data,error}=await client.rpc('mif_news_profile',{p_id:id});if(version!==profileVersion||!dialog.open)return;if(error||!data)throw error||Error('missing profile');body.replaceChildren(buildProfile(data));}catch{if(version===profileVersion&&dialog.open)body.textContent='Profilo non disponibile.';}
+ header.append(el('h2','','Profilo community'),close);dialog.append(header,body);document.body.append(dialog);close.onclick=()=>dialog.close();dialog.addEventListener('close',()=>{dialog.remove();if(profileDialog===dialog){++profileVersion;profileDialog=null;if(trigger?.isConnected)trigger.focus?.();}},{once:true});dialog.addEventListener('click',e=>{if(e.target===dialog)dialog.close();});dialog.showModal();const version=++profileVersion,generation=sessionGeneration;
+ try{const {data,error}=await client.rpc('mif_news_profile',{p_id:id});if(version!==profileVersion||generation!==sessionGeneration||!dialog.open)return;if(error||!data)throw error||Error('missing profile');body.replaceChildren(buildProfile(data));}catch{if(version===profileVersion&&generation===sessionGeneration&&dialog.open)body.textContent='Profilo non disponibile.';}
 }
 function scan(){for(const s of live)if(!s.root.isConnected)live.delete(s);document.querySelectorAll(selector).forEach(mount);}
-async function refreshAuth(){if(!client)return;const epoch=++authEpoch;try{const {data,error}=await client.auth.getSession();if(epoch!==authEpoch)return;session=error?null:data?.session?.user||null;}catch{if(epoch!==authEpoch)return;session=null;}sessionReady=true;for(const s of live){if(!s.root.isConnected)continue;s.updateForm();s.rows=[];s.list.replaceChildren();void load(s,true);}}
-function connect(){const shared=window.MIFPortalAccountClient;if(!shared||client===shared)return;client=shared;subscription?.unsubscribe?.();subscription=client.auth.onAuthStateChange((event)=>{if(event==='SIGNED_OUT'){++authEpoch;session=null;sessionReady=true;for(const s of live){s.rows=[];s.list.replaceChildren();s.updateForm();void load(s,true);}}else if(['INITIAL_SESSION','SIGNED_IN','USER_UPDATED','TOKEN_REFRESHED'].includes(event))setTimeout(refreshAuth,0);}).data.subscription;void refreshAuth();}
-window.addEventListener('mif-portal-account-ready',connect);window.addEventListener('pageshow',()=>{connect();if(client)void refreshAuth();});
+// Invalidate account-bound UI and in-flight work synchronously at an identity change.
+// Never keep drafts or reply controls from a previous login in this tab.
+function applySession(next,force=false){
+ const changed=!sessionReady||(session?.id||null)!==(next?.id||null)||!!session?.email_confirmed_at!==!!next?.email_confirmed_at;
+ session=next;sessionReady=true;
+ if(!changed&&!force)return;
+ if(changed){
+  sessionGeneration++;drafts.clear();++profileVersion;
+  if(profileDialog){const dialog=profileDialog;profileDialog=null;if(dialog.open)dialog.close();dialog.remove();}
+ }
+ for(const s of live){
+  if(!s.root.isConnected)continue;
+  if(changed){s.version++;s.busy=false;s.loading=false;s.input.value='';s.formStatus.textContent='';s.rows=[];s.offset=0;s.list.replaceChildren();s.more.hidden=true;s.retry.hidden=true;}
+  s.updateForm();
+  const generation=sessionGeneration;
+  setTimeout(()=>{if(generation===sessionGeneration&&s.root.isConnected)void load(s,true);},0);
+ }
+}
+async function refreshAuth(force=false){if(!client)return;const epoch=++authEpoch;let next=null;try{const {data,error}=await client.auth.getSession();next=error?null:data?.session?.user||null;}catch{}if(epoch!==authEpoch)return;applySession(next,force);}
+function connect(){const shared=window.MIFPortalAccountClient;if(!shared||client===shared)return;client=shared;subscription?.unsubscribe?.();subscription=client.auth.onAuthStateChange((event,next)=>{if(['SIGNED_OUT','INITIAL_SESSION','SIGNED_IN','USER_UPDATED','TOKEN_REFRESHED'].includes(event)){++authEpoch;applySession(event==='SIGNED_OUT'?null:next?.user||null);}}).data.subscription;void refreshAuth();}
+window.addEventListener('mif-portal-account-ready',connect);window.addEventListener('pageshow',()=>{connect();if(client)void refreshAuth(true);});
 scan();connect();const detail=document.getElementById('article-detail');if(detail)new MutationObserver(scan).observe(detail,{childList:true});
