@@ -1,7 +1,26 @@
 {
   "schema": "marvel-news-published-v1",
-  "exported_at": "2026-12-14T18:50:28+00:00",
+  "exported_at": "2026-12-14T19:05:02+00:00",
   "items": [
+    {
+      "id": "f8db5e938d507729",
+      "date": "2026-12-14T19:00:02+00:00",
+      "source": "Redazione",
+      "source_url": "",
+      "featured": false,
+      "breaking": false,
+      "title": "Kevin Feige: «Fare film che uniscono il mondo è più importante che mai»",
+      "summary": "Kevin Feige rivendica la scala dei grandi film Marvel. In un'intervista con Brandon Davis, il presidente dei Marvel Studios ha dichiarato: «Amo fare film di queste dimensioni. Penso che oggi sia più importante che mai provare a realizzare film che mettano in contatto il mondo intero». Parole che arrivano a pochi giorni dall'uscita di «Avengers: Doomsday».",
+      "category": "Film",
+      "kind": "Notizia",
+      "project": "Avengers: Doomsday",
+      "spoiler": false,
+      "embed": {
+        "provider": "photo",
+        "url": "https://pbs.twimg.com/media/HZhMDiUbwAAQ4Yz?format=jpg&name=large",
+        "credit": "Foto: via social · fonte citata: BrandonDavisBD"
+      }
+    },
     {
       "id": "e4a1b2b3f2931d0f",
       "date": "2026-12-14T18:30:00+00:00",
