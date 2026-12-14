@@ -1,7 +1,64 @@
 {
   "schema": "marvel-news-published-v1",
-  "exported_at": "2026-12-14T15:17:44+00:00",
+  "exported_at": "2026-12-14T15:51:23+00:00",
   "items": [
+    {
+      "id": "61c36579f7087a04",
+      "date": "2026-12-14T15:23:08+00:00",
+      "source": "Redazione",
+      "source_url": "",
+      "featured": false,
+      "breaking": false,
+      "title": "Gwen Stacy debutta in «Your Friendly Neighborhood Spider-Man»: il primo sguardo alla seconda stagione",
+      "summary": "Ecco la prima immagine di Gwen Stacy nella seconda stagione di «Your Friendly Neighborhood Spider-Man», la serie animata Marvel in arrivo su Disney+ dal 13 gennaio.",
+      "category": "Serie TV",
+      "kind": "Notizia",
+      "project": "Your Friendly Neighborhood Spider-Man",
+      "spoiler": false,
+      "embed": {
+        "provider": "photo",
+        "url": "https://pbs.twimg.com/media/HZgmXvNagAARK7j?format=jpg&name=large",
+        "credit": "Foto: via social"
+      }
+    },
+    {
+      "id": "f55044fc0fae5e03",
+      "date": "2026-12-14T15:15:06+00:00",
+      "source": "Redazione",
+      "source_url": "",
+      "featured": false,
+      "breaking": false,
+      "title": "Daredevil torna in «Your Friendly Neighborhood Spider-Man»: prima immagine dalla seconda stagione",
+      "summary": "Ecco il primo sguardo a Daredevil nella seconda stagione di «Your Friendly Neighborhood Spider-Man». Charlie Cox, volto del personaggio nel Marvel Cinematic Universe, torna a prestargli la voce anche nella serie animata, attesa su Disney+ dal 13 gennaio.",
+      "category": "Serie TV",
+      "kind": "Notizia",
+      "project": "Your Friendly Neighborhood Spider-Man",
+      "spoiler": false,
+      "embed": {
+        "provider": "photo",
+        "url": "https://pbs.twimg.com/media/HZgkh7qbgAATZm8?format=jpg&name=large",
+        "credit": "Foto: via social"
+      }
+    },
+    {
+      "id": "f0f954453291eaab",
+      "date": "2026-12-14T15:13:03+00:00",
+      "source": "Redazione",
+      "source_url": "",
+      "featured": false,
+      "breaking": false,
+      "title": "«Your Friendly Neighborhood Spider-Man», nuovo poster per la seconda stagione",
+      "summary": "È stato diffuso un nuovo poster della seconda stagione di «Your Friendly Neighborhood Spider-Man», la serie animata Marvel dedicata agli esordi di Peter Parker. I nuovi episodi arriveranno su Disney+ dal 13 gennaio.",
+      "category": "Serie TV",
+      "kind": "Notizia",
+      "project": "Your Friendly Neighborhood Spider-Man",
+      "spoiler": false,
+      "embed": {
+        "provider": "photo",
+        "url": "https://pbs.twimg.com/media/HZgkDuEbEAA5ya9?format=jpg&name=large",
+        "credit": "Foto: via social"
+      }
+    },
     {
       "id": "0eb97455336eedc5",
       "date": "2026-12-14T15:03:13+00:00",
