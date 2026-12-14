@@ -68,6 +68,48 @@ jobs:
           assert count>=2
           print('Shared navigation verified; exactly one account module on',count,'news pages')
           PY
+      - name: Validate generated public SEO
+        run: |
+          python3 - <<'PY'
+          import json, xml.etree.ElementTree as ET
+          from pathlib import Path
+          from html.parser import HTMLParser
+          root=Path('_site')
+          base='https://marvelitaliafans.it/marvel-news/'
+          ns={'s':'http://www.sitemaps.org/schemas/sitemap/0.9'}
+          items=json.loads((root/'feed.json').read_text(encoding='utf-8'))['items']
+          public={base+'notizie/'+a['id']+'/':a for a in items if not a['spoiler']}
+          class Head(HTMLParser):
+              def __init__(self):
+                  super().__init__();self.in_head=False;self.canonical=[];self.meta={};self.titles=0
+              def handle_starttag(self,tag,attrs):
+                  a=dict(attrs)
+                  if tag=='head':self.in_head=True
+                  if not self.in_head:return
+                  if tag=='title':self.titles+=1
+                  if tag=='link' and a.get('rel')=='canonical':self.canonical.append(a.get('href'))
+                  if tag=='meta':
+                      k=a.get('name') or a.get('property')
+                      if k:self.meta.setdefault(k,[]).append(a.get('content',''))
+              def handle_endtag(self,tag):
+                  if tag=='head':self.in_head=False
+          def urls(name):
+              return [e.text for e in ET.parse(root/name).findall('s:url/s:loc',ns)]
+          all_urls=urls('sitemap.xml')
+          assert len(all_urls)==len(set(all_urls)) and set(all_urls)=={base,base+'archivio/',*public}
+          for url in all_urls:
+              h=Head();h.feed((root/url[len(base):]/'index.html').read_text(encoding='utf-8'))
+              assert h.canonical==[url] and h.titles==1,(url,h.canonical)
+              assert len(h.meta.get('description',[]))==1 and h.meta['description'][0],url
+              assert h.meta.get('og:url')==[url] and h.meta.get('og:locale')==['it_IT'],url
+              assert h.meta.get('og:type')==['article' if url in public else 'website'],url
+              if url in public:assert h.meta.get('article:published_time')==[public[url]['date']],url
+          recent=urls('news-sitemap.xml')
+          assert len(recent)==len(set(recent)) and set(recent)<=set(public)
+          for a in items:
+              if a['spoiler']:assert not (root/'notizie'/a['id']/'index.html').exists()
+          print(f'PASS: {len(public)} public articles, {len(recent)} recent news entries, spoiler boundaries verified')
+          PY
       - uses: actions/upload-pages-artifact@v3
         with:
           path: _site
