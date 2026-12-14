@@ -1,7 +1,102 @@
 {
   "schema": "marvel-news-published-v1",
-  "exported_at": "2026-12-14T19:20:00+00:00",
+  "exported_at": "2026-12-14T19:43:10+00:00",
   "items": [
+    {
+      "id": "3ffeb210a4797a2b",
+      "date": "2026-12-14T19:33:03+00:00",
+      "source": "Redazione",
+      "source_url": "",
+      "featured": false,
+      "breaking": false,
+      "title": "Kevin Feige: Kang «potrebbe tornare un giorno»",
+      "summary": "Kang non è necessariamente uscito di scena per sempre. Intervistato da New Rockstars, Kevin Feige ha dichiarato: «È uno dei più grandi cattivi Marvel di sempre. Penso che, certo, potrebbe tornare un giorno».",
+      "category": "Film",
+      "kind": "Notizia",
+      "project": "MCU",
+      "spoiler": false,
+      "embed": {
+        "provider": "photo",
+        "url": "https://pbs.twimg.com/media/HZhfjyxacAA4sH9?format=jpg&name=large",
+        "credit": "Foto: via social · fonte citata: NewRockstars"
+      }
+    },
+    {
+      "id": "eb103b5fe4ac8913",
+      "date": "2026-12-14T19:30:00+00:00",
+      "source": "Redazione",
+      "source_url": "",
+      "featured": false,
+      "breaking": false,
+      "title": "I fratelli Russo: perché Robert Downey Jr. è Doctor Doom? «Parte della risposta è nel film»",
+      "summary": "Perché proprio Robert Downey Jr. nei panni di Doctor Doom? Secondo i fratelli Russo, intervistati dal Tg1, la spiegazione arriverà in parte con «Avengers: Doomsday»: «Ci sono molte domande sul perché Robert sia stato scelto per interpretare Doom. E parte della risposta è nel film», hanno dichiarato i registi.",
+      "category": "Film",
+      "kind": "Notizia",
+      "project": "Avengers: Doomsday",
+      "spoiler": false,
+      "embed": {
+        "provider": "photo",
+        "url": "https://pbs.twimg.com/media/HZhM6sCboAAkgR1?format=jpg&name=large",
+        "credit": "Foto: via social · fonte citata: Tg1Rai"
+      }
+    },
+    {
+      "id": "f554adb76a4586d7",
+      "date": "2026-12-14T19:27:57+00:00",
+      "source": "Redazione",
+      "source_url": "",
+      "featured": false,
+      "breaking": false,
+      "title": "«Avengers: Secret Wars», Kevin Feige: le riprese inizieranno a inizio 2027",
+      "summary": "Le riprese di «Avengers: Secret Wars» partiranno all'inizio del 2027, al termine del lavoro preparatorio di crossboarding. Lo ha detto Kevin Feige a New Rockstars: «Partiamo a pieno regime nel nuovo anno. Proprio all'inizio del nuovo anno».",
+      "category": "Film",
+      "kind": "Notizia",
+      "project": "Avengers: Secret Wars",
+      "spoiler": false,
+      "embed": {
+        "provider": "photo",
+        "url": "https://pbs.twimg.com/media/HZheY-RbIAAq-Lz?format=jpg&name=large",
+        "credit": "Foto: via social · fonte citata: NewRockstars"
+      }
+    },
+    {
+      "id": "78fe408d6bee3064",
+      "date": "2026-12-14T19:24:10+00:00",
+      "source": "Redazione",
+      "source_url": "",
+      "featured": false,
+      "breaking": false,
+      "title": "Kevin Feige: un Miles Morales in live-action «dipende interamente da Sony»",
+      "summary": "Nessuna apertura immediata per un Miles Morales in carne e ossa. Parlando con New Rockstars, Kevin Feige ha chiarito che la decisione non spetta ai Marvel Studios: «Dipende interamente da Sony. Finché \"Beyond the Spider-Verse\" non sarà uscito, non credo che parleremo del futuro oltre quel film».",
+      "category": "Film",
+      "kind": "Notizia",
+      "project": "Spider-Man: Beyond the Spider-Verse",
+      "spoiler": false,
+      "embed": {
+        "provider": "photo",
+        "url": "https://pbs.twimg.com/media/HZhdbP4bEAAA__9?format=jpg&name=large",
+        "credit": "Foto: via social · fonte citata: NewRockstars"
+      }
+    },
+    {
+      "id": "b10ae8b78a043de8",
+      "date": "2026-12-14T19:20:37+00:00",
+      "source": "Redazione",
+      "source_url": "",
+      "featured": false,
+      "breaking": false,
+      "title": "Kevin Feige su Scarlet Witch e Doctor Doom in «VisionQuest»: «Ho visto un lampo rosso»",
+      "summary": "Scarlet Witch era già morta quando Doctor Doom l'ha prelevata in «VisionQuest»? Interpellato da New Rockstars, Kevin Feige non scioglie il dubbio: «Ecco cosa ho visto… Ho visto un lampo rosso. L'ho vista far crollare un edificio. Ho visto un lampo rosso. Ho le mie teorie su cosa fosse quel lampo rosso, ma non lo so con esattezza», ha dichiarato il presidente dei Marvel Studios.",
+      "category": "Serie TV",
+      "kind": "Notizia",
+      "project": "VisionQuest",
+      "spoiler": true,
+      "embed": {
+        "provider": "photo",
+        "url": "https://pbs.twimg.com/media/HZhcuUqagAA4GDJ?format=jpg&name=large",
+        "credit": "Foto: via social · fonte citata: NewRockstars"
+      }
+    },
     {
       "id": "b5ca9d624ea101bd",
       "date": "2026-12-14T19:13:00+00:00",
