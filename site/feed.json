@@ -1,7 +1,26 @@
 {
   "schema": "marvel-news-published-v1",
-  "exported_at": "2026-12-14T06:44:17+00:00",
+  "exported_at": "2026-12-14T10:36:11+00:00",
   "items": [
+    {
+      "id": "5455c25b66a9a794",
+      "date": "2026-12-14T10:18:23+00:00",
+      "source": "Redazione",
+      "source_url": "",
+      "featured": false,
+      "breaking": false,
+      "title": "«Avengers: Doomsday» supera i 500 milioni di dollari di prevendite nel mondo",
+      "summary": "Nuovo traguardo per «Avengers: Doomsday»: le prevendite globali del film hanno superato quota 500 milioni di dollari a pochi giorni dall'uscita nelle sale. Con questi numeri, il primo weekend di programmazione nel mondo potrebbe andare oltre 1,25 miliardi di dollari, una cifra che porterebbe il kolossal dei Marvel Studios verso un debutto da record.",
+      "category": "Film",
+      "kind": "Notizia",
+      "project": "Avengers: Doomsday",
+      "spoiler": false,
+      "embed": {
+        "provider": "photo",
+        "url": "https://pbs.twimg.com/media/HZfgmdRbQAAcu_P?format=jpg&name=large",
+        "credit": "Foto: via social · fonte citata: Itsjat32"
+      }
+    },
     {
       "id": "7bffdbeeeb8ca81c",
       "date": "2026-12-14T06:30:00+00:00",
@@ -247,6 +266,25 @@
         "provider": "photo",
         "url": "https://pbs.twimg.com/media/HZb9LWSbgAAqFZ-?format=jpg&name=large",
         "credit": "Foto: via social"
+      }
+    },
+    {
+      "id": "0e787ac8ac05177a",
+      "date": "2026-12-13T22:04:00+00:00",
+      "source": "Redazione",
+      "source_url": "",
+      "featured": false,
+      "breaking": false,
+      "title": "I Russo chiudono il caso: Cillian Murphy non è nel cast di «Avengers: Doomsday»",
+      "summary": "Niente Cillian Murphy in «Avengers: Doomsday». Intervistati dal sito irlandese JOE, Anthony e Joe Russo hanno smentito le voci che volevano l'attore nel nuovo film dei Marvel Studios. «Purtroppo Cillian non è in questo film. Voglio chiarirlo una volta per tutte», ha dichiarato Joe Russo, mettendo fine alle teorie dei fan nate attorno al personaggio di Victor von Doom.",
+      "category": "Film",
+      "kind": "Notizia",
+      "project": "Avengers: Doomsday",
+      "spoiler": false,
+      "embed": {
+        "provider": "photo",
+        "url": "https://pbs.twimg.com/media/HZfgQlma4AAj5Ry?format=jpg&name=large",
+        "credit": "Foto: via social · fonte citata: JOEdotie"
       }
     },
     {
