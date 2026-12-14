@@ -1,7 +1,26 @@
 {
   "schema": "marvel-news-published-v1",
-  "exported_at": "2026-12-14T01:23:52+00:00",
+  "exported_at": "2026-12-14T01:39:28+00:00",
   "items": [
+    {
+      "id": "fef10e4d5334f813",
+      "date": "2026-12-14T01:30:00+00:00",
+      "source": "Redazione",
+      "source_url": "",
+      "featured": false,
+      "breaking": false,
+      "title": "Channing Tatum si candida per un cameo nel sequel di «Shang-Chi»",
+      "summary": "Channing Tatum vorrebbe comparire nel seguito di «Shang-Chi e la leggenda dei dieci anelli». Intervistato da Kino TV, l'attore si è proposto apertamente: «Mettetemi in un piccolo, piccolo cameo in Shang-Chi, dai. Ci sto», ha dichiarato.",
+      "category": "Film",
+      "kind": "Notizia",
+      "project": "Shang-Chi 2",
+      "spoiler": false,
+      "embed": {
+        "provider": "photo",
+        "url": "https://pbs.twimg.com/media/HZcDQhea4AAWQNv?format=jpg&name=large",
+        "credit": "Foto: via social"
+      }
+    },
     {
       "id": "3d78b6c208176be0",
       "date": "2026-12-14T01:00:03+00:00",
