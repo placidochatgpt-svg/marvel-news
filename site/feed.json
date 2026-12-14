@@ -1,7 +1,64 @@
 {
   "schema": "marvel-news-published-v1",
-  "exported_at": "2026-12-14T21:18:40+00:00",
+  "exported_at": "2026-12-14T21:34:38+00:00",
   "items": [
+    {
+      "id": "639fc364e31bbdea",
+      "date": "2026-12-14T21:24:19+00:00",
+      "source": "Redazione",
+      "source_url": "",
+      "featured": false,
+      "breaking": false,
+      "title": "«Avengers: Doomsday», la sfida del cast enorme: per i Russo conta prima di tutto il personaggio",
+      "summary": "Con «Avengers: Doomsday» i fratelli Russo affrontano il loro cast più vasto, che Vanity Fair definisce «un ensemble di ensemble»: la sfida è dare spazio e momenti propri a ciascun personaggio. Sarah Finn, storica direttrice del casting Marvel, ha dichiarato alla rivista: «Con i Russo il racconto parte sempre dai personaggi. E quando lavori così, finisci per avere un cast che il pubblico ricorda».",
+      "category": "Film",
+      "kind": "Notizia",
+      "project": "Avengers: Doomsday",
+      "spoiler": false,
+      "embed": {
+        "provider": "photo",
+        "url": "https://pbs.twimg.com/media/HZh5BfgbsAAQLhI?format=jpg&name=large",
+        "credit": "Foto: via social · fonte citata: VanityFair"
+      }
+    },
+    {
+      "id": "2b6fe1932d1445bf",
+      "date": "2026-12-14T21:17:50+00:00",
+      "source": "vanityfair.com",
+      "source_url": "https://www.vanityfair.com/story/joe-anthony-russo-avengers-doomsday",
+      "featured": false,
+      "breaking": false,
+      "title": "Joe Russo: «Avengers: Doomsday» è il film Marvel più intenso e adulto di sempre",
+      "summary": "Joe Russo promette un «Avengers: Doomsday» dai toni cupi. Intervistato da Vanity Fair, il regista ha parlato del Dottor Destino interpretato da Robert Downey Jr.: «Credo che il pubblico ne sarà affascinato, ma penso che ne sarà terrorizzato». E ha aggiunto: «Penso che sia di gran lunga il film Marvel più intenso. Credo che sia di gran lunga il più adulto».",
+      "category": "Film",
+      "kind": "Notizia",
+      "project": "Avengers: Doomsday",
+      "spoiler": false,
+      "embed": {
+        "provider": "photo",
+        "url": "https://pbs.twimg.com/media/HZh3jPHbEAAF8FS?format=jpg&name=large",
+        "credit": "Foto: via social"
+      }
+    },
+    {
+      "id": "f342d41622a49d54",
+      "date": "2026-12-14T21:13:59+00:00",
+      "source": "Redazione",
+      "source_url": "",
+      "featured": false,
+      "breaking": false,
+      "title": "«Avengers: Doomsday», Joe Russo: «Nel film non c'è intelligenza artificiale»",
+      "summary": "Nessuna scorciatoia tecnologica per «Avengers: Doomsday». In un lungo ritratto dei fratelli Russo pubblicato da Vanity Fair, Joe Russo ha escluso l'uso dell'intelligenza artificiale nella lavorazione del film: «Non c'è IA in Doomsday», ha dichiarato. Secondo la rivista, i registi rivendicano di non aver usato l'IA per accelerare una produzione in cui anche pochi secondi di girato richiedono mesi di pianificazione.",
+      "category": "Film",
+      "kind": "Notizia",
+      "project": "Avengers: Doomsday",
+      "spoiler": false,
+      "embed": {
+        "provider": "photo",
+        "url": "https://pbs.twimg.com/media/HZh2qQJbwAAnkLv?format=jpg&name=large",
+        "credit": "Foto: via social · fonte citata: VanityFair"
+      }
+    },
     {
       "id": "cfb15bea1ccc1a41",
       "date": "2026-12-14T20:55:20+00:00",
