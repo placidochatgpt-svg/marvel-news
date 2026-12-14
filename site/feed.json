@@ -1,7 +1,45 @@
 {
   "schema": "marvel-news-published-v1",
-  "exported_at": "2026-12-14T18:01:09+00:00",
+  "exported_at": "2026-12-14T18:28:30+00:00",
   "items": [
+    {
+      "id": "19422ed9dc0c4737",
+      "date": "2026-12-14T18:15:00+00:00",
+      "source": "comicbook.com",
+      "source_url": "https://comicbook.com/movies/news/channing-tatum-reveals-gambits-comic-accurate-detail-that-marvel-refused-to-include-in-doomsday-exclusive",
+      "featured": false,
+      "breaking": false,
+      "title": "Channing Tatum: «Ho lottato per gli occhi neri e rossi di Gambit»",
+      "summary": "Channing Tatum ha raccontato a ComicBook perché il suo Gambit in «Avengers: Doomsday» non avrà i caratteristici occhi neri e rossi dei fumetti: secondo l'attore, lo studio riteneva che il pubblico non avrebbe potuto immedesimarsi nel personaggio. «Con gli occhi neri non si vedevano le emozioni», ha spiegato, aggiungendo di essersi battuto a lungo per inserirli «perché è il mio personaggio». Tatum ha anche detto che il film gli ha lasciato spazio per la comicità, ma con un taglio più emotivo rispetto alla sua prima apparizione in «Deadpool & Wolverine».",
+      "category": "Film",
+      "kind": "Notizia",
+      "project": "Avengers: Doomsday",
+      "spoiler": false,
+      "embed": {
+        "provider": "photo",
+        "url": "https://pbs.twimg.com/media/HZhJ4RkaIAI3FwS?format=jpg&name=large",
+        "credit": "Foto: via social · fonte citata: ComicBook"
+      }
+    },
+    {
+      "id": "44b7241e7dc808c8",
+      "date": "2026-12-14T18:10:00+00:00",
+      "source": "comicbook.com",
+      "source_url": "https://comicbook.com/movies/news/the-biggest-difference-between-doom-and-thanos-revealed-by-avengers-doomsday-directors-exclusive",
+      "featured": false,
+      "breaking": false,
+      "title": "I Russo: «Thanos era un salvatore, Doom è un distruttore»",
+      "summary": "In un'intervista esclusiva a ComicBook, Joe e Anthony Russo hanno spiegato la differenza tra il Dottor Destino di «Avengers: Doomsday» e Thanos. Secondo Anthony Russo, Doom è «quasi l'opposto»: Thanos aveva una missione e credeva di agire a beneficio di altri, mentre Doom «serve se stesso» e ha motivazioni molto personali ed egoistiche, il che lo rende più imprevedibile e pericoloso. Joe Russo ha sintetizzato: «Thanos era un salvatore. Doom è un distruttore».",
+      "category": "Film",
+      "kind": "Notizia",
+      "project": "Avengers: Doomsday",
+      "spoiler": false,
+      "embed": {
+        "provider": "photo",
+        "url": "https://pbs.twimg.com/media/HZhIPDMa8AAl-8X?format=jpg&name=large",
+        "credit": "Foto: via social · fonte citata: ComicBook"
+      }
+    },
     {
       "id": "c09893b8bdaabaa2",
       "date": "2026-12-14T17:49:25+00:00",
