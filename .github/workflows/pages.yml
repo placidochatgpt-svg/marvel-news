@@ -32,26 +32,36 @@ jobs:
           import re
           from pathlib import Path
           css='<link rel="stylesheet" href="/account/portal-account.css?v=3">'
-          js='<script type="module" src="/account/portal-account.js?v=14"></script>'
+          js='<script type="module" src="/account/portal-account.js?v=19"></script>'
           entry='<div class="mif-account-bar"><a class="mif-account-entry" data-account-entry href="/account/?test=1"><span class="mif-account-icon" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="8" r="3.5"/><path d="M5 20v-2a7 7 0 0 1 14 0v2"/></svg><img hidden width="24" height="24" alt=""></span><span data-account-label>Accedi / Registrati</span><small data-account-beta>Beta</small></a></div>'
+          nav_re=re.compile(r'<nav\b[^>]*\bid=["\'](?:mif-navigation|mif-article-nav|site-nav)["\'][^>]*>[\s\S]*?</nav>')
+          js_re=re.compile(r'<script\b[^>]*\bsrc="/account/portal-account\.js(?:\?[^"]*)?"[^>]*>\s*</script>',re.I)
+          css_re=re.compile(r'<link\b[^>]*\bhref="/account/portal-account\.css(?:\?[^"]*)?"[^>]*>',re.I)
           count=0
           for p in Path('_site').rglob('*.html'):
               s=p.read_text(encoding='utf-8')
-              if 'data-account-entry' not in s:
-                  m=re.search(r'<nav\b[^>]*\bid=["\'](?:mif-navigation|mif-article-nav|site-nav)["\'][^>]*>[\s\S]*?</nav>',s)
-                  if not m:
-                      if p==Path('_site/index.html'): raise ValueError('Main navigation missing')
-                      continue
-                  before=s
+              m=nav_re.search(s)
+              if not m:
+                  raise ValueError(f'Shared navigation missing: {p}')
+              if 'data-account-entry' not in m.group():
                   s=s[:m.end()-6]+entry+s[m.end()-6:]
-                  assert s.count('</head>')==1 and s.count('</body>')==1
-                  s=s.replace('</head>',css+'</head>',1).replace('</body>',js+'</body>',1)
-                  assert s.replace(entry,'',1).replace(css,'',1).replace(js,'',1)==before
-                  p.write_text(s,encoding='utf-8')
-              assert s.count('data-account-entry')==1
+              assert s.count('</head>')==1 and s.count('</body>')==1
+              # The source and article generator already include the account module.
+              # Replace all old versions instead of executing a second client.
+              s=css_re.sub('',s)
+              s=js_re.sub('',s)
+              s=s.replace('</head>',css+'</head>',1).replace('</body>',js+'</body>',1)
+              nav=nav_re.search(s).group()
+              assert nav.count('data-account-entry')==1
+              assert len(js_re.findall(s))==1 and len(css_re.findall(s))==1
+              assert js in s and css in s
+              for href in ('/archivio-tva/','/marvel-news/','/','/gioca/','/account/?test=1'):
+                  assert f'href="{href}"' in nav,(p,href)
+              assert nav.count('aria-current="page"')==1 and 'aria-disabled="true"' in nav
+              p.write_text(s,encoding='utf-8')
               count+=1
           assert count>=2
-          print('Account navigation added to',count,'news pages')
+          print('Shared navigation verified; exactly one account module on',count,'news pages')
           PY
       - uses: actions/upload-pages-artifact@v3
         with:
