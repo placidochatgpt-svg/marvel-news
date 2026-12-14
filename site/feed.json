@@ -1,6 +1,6 @@
 {
   "schema": "marvel-news-published-v1",
-  "exported_at": "2026-12-14T03:05:56+00:00",
+  "exported_at": "2026-12-14T03:32:18+00:00",
   "items": [
     {
       "id": "579042651bfcb55b",
@@ -1015,6 +1015,25 @@
         "provider": "photo",
         "url": "https://pbs.twimg.com/media/HZRZhwZa8AA2vmg?format=jpg&name=large",
         "credit": "Foto: via social · fonte citata: ABSCBNNews"
+      }
+    },
+    {
+      "id": "00dcda4e07dd9147",
+      "date": "2026-12-08T19:08:24+00:00",
+      "source": "omelete.com.br",
+      "source_url": "https://www.omelete.com.br/filmes/vingadores-doutor-destino-irmaos-russo-cena-visionquest-wanda",
+      "featured": false,
+      "breaking": false,
+      "title": "I Russo sul ritorno di Wanda in VisionQuest: un modo per dialogare con i fan",
+      "summary": "Joe e Anthony Russo hanno commentato la scena post-credits di «VisionQuest» in cui Wanda Maximoff (Elizabeth Olsen) viene ritrovata viva da Victor von Doom. In un'intervista esclusiva a Omelete, i registi di «Avengers: Doomsday» hanno spiegato che la scena è un punto della trama ma anche un gesto verso una comunità di fan molto ampia. «Sono personaggi su cui vogliamo saperne di più: come interagiranno con Victor von Doom? Qual è il loro legame?», ha dichiarato Anthony Russo.",
+      "category": "Film",
+      "kind": "Notizia",
+      "project": "Avengers: Doomsday",
+      "spoiler": true,
+      "embed": {
+        "provider": "photo",
+        "url": "https://pbs.twimg.com/media/HZcBg6hbAAAgt6M?format=jpg&name=large",
+        "credit": "Foto: via social · fonte citata: omelete"
       }
     },
     {
