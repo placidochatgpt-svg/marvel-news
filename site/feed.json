@@ -1,7 +1,65 @@
 {
   "schema": "marvel-news-published-v1",
-  "exported_at": "2026-12-14T20:05:57+00:00",
+  "exported_at": "2026-12-14T20:33:13+00:00",
   "items": [
+    {
+      "id": "25bb95317f7ea761",
+      "date": "2026-12-14T20:24:18+00:00",
+      "source": "Redazione",
+      "source_url": "",
+      "featured": false,
+      "breaking": false,
+      "title": "«Avengers: Doomsday», ecco un nuovo teaser: «Siamo gli Avengers»",
+      "summary": "A pochi giorni dall'uscita arriva un nuovo teaser di «Avengers: Doomsday», scandito dalla battuta «Siamo gli Avengers». Il film diretto dai fratelli Russo sarà nelle sale dal 18 dicembre.",
+      "category": "Film",
+      "kind": "Trailer",
+      "project": "Avengers: Doomsday",
+      "spoiler": false,
+      "embed": {
+        "provider": "video",
+        "url": "https://video.twimg.com/amplify_video/2132572386373574656/vid/avc1/1276x718/95NWzqhkOD6-jncp.mp4",
+        "poster": "https://pbs.twimg.com/amplify_video_thumb/2132572386373574656/img/82tPoX80AAjJ45oX.jpg",
+        "credit": "Video: via social"
+      }
+    },
+    {
+      "id": "d74d93c3f8e24057",
+      "date": "2026-12-14T20:20:00+00:00",
+      "source": "Redazione",
+      "source_url": "",
+      "featured": false,
+      "breaking": false,
+      "title": "Wyatt Russell: John Walker non vuole più lo scudo di Captain America",
+      "summary": "John Walker ha voltato pagina. Secondo Wyatt Russell, interpellato da ComicBook, il personaggio non aspira più a diventare Captain America: «Penso che John se lo sia lasciato alle spalle. Credo che desideri semplicemente far parte di una squadra», ha dichiarato l'attore.",
+      "category": "Film",
+      "kind": "Notizia",
+      "project": "MCU",
+      "spoiler": false,
+      "embed": {
+        "provider": "photo",
+        "url": "https://pbs.twimg.com/media/HZhpbfwbEAAUcqB?format=jpg&name=large",
+        "credit": "Foto: via social · fonte citata: ComicBook"
+      }
+    },
+    {
+      "id": "4c8c8fe185271522",
+      "date": "2026-12-14T20:15:00+00:00",
+      "source": "Redazione",
+      "source_url": "",
+      "featured": false,
+      "breaking": false,
+      "title": "I fratelli Russo: «Doomsday» e «Secret Wars» sono «un'unica lunga storia»",
+      "summary": "«Avengers: Doomsday» e «Avengers: Secret Wars» vanno visti come un solo racconto. Intervistati da Cineworld, i fratelli Russo hanno dichiarato: «Questi film sono certamente collegati. È un'unica lunga storia quella che stiamo raccontando».",
+      "category": "Film",
+      "kind": "Notizia",
+      "project": "Avengers: Doomsday",
+      "spoiler": false,
+      "embed": {
+        "provider": "photo",
+        "url": "https://pbs.twimg.com/media/HZhQgQdbUAAMssq?format=jpg&name=large",
+        "credit": "Foto: via social · fonte citata: cineworld"
+      }
+    },
     {
       "id": "8bc384500da0b220",
       "date": "2026-12-14T20:00:01+00:00",
