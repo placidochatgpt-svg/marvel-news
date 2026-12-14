@@ -1,6 +1,6 @@
 {
   "schema": "marvel-news-published-v1",
-  "exported_at": "2026-12-14T11:00:30+00:00",
+  "exported_at": "2026-12-14T11:09:48+00:00",
   "items": [
     {
       "id": "5455c25b66a9a794",
@@ -1108,6 +1108,238 @@
       "embed": {
         "provider": "photo",
         "url": "https://pbs.twimg.com/media/HZOEAY7bkAA_Ba_?format=jpg&name=large",
+        "credit": "Foto: via social"
+      }
+    },
+    {
+      "id": "c786eae9cf066dcb",
+      "date": "2026-12-11T11:32:55+00:00",
+      "source": "Redazione",
+      "source_url": "",
+      "featured": false,
+      "breaking": false,
+      "title": "Ciclope in «Avengers: Doomsday»: il confronto tra dietro le quinte e scena finale",
+      "summary": "Un confronto mette accanto le immagini dal dietro le quinte di Ciclope sul set di «Avengers: Doomsday» e il personaggio come appare sullo schermo.",
+      "category": "Film",
+      "kind": "Notizia",
+      "project": "Avengers: Doomsday",
+      "spoiler": true,
+      "embed": {
+        "provider": "photo",
+        "url": "https://pbs.twimg.com/media/HZQU57FbMAAwr2_?format=jpg&name=large",
+        "credit": "Foto: via social"
+      }
+    },
+    {
+      "id": "e8ff290ba7425a9c",
+      "date": "2026-12-11T10:40:29+00:00",
+      "source": "Redazione",
+      "source_url": "",
+      "featured": false,
+      "breaking": false,
+      "title": "In India una sagoma di Doctor Doom alta circa 30 metri aspetta «Avengers: Doomsday»",
+      "summary": "In India è stata installata una gigantesca sagoma di Doctor Doom, alta circa 30 metri (100 piedi), in attesa dell'uscita di «Avengers: Doomsday».",
+      "category": "Film",
+      "kind": "Notizia",
+      "project": "Avengers: Doomsday",
+      "spoiler": false,
+      "embed": {
+        "provider": "video",
+        "url": "https://video.twimg.com/amplify_video/2131303372842319873/vid/avc1/720x1280/gJ4P1QsZDjtJURok.mp4?tag=14",
+        "poster": "https://pbs.twimg.com/amplify_video_thumb/2131303372842319873/img/JCQZdV69fUkBC4Pi.jpg",
+        "credit": "Video: via social"
+      }
+    },
+    {
+      "id": "20b6705292bd8c9b",
+      "date": "2026-12-11T10:32:51+00:00",
+      "source": "Redazione",
+      "source_url": "",
+      "featured": false,
+      "breaking": false,
+      "title": "Pedro Pascal, Vanessa Kirby e Chris Evans sul set di «Avengers: Doomsday»",
+      "summary": "Una foto dal set di «Avengers: Doomsday» mostra Pedro Pascal, Vanessa Kirby e Chris Evans insieme durante le riprese.",
+      "category": "Film",
+      "kind": "Notizia",
+      "project": "Avengers: Doomsday",
+      "spoiler": false,
+      "embed": {
+        "provider": "photo",
+        "url": "https://pbs.twimg.com/media/HZQHKLjaYAE1QSB?format=jpg&name=large",
+        "credit": "Foto: via social"
+      }
+    },
+    {
+      "id": "09ffc2055e6fb4a9",
+      "date": "2026-12-11T10:27:25+00:00",
+      "source": "Redazione",
+      "source_url": "",
+      "featured": false,
+      "breaking": false,
+      "title": "Florence Pugh in una foto dal dietro le quinte di «Avengers: Doomsday»",
+      "summary": "Nuova immagine dal dietro le quinte di «Avengers: Doomsday» con Florence Pugh sul set del film.",
+      "category": "Film",
+      "kind": "Notizia",
+      "project": "Avengers: Doomsday",
+      "spoiler": false,
+      "embed": {
+        "provider": "photo",
+        "url": "https://pbs.twimg.com/media/HZQF6n1bUAAfrzA?format=jpg&name=large",
+        "credit": "Foto: via social"
+      }
+    },
+    {
+      "id": "d5937b80e2fd94a5",
+      "date": "2026-12-11T10:26:18+00:00",
+      "source": "Redazione",
+      "source_url": "",
+      "featured": false,
+      "breaking": false,
+      "title": "Channing Tatum e James Marsden sul set di «Avengers: Doomsday»",
+      "summary": "Una nuova foto dal set di «Avengers: Doomsday» ritrae Channing Tatum e James Marsden durante le riprese.",
+      "category": "Film",
+      "kind": "Notizia",
+      "project": "Avengers: Doomsday",
+      "spoiler": false,
+      "embed": {
+        "provider": "photo",
+        "url": "https://pbs.twimg.com/media/HZQFp5RaoAEAMI0?format=jpg&name=large",
+        "credit": "Foto: via social"
+      }
+    },
+    {
+      "id": "269e47d0047f6278",
+      "date": "2026-12-11T10:24:34+00:00",
+      "source": "Redazione",
+      "source_url": "",
+      "featured": false,
+      "breaking": false,
+      "title": "Rebecca Romijn e Florence Pugh dietro le quinte di «Avengers: Doomsday»",
+      "summary": "Un video dal dietro le quinte di «Avengers: Doomsday» mostra Rebecca Romijn e Florence Pugh sul set del film dei Marvel Studios.",
+      "category": "Film",
+      "kind": "Notizia",
+      "project": "Avengers: Doomsday",
+      "spoiler": false,
+      "embed": {
+        "provider": "video",
+        "url": "https://video.twimg.com/amplify_video/2131334305725194240/vid/avc1/1280x720/cQMDTtCoXgcArMEE.mp4",
+        "poster": "https://pbs.twimg.com/amplify_video_thumb/2131334305725194240/img/k3J7J7y4dXXFdPm-.jpg",
+        "credit": "Video: via social"
+      }
+    },
+    {
+      "id": "ab9de187344d746d",
+      "date": "2026-12-11T10:03:09+00:00",
+      "source": "Redazione",
+      "source_url": "",
+      "featured": false,
+      "breaking": false,
+      "title": "Un video dietro le quinte con il cast di «Avengers: Doomsday»",
+      "summary": "Nuovo video dal dietro le quinte di «Avengers: Doomsday», con uno sguardo al cast del film durante le riprese.",
+      "category": "Film",
+      "kind": "Notizia",
+      "project": "Avengers: Doomsday",
+      "spoiler": false,
+      "embed": {
+        "provider": "video",
+        "url": "https://video.twimg.com/amplify_video/2131328882934685696/vid/avc1/1280x718/SSrvUcC0jKkIo7yj.mp4",
+        "poster": "https://pbs.twimg.com/amplify_video_thumb/2131328882934685696/img/XVmTI3ApyuulMXHL.jpg",
+        "credit": "Video: via social"
+      }
+    },
+    {
+      "id": "4b648331adec7145",
+      "date": "2026-12-11T10:00:01+00:00",
+      "source": "Redazione",
+      "source_url": "",
+      "featured": false,
+      "breaking": false,
+      "title": "Patrick Stewart e i fratelli Russo sul set di «Avengers: Doomsday»",
+      "summary": "Nuova foto dal set di «Avengers: Doomsday»: Patrick Stewart posa insieme ad Anthony e Joe Russo durante le riprese.",
+      "category": "Film",
+      "kind": "Notizia",
+      "project": "Avengers: Doomsday",
+      "spoiler": false,
+      "embed": {
+        "provider": "photo",
+        "url": "https://pbs.twimg.com/media/HZP_oD8bkAAL-2W?format=jpg&name=large",
+        "credit": "Foto: via social"
+      }
+    },
+    {
+      "id": "b336ace313999fdb",
+      "date": "2026-12-11T09:59:14+00:00",
+      "source": "Redazione",
+      "source_url": "",
+      "featured": false,
+      "breaking": false,
+      "title": "I fratelli Russo e Pedro Pascal sul set di «Avengers: Doomsday»",
+      "summary": "Una foto dal set di «Avengers: Doomsday» ritrae i fratelli Russo insieme a Pedro Pascal durante le riprese del film.",
+      "category": "Film",
+      "kind": "Notizia",
+      "project": "Avengers: Doomsday",
+      "spoiler": false,
+      "embed": {
+        "provider": "photo",
+        "url": "https://pbs.twimg.com/media/HZP_c5TbsAA1SZx?format=jpg&name=large",
+        "credit": "Foto: via social"
+      }
+    },
+    {
+      "id": "2298198cea16c356",
+      "date": "2026-12-11T09:57:58+00:00",
+      "source": "Redazione",
+      "source_url": "",
+      "featured": false,
+      "breaking": false,
+      "title": "James Marsden nei panni di Ciclope sul set di «Avengers: Doomsday»",
+      "summary": "Un video dal set di «Avengers: Doomsday» mostra James Marsden nei panni di Ciclope durante le riprese.",
+      "category": "Film",
+      "kind": "Notizia",
+      "project": "Avengers: Doomsday",
+      "spoiler": false,
+      "embed": {
+        "provider": "video",
+        "url": "https://video.twimg.com/amplify_video/2131327582843072512/vid/avc1/1920x1056/MUIvt1SvxcnqS2gl.mp4",
+        "poster": "https://pbs.twimg.com/amplify_video_thumb/2131327582843072512/img/D8sXYn9EM13obw6e.jpg",
+        "credit": "Video: via social"
+      }
+    },
+    {
+      "id": "601d4d48076a1805",
+      "date": "2026-12-11T09:54:20+00:00",
+      "source": "Redazione",
+      "source_url": "",
+      "featured": false,
+      "breaking": false,
+      "title": "Quattro nuove immagini dal dietro le quinte di «Avengers: Doomsday»",
+      "summary": "Sono arrivate quattro nuove immagini dal dietro le quinte di «Avengers: Doomsday», scattate durante le riprese del film dei Marvel Studios.",
+      "category": "Film",
+      "kind": "Notizia",
+      "project": "Avengers: Doomsday",
+      "spoiler": false,
+      "embed": {
+        "provider": "photo",
+        "url": "https://pbs.twimg.com/media/HZP-RQaa8AAeUF1?format=jpg&name=large",
+        "credit": "Foto: via social"
+      }
+    },
+    {
+      "id": "f59cfae5a5d0185e",
+      "date": "2026-12-11T09:43:45+00:00",
+      "source": "Redazione",
+      "source_url": "",
+      "featured": false,
+      "breaking": false,
+      "title": "Robert Downey Jr. e Chris Evans insieme sul set di «Avengers: Doomsday»",
+      "summary": "Una nuova foto dal set di «Avengers: Doomsday» mostra Robert Downey Jr. e Chris Evans durante le riprese del film dei Marvel Studios.",
+      "category": "Film",
+      "kind": "Notizia",
+      "project": "Avengers: Doomsday",
+      "spoiler": false,
+      "embed": {
+        "provider": "photo",
+        "url": "https://pbs.twimg.com/media/HZP76PZagAA11AM?format=jpg&name=large",
         "credit": "Foto: via social"
       }
     },
