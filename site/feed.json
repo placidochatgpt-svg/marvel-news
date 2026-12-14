@@ -1,6 +1,6 @@
 {
   "schema": "marvel-news-published-v1",
-  "exported_at": "2026-12-14T02:33:47+00:00",
+  "exported_at": "2026-12-14T03:05:56+00:00",
   "items": [
     {
       "id": "579042651bfcb55b",
@@ -1034,6 +1034,25 @@
         "provider": "photo",
         "url": "https://pbs.twimg.com/media/HZV4_80bwAA8pXA?format=jpg&name=large",
         "credit": "Foto: via social · fonte citata: GMA"
+      }
+    },
+    {
+      "id": "32538cdb16610b38",
+      "date": "2026-12-07T13:47:22+00:00",
+      "source": "ABS-CBN",
+      "source_url": "https://www.abs-cbn.com/entertainment/showbiz/movies-series/2026/12/7/what-made-chris-evans-say-yes-to-steve-rogers-return-in-avengers-doomsday-2147",
+      "featured": false,
+      "breaking": false,
+      "title": "Chris Evans: il ritorno di Robert Downey Jr. mi ha convinto a tornare nel MCU",
+      "summary": "Chris Evans ha spiegato che a convincerlo a tornare nei panni di Steve Rogers in «Avengers: Doomsday» è stato il ritorno di Robert Downey Jr., ora nel ruolo di Destino. Secondo quanto riportato da ABS-CBN, l'attore ha raccontato: «Sono rimasto esitante a lungo. Quando mi hanno detto che Downey sarebbe tornato ho pensato che fosse interessante, poi Joe mi ha presentato il progetto e mi ha dato la stessa sensazione di quei film».",
+      "category": "Film",
+      "kind": "Notizia",
+      "project": "Avengers: Doomsday",
+      "spoiler": false,
+      "embed": {
+        "provider": "photo",
+        "url": "https://pbs.twimg.com/media/HZcD-_pbgAAMdc7?format=jpg&name=large",
+        "credit": "Foto: via social"
       }
     }
   ]
