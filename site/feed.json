@@ -1,6 +1,6 @@
 {
   "schema": "marvel-news-published-v1",
-  "exported_at": "2026-12-14T11:17:32+00:00",
+  "exported_at": "2026-12-14T11:25:18+00:00",
   "items": [
     {
       "id": "5455c25b66a9a794",
@@ -1169,6 +1169,158 @@
       }
     },
     {
+      "id": "b4481c9020802fe7",
+      "date": "2026-12-12T02:30:00+00:00",
+      "source": "Redazione",
+      "source_url": "",
+      "featured": false,
+      "breaking": false,
+      "title": "Simu Liu: stare sul set con Ian McKellen e Patrick Stewart è stata un'esperienza unica",
+      "summary": "Simu Liu ha raccontato cosa ha significato assistere all'interazione tra Ian McKellen e Patrick Stewart sul set di «Avengers: Doomsday»: «Stare sul set con Sir Ian McKellen e Sir Patrick Stewart [...] è stato diverso da qualsiasi cosa abbiamo mai vissuto», ha detto a Good Morning America.",
+      "category": "Film",
+      "kind": "Notizia",
+      "project": "Avengers: Doomsday",
+      "spoiler": false,
+      "embed": {
+        "provider": "photo",
+        "url": "https://pbs.twimg.com/media/HZRWL_casAAKXvc?format=jpg&name=large",
+        "credit": "Foto: via social · fonte citata: GMA"
+      }
+    },
+    {
+      "id": "31ee1bad44bac04d",
+      "date": "2026-12-12T02:00:00+00:00",
+      "source": "Redazione",
+      "source_url": "",
+      "featured": false,
+      "breaking": false,
+      "title": "Channing Tatum: «Volevo solo essere un X-Men, essere un Avenger non era nei miei piani»",
+      "summary": "Channing Tatum non si aspettava di diventare un Avenger in «Avengers: Doomsday». «Cercavo solo di essere un X-Men. Essere un Avenger non era nel mio bingo», ha detto a Good Morning America.",
+      "category": "Film",
+      "kind": "Notizia",
+      "project": "Avengers: Doomsday",
+      "spoiler": false,
+      "embed": {
+        "provider": "photo",
+        "url": "https://pbs.twimg.com/media/HZRW27IaEAAAj9o?format=jpg&name=large",
+        "credit": "Foto: via social · fonte citata: GMA"
+      }
+    },
+    {
+      "id": "87c211f6693d91af",
+      "date": "2026-12-12T01:30:00+00:00",
+      "source": "Redazione",
+      "source_url": "",
+      "featured": false,
+      "breaking": false,
+      "title": "Tom Hiddleston: Loki è uno dei migliori personaggi che abbia mai interpretato",
+      "summary": "Tom Hiddleston ha definito Loki uno dei migliori personaggi mai interpretati: «Ha una tale gamma, profondità e dimensione. È sempre interessante, è sempre nuovo», ha detto a Good Morning America.",
+      "category": "Film",
+      "kind": "Notizia",
+      "project": "Avengers: Doomsday",
+      "spoiler": false,
+      "embed": {
+        "provider": "photo",
+        "url": "https://pbs.twimg.com/media/HZRY5VTbIAIuB7g?format=jpg&name=large",
+        "credit": "Foto: via social · fonte citata: GMA"
+      }
+    },
+    {
+      "id": "69e96053c70e5860",
+      "date": "2026-12-12T01:00:01+00:00",
+      "source": "Redazione",
+      "source_url": "",
+      "featured": false,
+      "breaking": false,
+      "title": "Chris Evans su James Marsden nel costume di Ciclope: «Il cerchio si chiude»",
+      "summary": "Chris Evans ha raccontato la sua reazione davanti a James Marsden nel costume di Ciclope fedele ai fumetti: «Quando Marsden è arrivato sul set con tutto il costume, ho pensato: “Va bene, il cerchio si chiude”», ha detto a Good Morning America.",
+      "category": "Film",
+      "kind": "Notizia",
+      "project": "Avengers: Doomsday",
+      "spoiler": false,
+      "embed": {
+        "provider": "photo",
+        "url": "https://pbs.twimg.com/media/HZRYazab0AApX7P?format=jpg&name=large",
+        "credit": "Foto: via social · fonte citata: GMA"
+      }
+    },
+    {
+      "id": "4c499aa1d3513bbe",
+      "date": "2026-12-12T00:30:00+00:00",
+      "source": "Redazione",
+      "source_url": "",
+      "featured": false,
+      "breaking": false,
+      "title": "Chris Hemsworth: diventare padre ha dato più profondità al suo Thor",
+      "summary": "Chris Hemsworth ha spiegato che diventare padre ha reso più profonda l'interpretazione di Thor: «C'era una profondità e una verità molto maggiori in ciò che Thor stava vivendo e attraversando», ha detto in un'intervista a Nine.",
+      "category": "Film",
+      "kind": "Notizia",
+      "project": "Avengers: Doomsday",
+      "spoiler": false,
+      "embed": {
+        "provider": "photo",
+        "url": "https://pbs.twimg.com/media/HZRXNLmbIAAtSEZ?format=jpg&name=large",
+        "credit": "Foto: via social · fonte citata: ninecomau"
+      }
+    },
+    {
+      "id": "e237374b127c1086",
+      "date": "2026-12-11T23:30:00+00:00",
+      "source": "Redazione",
+      "source_url": "",
+      "featured": false,
+      "breaking": false,
+      "title": "Tom Hiddleston sul ritrovare i colleghi del MCU: «È stato come tornare a casa»",
+      "summary": "Parlando della reunion con i colleghi del MCU per «Avengers: Doomsday», Tom Hiddleston ha dichiarato: «Sinceramente, è stato come tornare a casa». Le parole sono state raccolte da Good Morning America.",
+      "category": "Film",
+      "kind": "Notizia",
+      "project": "Avengers: Doomsday",
+      "spoiler": false,
+      "embed": {
+        "provider": "photo",
+        "url": "https://pbs.twimg.com/media/HZRVe3Ha0AEHsk0?format=jpg&name=large",
+        "credit": "Foto: via social · fonte citata: GMA"
+      }
+    },
+    {
+      "id": "e5936cdc2753d195",
+      "date": "2026-12-11T23:00:02+00:00",
+      "source": "Redazione",
+      "source_url": "",
+      "featured": false,
+      "breaking": false,
+      "title": "Hiddleston e Atwell riassumono «Avengers: Doomsday» in una parola",
+      "summary": "Invitati a descrivere «Avengers: Doomsday» con una sola parola, Tom Hiddleston e Hayley Atwell hanno scelto «Unprecedented» (senza precedenti) e «Vast» (vasto), in un'intervista a Good Morning America.",
+      "category": "Film",
+      "kind": "Notizia",
+      "project": "Avengers: Doomsday",
+      "spoiler": false,
+      "embed": {
+        "provider": "photo",
+        "url": "https://pbs.twimg.com/media/HZRVDj3bQAAKdQi?format=jpg&name=large",
+        "credit": "Foto: via social · fonte citata: GMA"
+      }
+    },
+    {
+      "id": "9e599f5fc1769c87",
+      "date": "2026-12-11T22:52:05+00:00",
+      "source": "superherohype.com",
+      "source_url": "https://www.superherohype.com/video-games/715409-marvel-studios-kevin-feige-gta-6-connection",
+      "featured": false,
+      "breaking": false,
+      "title": "Kevin Feige consiglia a Chris Evans il birdwatching di «GTA 6»",
+      "summary": "In un'intervista Kevin Feige ha chiesto a Chris Evans: «Sai che in Grand Theft Auto 6 si può fare birdwatching?». L'attore, sorpreso, ha risposto «Davvero?», e Feige ha spiegato di pensare che l'attività gli sarebbe piaciuta, lasciando intendere di aver giocato al titolo.",
+      "category": "Film",
+      "kind": "Notizia",
+      "project": "Marvel Studios",
+      "spoiler": false,
+      "embed": {
+        "provider": "photo",
+        "url": "https://pbs.twimg.com/media/HZSwVrnbQAAUzg5?format=jpg&name=large",
+        "credit": "Foto: via social"
+      }
+    },
+    {
       "id": "35f5911532db2329",
       "date": "2026-12-11T22:50:41+00:00",
       "source": "GamesRadar+",
@@ -1185,6 +1337,25 @@
         "provider": "photo",
         "url": "https://pbs.twimg.com/media/HZSwCFSaQAAmc6o?format=jpg&name=large",
         "credit": "Foto: via social"
+      }
+    },
+    {
+      "id": "647a64148dcb86ef",
+      "date": "2026-12-11T21:31:48+00:00",
+      "source": "comicbookmovie.com",
+      "source_url": "https://comicbookmovie.com/avengers/avengers-doomsday/how-many-post-credits-scenes-does-avengers-doomsday-have-russo-brothers-hint-at-multiple-surprises-a231478",
+      "featured": false,
+      "breaking": false,
+      "title": "I Russo: «Doomsday» ha più di una scena dopo i titoli di coda",
+      "summary": "Secondo i fratelli Russo, «Avengers: Doomsday» ha più di una scena dopo i titoli di coda. «Una volta che partono i titoli, ci sono molte sorprese. Non solo post-credit», hanno detto a Cineworld.",
+      "category": "Film",
+      "kind": "Notizia",
+      "project": "Avengers: Doomsday",
+      "spoiler": false,
+      "embed": {
+        "provider": "photo",
+        "url": "https://pbs.twimg.com/media/HZSd96dboAEa7Uc?format=jpg&name=large",
+        "credit": "Foto: via social · fonte citata: cineworld"
       }
     },
     {
