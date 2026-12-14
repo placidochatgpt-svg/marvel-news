@@ -1,7 +1,26 @@
 {
   "schema": "marvel-news-published-v1",
-  "exported_at": "2026-12-14T19:05:02+00:00",
+  "exported_at": "2026-12-14T19:20:00+00:00",
   "items": [
+    {
+      "id": "b5ca9d624ea101bd",
+      "date": "2026-12-14T19:13:00+00:00",
+      "source": "Redazione",
+      "source_url": "",
+      "featured": false,
+      "breaking": false,
+      "title": "Kevin Feige: «Avengers: Doomsday» è in lavorazione da un quarto di secolo",
+      "summary": "Per Kevin Feige l'attesa per «Avengers: Doomsday» è ancora più epica di quella che portò a «Endgame». Parlando con ABS-CBN News, il presidente dei Marvel Studios ha dichiarato: «È un film in lavorazione da un quarto di secolo, il che per molti versi rende la sua preparazione ancora più epica dei dieci anni che ci hanno portato a Endgame».",
+      "category": "Film",
+      "kind": "Notizia",
+      "project": "Avengers: Doomsday",
+      "spoiler": false,
+      "embed": {
+        "provider": "photo",
+        "url": "https://pbs.twimg.com/media/HZhNnjTaIAAMYvW?format=jpg&name=large",
+        "credit": "Foto: via social · fonte citata: ABSCBNNews"
+      }
+    },
     {
       "id": "f8db5e938d507729",
       "date": "2026-12-14T19:00:02+00:00",
