@@ -1,7 +1,46 @@
 {
   "schema": "marvel-news-published-v1",
-  "exported_at": "2026-12-14T15:51:23+00:00",
+  "exported_at": "2026-12-14T16:17:56+00:00",
   "items": [
+    {
+      "id": "6352c22423a7ac64",
+      "date": "2026-12-14T16:14:16+00:00",
+      "source": "Redazione",
+      "source_url": "",
+      "featured": false,
+      "breaking": false,
+      "title": "Pedro Pascal e Robert Downey Jr. insieme in una nuova foto",
+      "summary": "Pedro Pascal e Robert Downey Jr., entrambi nel cast di «Avengers: Doomsday», compaiono insieme in una nuova fotografia appena condivisa. Il film dei Marvel Studios vede Downey Jr. nei panni del Dottor Destino e Pascal in quelli di Reed Richards.",
+      "category": "Film",
+      "kind": "Notizia",
+      "project": "Avengers: Doomsday",
+      "spoiler": false,
+      "embed": {
+        "provider": "video",
+        "url": "https://video.twimg.com/amplify_video/2132507501811634177/vid/avc1/1276x718/71Hs2xWUhxj_n7O-.mp4?tag=14",
+        "poster": "https://pbs.twimg.com/amplify_video_thumb/2132507501811634177/img/ztt7KvbI3UtWLM-d.jpg",
+        "credit": "Video: via social"
+      }
+    },
+    {
+      "id": "ecbbe0970d3f7637",
+      "date": "2026-12-14T16:11:24+00:00",
+      "source": "Empire",
+      "source_url": "https://www.empireonline.com/tv/news/daredevil-born-again-season-3-close-out-the-show-on-our-terms-charlie-cox-exclusive",
+      "featured": false,
+      "breaking": false,
+      "title": "«Daredevil: Born Again», prima immagine di Charlie Cox nella terza e ultima stagione",
+      "summary": "Empire ha svelato la prima immagine di Charlie Cox nei panni di Matt Murdock nella terza stagione di «Daredevil: Born Again», che sarà anche l'ultima della serie. Secondo la rivista, la stagione riparte da un Matt in carcere dopo aver rivelato pubblicamente di essere Daredevil per abbattere Kingpin. «La cosa bella è che sapevamo che sarebbe stata la nostra ultima stagione», ha dichiarato Cox, che si è detto pronto a tornare nel ruolo «ogni volta che ne avrò l'occasione».",
+      "category": "Serie TV",
+      "kind": "Notizia",
+      "project": "Daredevil: Born Again",
+      "spoiler": true,
+      "embed": {
+        "provider": "photo",
+        "url": "https://pbs.twimg.com/media/HZgxahyasAAOKDX?format=jpg&name=large",
+        "credit": "Foto: via social"
+      }
+    },
     {
       "id": "61c36579f7087a04",
       "date": "2026-12-14T15:23:08+00:00",
