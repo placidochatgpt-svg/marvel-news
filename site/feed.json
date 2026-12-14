@@ -1,7 +1,83 @@
 {
   "schema": "marvel-news-published-v1",
-  "exported_at": "2026-12-14T19:43:10+00:00",
+  "exported_at": "2026-12-14T20:05:57+00:00",
   "items": [
+    {
+      "id": "8bc384500da0b220",
+      "date": "2026-12-14T20:00:01+00:00",
+      "source": "Redazione",
+      "source_url": "",
+      "featured": false,
+      "breaking": false,
+      "title": "I fratelli Russo: la voce di Robert Downey Jr. come Doctor Doom «ci ha sconvolti»",
+      "summary": "La voce scelta da Robert Downey Jr. per Doctor Doom ha lasciato senza parole perfino i registi. Intervistati da Cineworld, i fratelli Russo hanno raccontato: «Quando Robert si è presentato il primo giorno sul set e ha parlato per la prima volta con la voce che voleva usare, ne siamo rimasti sconvolti. Era qualcosa di cui solo lui è capace».",
+      "category": "Film",
+      "kind": "Notizia",
+      "project": "Avengers: Doomsday",
+      "spoiler": false,
+      "embed": {
+        "provider": "photo",
+        "url": "https://pbs.twimg.com/media/HZhQNg5aMAAg23w?format=jpg&name=large",
+        "credit": "Foto: via social · fonte citata: cineworld"
+      }
+    },
+    {
+      "id": "0f4040c590d0002e",
+      "date": "2026-12-14T19:56:47+00:00",
+      "source": "Redazione",
+      "source_url": "",
+      "featured": false,
+      "breaking": false,
+      "title": "Joe Russo: «Doomsday» e «Secret Wars» con più sorprese dei nostri quattro film Marvel messi insieme",
+      "summary": "Secondo Joe Russo, «Avengers: Doomsday» e «Avengers: Secret Wars» riserveranno più sorprese di tutti e quattro i precedenti film MCU diretti con il fratello Anthony messi insieme. Parlando con Brandon Davis, il regista ha dichiarato: «Secret Wars è la scommessa più grande che abbiamo mai fatto. La mia speranza è che, uscendo dalla sala, la gente dica: \"Non ho mai visto un film del genere in vita mia\"».",
+      "category": "Film",
+      "kind": "Notizia",
+      "project": "Avengers: Secret Wars",
+      "spoiler": false,
+      "embed": {
+        "provider": "photo",
+        "url": "https://pbs.twimg.com/media/HZhk_jxb0AAElgw?format=jpg&name=large",
+        "credit": "Foto: via social"
+      }
+    },
+    {
+      "id": "9671e358ba687b0d",
+      "date": "2026-12-14T19:45:07+00:00",
+      "source": "Redazione",
+      "source_url": "",
+      "featured": false,
+      "breaking": false,
+      "title": "Kevin Feige aperto a un ritorno di James Gunn alla regia di un film Marvel",
+      "summary": "Le porte dei Marvel Studios restano aperte per James Gunn. Intervistato da New Rockstars, Kevin Feige ha risposto «Sì, certo» alla domanda se rivedrebbe volentieri Gunn alla regia di un film Marvel. Quanto a eventuali trattative, il presidente dei Marvel Studios ha precisato: «Non ancora».",
+      "category": "Film",
+      "kind": "Notizia",
+      "project": "MCU",
+      "spoiler": false,
+      "embed": {
+        "provider": "photo",
+        "url": "https://pbs.twimg.com/media/HZhiVAZakAAKNjE?format=jpg&name=large",
+        "credit": "Foto: via social · fonte citata: NewRockstars"
+      }
+    },
+    {
+      "id": "40c27a2387ce636a",
+      "date": "2026-12-14T19:45:00+00:00",
+      "source": "Redazione",
+      "source_url": "",
+      "featured": false,
+      "breaking": false,
+      "title": "I fratelli Russo: «Doctor Doom è un personaggio molto più oscuro di Tony Stark»",
+      "summary": "Per i fratelli Russo, il Doctor Doom di Robert Downey Jr. non ha nulla a che vedere con Iron Man. Parlando con Cineworld, i registi hanno dichiarato: «Doom è un personaggio molto più oscuro. Le conversazioni sulle sue motivazioni sono più sinistre. Abbiamo dovuto creare il personaggio insieme a lui, mentre con Stark lo facevamo evolvere insieme a lui».",
+      "category": "Film",
+      "kind": "Notizia",
+      "project": "Avengers: Doomsday",
+      "spoiler": false,
+      "embed": {
+        "provider": "photo",
+        "url": "https://pbs.twimg.com/media/HZhP0aCbgAACOFA?format=jpg&name=large",
+        "credit": "Foto: via social"
+      }
+    },
     {
       "id": "3ffeb210a4797a2b",
       "date": "2026-12-14T19:33:03+00:00",
