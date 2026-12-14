@@ -1,7 +1,26 @@
 {
   "schema": "marvel-news-published-v1",
-  "exported_at": "2026-12-14T00:14:10+00:00",
+  "exported_at": "2026-12-14T00:44:47+00:00",
   "items": [
+    {
+      "id": "0cc25164291382d3",
+      "date": "2026-12-14T00:30:00+00:00",
+      "source": "Redazione",
+      "source_url": "",
+      "featured": false,
+      "breaking": false,
+      "title": "I Russo consigliano cosa rivedere prima di «Avengers: Doomsday»: da Endgame a Loki",
+      "summary": "Joe e Anthony Russo hanno indicato i titoli da recuperare prima di «Avengers: Doomsday». Intervistati dal Tg1, i registi hanno dichiarato: «Dovreste rivedere Avengers: Endgame. Dovreste vedere la prima e la seconda stagione di Loki. E oltre a questo, guardate I Fantastici 4, guardate Thunderbolts, guardate gli X-Men originali».",
+      "category": "Film",
+      "kind": "Notizia",
+      "project": "Avengers: Doomsday",
+      "spoiler": false,
+      "embed": {
+        "provider": "photo",
+        "url": "https://pbs.twimg.com/media/HZb_-YHbEAA_lwp?format=jpg&name=large",
+        "credit": "Foto: via social · fonte citata: Tg1Rai"
+      }
+    },
     {
       "id": "1e1f9222789c6a58",
       "date": "2026-12-14T00:00:02+00:00",
