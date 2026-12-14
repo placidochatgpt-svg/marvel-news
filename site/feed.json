@@ -1,7 +1,26 @@
 {
   "schema": "marvel-news-published-v1",
-  "exported_at": "2026-12-14T05:31:34+00:00",
+  "exported_at": "2026-12-14T05:48:12+00:00",
   "items": [
+    {
+      "id": "bef75a22751e2fb0",
+      "date": "2026-12-14T05:45:00+00:00",
+      "source": "Redazione",
+      "source_url": "",
+      "featured": false,
+      "breaking": false,
+      "title": "Kevin Feige: Miles Morales per ora non fa parte della storia del MCU",
+      "summary": "Kevin Feige ha chiarito che Miles Morales, al momento, non rientra nei piani narrativi del Marvel Cinematic Universe. Intervistato da Brandon Davis, il presidente dei Marvel Studios ha dichiarato: «Miles è Spider-Verse. Quello è il dominio di Miles. Miles non fa parte della nostra storia, a questo punto». Il personaggio tornerà al cinema con il film d'animazione «Spider-Man: Beyond the Spider-Verse».",
+      "category": "Film",
+      "kind": "Notizia",
+      "project": "Spider-Man: Beyond the Spider-Verse",
+      "spoiler": false,
+      "embed": {
+        "provider": "photo",
+        "url": "https://pbs.twimg.com/media/HZegNqGa0AEePK-?format=jpg&name=large",
+        "credit": "Foto: via social · fonte citata: BrandonDavisBD"
+      }
+    },
     {
       "id": "110fd11e1555b63e",
       "date": "2026-12-14T05:30:01+00:00",
