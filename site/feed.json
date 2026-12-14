@@ -1,7 +1,26 @@
 {
   "schema": "marvel-news-published-v1",
-  "exported_at": "2026-12-14T17:04:25+00:00",
+  "exported_at": "2026-12-14T18:01:09+00:00",
   "items": [
+    {
+      "id": "c09893b8bdaabaa2",
+      "date": "2026-12-14T17:49:25+00:00",
+      "source": "comicbook.com",
+      "source_url": "https://comicbook.com/movies/news/avengers-doomsday-directors-reveal-if-its-gotten-easier-or-harder-to-kill-marvel-characters-since-endgame-exclusive",
+      "featured": false,
+      "breaking": false,
+      "title": "«Avengers: Doomsday», i Russo sulle morti dei personaggi: «Serve molta riflessione»",
+      "summary": "Joe e Anthony Russo, in un'intervista esclusiva a ComicBook, hanno parlato di cosa significhi far uscire di scena i personaggi Marvel. Joe Russo ha detto che per il pubblico «è come veder morire degli amici» e che i due registi trattano la questione con grande rispetto, ma che il sacrificio fa parte del messaggio: «Doomsday vi metterà alla prova». Anthony Russo ha aggiunto che piegare l'arco di un personaggio seguito per anni «richiede molta riflessione, molta attenzione e molti ripensamenti», augurandosi che il pubblico trovi la stessa catarsi provata da loro.",
+      "category": "Film",
+      "kind": "Notizia",
+      "project": "Avengers: Doomsday",
+      "spoiler": false,
+      "embed": {
+        "provider": "photo",
+        "url": "https://pbs.twimg.com/media/HZhH1LFakAAkkuq?format=jpg&name=large",
+        "credit": "Foto: via social · fonte citata: ComicBook"
+      }
+    },
     {
       "id": "979fb66c38e52009",
       "date": "2026-12-14T16:59:47+00:00",
