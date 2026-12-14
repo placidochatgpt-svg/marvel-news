@@ -1,7 +1,26 @@
 {
   "schema": "marvel-news-published-v1",
-  "exported_at": "2026-12-14T04:02:43+00:00",
+  "exported_at": "2026-12-14T05:02:38+00:00",
   "items": [
+    {
+      "id": "007721668a1e6113",
+      "date": "2026-12-14T05:01:05+00:00",
+      "source": "Redazione",
+      "source_url": "",
+      "featured": false,
+      "breaking": false,
+      "title": "Kevin Feige: adattare «Time Runs Out» in «Avengers: Secret Wars» è una sfida divertente",
+      "summary": "Kevin Feige è tornato a parlare del rapporto tra «Avengers: Secret Wars» e i fumetti di Jonathan Hickman. In un'intervista a Brandon Davis, il presidente dei Marvel Studios ha dichiarato: «È divertente vedere come possiamo adattare quelle trame, in particolare qualcosa di gigantesco come Time Runs Out in Secret Wars, nel formato di un lungometraggio». La saga a fumetti racconta il collasso del multiverso che porta agli eventi di «Secret Wars».",
+      "category": "Film",
+      "kind": "Notizia",
+      "project": "Avengers: Secret Wars",
+      "spoiler": false,
+      "embed": {
+        "provider": "photo",
+        "url": "https://pbs.twimg.com/media/HZeX-Tca8AAy5C7?format=jpg&name=large",
+        "credit": "Foto: via social · fonte citata: BrandonDavisBD"
+      }
+    },
     {
       "id": "579042651bfcb55b",
       "date": "2026-12-14T02:30:00+00:00",
