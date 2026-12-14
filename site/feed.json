@@ -1,7 +1,40 @@
 {
   "schema": "marvel-news-published-v1",
-  "exported_at": "2026-12-14T11:25:18+00:00",
+  "exported_at": "2026-12-14T15:08:01+00:00",
   "items": [
+    {
+      "id": "0eb97455336eedc5",
+      "date": "2026-12-14T15:03:13+00:00",
+      "source": "Redazione",
+      "source_url": "",
+      "featured": false,
+      "breaking": false,
+      "title": "«Your Friendly Neighborhood Spider-Man», ecco il primo trailer della seconda stagione",
+      "summary": "Marvel Studios ha diffuso il primo trailer della seconda stagione di «Your Friendly Neighborhood Spider-Man», la serie animata dedicata a un giovane Peter Parker. I nuovi episodi debutteranno il 13 gennaio su Disney+.",
+      "category": "Serie TV",
+      "kind": "Trailer",
+      "project": "Your Friendly Neighborhood Spider-Man",
+      "spoiler": false
+    },
+    {
+      "id": "5cfb2a91fa958a68",
+      "date": "2026-12-14T15:02:34+00:00",
+      "source": "ideal.es",
+      "source_url": "https://www.ideal.es/almeria/almeria/marvel-elige-almeria-rodar-proxima-entrega-vengadores-20261214233928-nt.html",
+      "featured": false,
+      "breaking": false,
+      "title": "«Avengers: Secret Wars» girerà in Spagna: Almería tra le location del film",
+      "summary": "Anche Almería, in Andalusia, sarà un set di «Avengers: Secret Wars». Secondo il quotidiano spagnolo Ideal, il film dei Marvel Studios girerà parte delle sue scene nella provincia tra il 9 e il 12 febbraio 2027, mentre un'agenzia locale ha già avviato la selezione delle comparse, con le prove costumi dal 18 gennaio. Il film, seguito di «Avengers: Doomsday», arriverà nelle sale a dicembre 2027.",
+      "category": "Film",
+      "kind": "Notizia",
+      "project": "Avengers: Secret Wars",
+      "spoiler": false,
+      "embed": {
+        "provider": "photo",
+        "url": "https://pbs.twimg.com/media/HZghpdibcAA0GI0?format=jpg&name=large",
+        "credit": "Foto: via social"
+      }
+    },
     {
       "id": "5455c25b66a9a794",
       "date": "2026-12-14T10:18:23+00:00",
