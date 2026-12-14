@@ -1,7 +1,26 @@
 {
   "schema": "marvel-news-published-v1",
-  "exported_at": "2026-12-14T06:20:02+00:00",
+  "exported_at": "2026-12-14T06:44:17+00:00",
   "items": [
+    {
+      "id": "7bffdbeeeb8ca81c",
+      "date": "2026-12-14T06:30:00+00:00",
+      "source": "Redazione",
+      "source_url": "",
+      "featured": false,
+      "breaking": false,
+      "title": "Kevin Feige: l'attesa per «Avengers: Doomsday» fa crescere gli ascolti Marvel su Disney+",
+      "summary": "Secondo Kevin Feige, l'attesa per «Avengers: Doomsday» sta spingendo la visione dei titoli Marvel su Disney+. Intervistato da Brandon Davis, il presidente dei Marvel Studios ha dichiarato: «I nostri partner di Disney+ a volte ci dicono che la visione è cresciuta del 70%, del 100%, del 700% su tutti i 106 titoli. I più visti sono sempre Infinity War ed Endgame».",
+      "category": "Film",
+      "kind": "Notizia",
+      "project": "Avengers: Doomsday",
+      "spoiler": false,
+      "embed": {
+        "provider": "photo",
+        "url": "https://pbs.twimg.com/media/HZeaxu6bMAApvl2?format=jpg&name=large",
+        "credit": "Foto: via social · fonte citata: BrandonDavisBD"
+      }
+    },
     {
       "id": "ce4049ddb2b7f060",
       "date": "2026-12-14T06:15:00+00:00",
