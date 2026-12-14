@@ -1,6 +1,6 @@
 {
   "schema": "marvel-news-published-v1",
-  "exported_at": "2026-12-14T15:08:01+00:00",
+  "exported_at": "2026-12-14T15:17:44+00:00",
   "items": [
     {
       "id": "0eb97455336eedc5",
@@ -14,7 +14,13 @@
       "category": "Serie TV",
       "kind": "Trailer",
       "project": "Your Friendly Neighborhood Spider-Man",
-      "spoiler": false
+      "spoiler": false,
+      "embed": {
+        "provider": "video",
+        "url": "https://video.twimg.com/amplify_video/2132479621447004160/vid/avc1/1920x1080/26ETl7TK0m2LehpR.mp4",
+        "poster": "https://pbs.twimg.com/media/HZgXenWa4AANrHq?format=jpg&name=large",
+        "credit": "Video: via social"
+      }
     },
     {
       "id": "5cfb2a91fa958a68",
