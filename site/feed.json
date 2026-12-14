@@ -1,7 +1,26 @@
 {
   "schema": "marvel-news-published-v1",
-  "exported_at": "2026-12-14T01:39:28+00:00",
+  "exported_at": "2026-12-14T02:05:48+00:00",
   "items": [
+    {
+      "id": "0a164312cfa33260",
+      "date": "2026-12-14T02:00:02+00:00",
+      "source": "Redazione",
+      "source_url": "",
+      "featured": false,
+      "breaking": false,
+      "title": "Kevin Feige: tra messaggio e intrattenimento «non c'è dibattito», vince sempre lo spettacolo",
+      "summary": "Per Kevin Feige non esiste un conflitto tra il messaggio di un film Marvel e il puro intrattenimento. Intervistato dall'emittente sudcoreana YTN, il presidente dei Marvel Studios ha dichiarato: «È sempre intrattenimento. È quello che ci siamo prefissati di fare. Ci siamo prefissati di intrattenere il pubblico».",
+      "category": "Film",
+      "kind": "Notizia",
+      "project": "Marvel Studios",
+      "spoiler": false,
+      "embed": {
+        "provider": "photo",
+        "url": "https://pbs.twimg.com/media/HZcCGZmbMAA6B3l?format=jpg&name=large",
+        "credit": "Foto: via social"
+      }
+    },
     {
       "id": "fef10e4d5334f813",
       "date": "2026-12-14T01:30:00+00:00",
