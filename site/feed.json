@@ -1,7 +1,26 @@
 {
   "schema": "marvel-news-published-v1",
-  "exported_at": "2026-12-14T20:33:13+00:00",
+  "exported_at": "2026-12-14T21:18:40+00:00",
   "items": [
+    {
+      "id": "cfb15bea1ccc1a41",
+      "date": "2026-12-14T20:55:20+00:00",
+      "source": "collider.com",
+      "source_url": "https://collider.com/ghost-rider-ryan-gosling-shawn-levy-linus-sandgren-update",
+      "featured": false,
+      "breaking": false,
+      "title": "«Ghost Rider», Linus Sandgren entusiasta di lavorare con Shawn Levy e Ryan Gosling",
+      "summary": "Il direttore della fotografia premio Oscar Linus Sandgren guarda con entusiasmo a «Ghost Rider», il film Marvel diretto da Shawn Levy con Ryan Gosling nei panni di Johnny Blaze. Intervistato da Collider, ha dichiarato: «È il culmine della visione che Shawn ha per questo film, di ciò che può diventare, qualcosa di diverso, e la cosa mi ha davvero entusiasmato». Sandgren ha aggiunto che sarebbe la sua prima volta con un personaggio dei fumetti, pur precisando di non essere ancora stato ingaggiato ufficialmente.",
+      "category": "Film",
+      "kind": "Notizia",
+      "project": "Ghost Rider",
+      "spoiler": false,
+      "embed": {
+        "provider": "photo",
+        "url": "https://pbs.twimg.com/media/HZhyYRxaYAAUE_F?format=jpg&name=large",
+        "credit": "Foto: via social · fonte citata: Collider"
+      }
+    },
     {
       "id": "25bb95317f7ea761",
       "date": "2026-12-14T20:24:18+00:00",
