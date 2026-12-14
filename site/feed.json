@@ -1,7 +1,26 @@
 {
   "schema": "marvel-news-published-v1",
-  "exported_at": "2026-12-14T21:34:38+00:00",
+  "exported_at": "2026-12-14T22:05:18+00:00",
   "items": [
+    {
+      "id": "10a4baa562c05168",
+      "date": "2026-12-14T21:42:19+00:00",
+      "source": "comicbook.com",
+      "source_url": "https://comicbook.com/movies/news/russo-brothers-reveal-major-change-to-doomsdays-post-credits-scenes",
+      "featured": false,
+      "breaking": false,
+      "title": "«Avengers: Doomsday», i Russo: «Non alzatevi mai durante i titoli di coda»",
+      "summary": "Chi vedrà «Avengers: Doomsday» farà bene a restare in sala fino all'ultimo secondo. Intervistati da Cineworld, i fratelli Russo hanno raccomandato di non lasciare mai il proprio posto durante i titoli di coda: «Una volta che partono i titoli, ci sono un sacco di chicche. Non solo scene post-credits», ha dichiarato Joe Russo, mentre Anthony ha aggiunto con una battuta: «A vostro rischio». Secondo ComicBook.com, le parole dei registi lasciano intendere più sorprese distribuite lungo tutti i titoli di coda.",
+      "category": "Film",
+      "kind": "Notizia",
+      "project": "Avengers: Doomsday",
+      "spoiler": false,
+      "embed": {
+        "provider": "photo",
+        "url": "https://pbs.twimg.com/media/HZh9JzuasAAA03g?format=jpg&name=large",
+        "credit": "Foto: via social · fonte citata: cineworld"
+      }
+    },
     {
       "id": "639fc364e31bbdea",
       "date": "2026-12-14T21:24:19+00:00",
