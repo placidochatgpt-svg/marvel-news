@@ -1,7 +1,26 @@
 {
   "schema": "marvel-news-published-v1",
-  "exported_at": "2026-12-14T16:17:56+00:00",
+  "exported_at": "2026-12-14T17:04:25+00:00",
   "items": [
+    {
+      "id": "979fb66c38e52009",
+      "date": "2026-12-14T16:59:47+00:00",
+      "source": "Redazione",
+      "source_url": "",
+      "featured": false,
+      "breaking": false,
+      "title": "«Avengers: Doomsday», stasera la première mondiale a Los Angeles: gli orari degli embargo",
+      "summary": "La première mondiale di «Avengers: Doomsday» si terrà stasera a Los Angeles alle 21 ora della costa est (le 3 di notte in Italia). L'embargo sulle reazioni social cadrà all'1 ora della costa est, le 7 italiane, mentre quello sulle recensioni scadrà alle 18 ora della costa est, la mezzanotte in Italia.",
+      "category": "Film",
+      "kind": "Notizia",
+      "project": "Avengers: Doomsday",
+      "spoiler": false,
+      "embed": {
+        "provider": "photo",
+        "url": "https://pbs.twimg.com/media/HZg8fkNbwAA7zla?format=jpg&name=large",
+        "credit": "Foto: via social"
+      }
+    },
     {
       "id": "6352c22423a7ac64",
       "date": "2026-12-14T16:14:16+00:00",
