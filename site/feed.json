@@ -1,6 +1,6 @@
 {
   "schema": "marvel-news-published-v1",
-  "exported_at": "2026-12-14T11:09:48+00:00",
+  "exported_at": "2026-12-14T11:17:32+00:00",
   "items": [
     {
       "id": "5455c25b66a9a794",
@@ -19,6 +19,25 @@
         "provider": "photo",
         "url": "https://pbs.twimg.com/media/HZfgmdRbQAAcu_P?format=jpg&name=large",
         "credit": "Foto: via social · fonte citata: Itsjat32"
+      }
+    },
+    {
+      "id": "0e787ac8ac05177a",
+      "date": "2026-12-14T10:16:53+00:00",
+      "source": "Redazione",
+      "source_url": "",
+      "featured": false,
+      "breaking": false,
+      "title": "I Russo chiudono il caso: Cillian Murphy non è nel cast di «Avengers: Doomsday»",
+      "summary": "Niente Cillian Murphy in «Avengers: Doomsday». Intervistati dal sito irlandese JOE, Anthony e Joe Russo hanno smentito le voci che volevano l'attore nel nuovo film dei Marvel Studios. «Purtroppo Cillian non è in questo film. Voglio chiarirlo una volta per tutte», ha dichiarato Joe Russo, mettendo fine alle teorie dei fan nate attorno al personaggio di Victor von Doom.",
+      "category": "Film",
+      "kind": "Notizia",
+      "project": "Avengers: Doomsday",
+      "spoiler": false,
+      "embed": {
+        "provider": "photo",
+        "url": "https://pbs.twimg.com/media/HZfgQlma4AAj5Ry?format=jpg&name=large",
+        "credit": "Foto: via social · fonte citata: JOEdotie"
       }
     },
     {
@@ -133,6 +152,63 @@
         "provider": "photo",
         "url": "https://pbs.twimg.com/media/HZeX-Tca8AAy5C7?format=jpg&name=large",
         "credit": "Foto: via social · fonte citata: BrandonDavisBD"
+      }
+    },
+    {
+      "id": "02a9f8302a0668c3",
+      "date": "2026-12-14T04:00:01+00:00",
+      "source": "IGN",
+      "source_url": "https://www.ign.com/articles/avengers-doomsday-director-kills-cillian-murphy-theories-by-confirming-robert-downey-jr-is-the-only-victor-von-doom-in-the-film",
+      "featured": false,
+      "breaking": false,
+      "title": "Joe Russo al Tg1: Robert Downey Jr. è l'unico Victor von Doom di «Avengers: Doomsday»",
+      "summary": "Intervistati dal Tg1, Joe e Anthony Russo hanno risposto alla domanda se Robert Downey Jr. sia l'unico Destino del film. Anthony ha detto di non sapere se potessero commentare, mentre Joe ha dichiarato: «Robert Downey è l'unico Victor von Doom nel film». Secondo IGN, la frase smentisce le teorie dei fan su più versioni del personaggio, tra cui quella che voleva Cillian Murphy dietro una delle maschere.",
+      "category": "Film",
+      "kind": "Notizia",
+      "project": "Avengers: Doomsday",
+      "spoiler": false,
+      "embed": {
+        "provider": "photo",
+        "url": "https://pbs.twimg.com/media/HZcESKbbwAAPpLY?format=jpg&name=large",
+        "credit": "Foto: via social · fonte citata: Tg1Rai"
+      }
+    },
+    {
+      "id": "00dcda4e07dd9147",
+      "date": "2026-12-14T03:30:01+00:00",
+      "source": "omelete.com.br",
+      "source_url": "https://www.omelete.com.br/filmes/vingadores-doutor-destino-irmaos-russo-cena-visionquest-wanda",
+      "featured": false,
+      "breaking": false,
+      "title": "I Russo sul ritorno di Wanda in VisionQuest: un modo per dialogare con i fan",
+      "summary": "Joe e Anthony Russo hanno commentato la scena post-credits di «VisionQuest» in cui Wanda Maximoff (Elizabeth Olsen) viene ritrovata viva da Victor von Doom. In un'intervista esclusiva a Omelete, i registi di «Avengers: Doomsday» hanno spiegato che la scena è un punto della trama ma anche un gesto verso una comunità di fan molto ampia. «Sono personaggi su cui vogliamo saperne di più: come interagiranno con Victor von Doom? Qual è il loro legame?», ha dichiarato Anthony Russo.",
+      "category": "Film",
+      "kind": "Notizia",
+      "project": "Avengers: Doomsday",
+      "spoiler": true,
+      "embed": {
+        "provider": "photo",
+        "url": "https://pbs.twimg.com/media/HZcBg6hbAAAgt6M?format=jpg&name=large",
+        "credit": "Foto: via social · fonte citata: omelete"
+      }
+    },
+    {
+      "id": "32538cdb16610b38",
+      "date": "2026-12-14T03:00:01+00:00",
+      "source": "ABS-CBN",
+      "source_url": "https://www.abs-cbn.com/entertainment/showbiz/movies-series/2026/12/7/what-made-chris-evans-say-yes-to-steve-rogers-return-in-avengers-doomsday-2147",
+      "featured": false,
+      "breaking": false,
+      "title": "Chris Evans: il ritorno di Robert Downey Jr. mi ha convinto a tornare nel MCU",
+      "summary": "Chris Evans ha spiegato che a convincerlo a tornare nei panni di Steve Rogers in «Avengers: Doomsday» è stato il ritorno di Robert Downey Jr., ora nel ruolo di Destino. Secondo quanto riportato da ABS-CBN, l'attore ha raccontato: «Sono rimasto esitante a lungo. Quando mi hanno detto che Downey sarebbe tornato ho pensato che fosse interessante, poi Joe mi ha presentato il progetto e mi ha dato la stessa sensazione di quei film».",
+      "category": "Film",
+      "kind": "Notizia",
+      "project": "Avengers: Doomsday",
+      "spoiler": false,
+      "embed": {
+        "provider": "photo",
+        "url": "https://pbs.twimg.com/media/HZcD-_pbgAAMdc7?format=jpg&name=large",
+        "credit": "Foto: via social"
       }
     },
     {
@@ -269,22 +345,22 @@
       }
     },
     {
-      "id": "0e787ac8ac05177a",
-      "date": "2026-12-13T22:04:00+00:00",
-      "source": "Redazione",
-      "source_url": "",
+      "id": "a33c0ad642debe7f",
+      "date": "2026-12-13T23:00:03+00:00",
+      "source": "omelete.com.br",
+      "source_url": "https://www.omelete.com.br/filmes/vingadores-doutor-destino-irmaos-russo-multiverso-opiniao-fas-entrevista",
       "featured": false,
       "breaking": false,
-      "title": "I Russo chiudono il caso: Cillian Murphy non è nel cast di «Avengers: Doomsday»",
-      "summary": "Niente Cillian Murphy in «Avengers: Doomsday». Intervistati dal sito irlandese JOE, Anthony e Joe Russo hanno smentito le voci che volevano l'attore nel nuovo film dei Marvel Studios. «Purtroppo Cillian non è in questo film. Voglio chiarirlo una volta per tutte», ha dichiarato Joe Russo, mettendo fine alle teorie dei fan nate attorno al personaggio di Victor von Doom.",
+      "title": "Avengers: Doomsday, i Russo: «Il film è un giudizio sul multiverso»",
+      "summary": "Joe e Anthony Russo considerano «Avengers: Doomsday» una resa dei conti con il multiverso. In un'intervista esclusiva a Omelete realizzata a Londra, Joe Russo ha spiegato che il Victor von Doom di Robert Downey Jr. è un personaggio capace di incarnare l'idea stessa del multiverso, ricordando che anche nei fumetti ha «un problema multiversale». «Credo che questo film sia una riflessione e un giudizio sul multiverso», ha dichiarato il regista, ammettendo che la Saga del Multiverso ha diviso i fan del MCU.",
       "category": "Film",
       "kind": "Notizia",
       "project": "Avengers: Doomsday",
       "spoiler": false,
       "embed": {
         "provider": "photo",
-        "url": "https://pbs.twimg.com/media/HZfgQlma4AAj5Ry?format=jpg&name=large",
-        "credit": "Foto: via social · fonte citata: JOEdotie"
+        "url": "https://pbs.twimg.com/media/HZb5hdObcAAQQWg?format=jpg&name=large",
+        "credit": "Foto: via social · fonte citata: omelete"
       }
     },
     {
@@ -558,7 +634,7 @@
     },
     {
       "id": "639c9697bad5e9c1",
-      "date": "2026-12-13T14:13:51+00:00",
+      "date": "2026-12-13T15:37:54+00:00",
       "source": "cartierfilms24.wixsite.com",
       "source_url": "https://cartierfilms24.wixsite.com/my-site-1/post/exclusive-rumors-and-details-for-avengers-secret-wars",
       "featured": false,
@@ -808,6 +884,25 @@
       }
     },
     {
+      "id": "73385e712f13cccf",
+      "date": "2026-12-13T02:00:01+00:00",
+      "source": "omelete.com.br",
+      "source_url": "https://www.omelete.com.br/filmes/vingadores-doutor-destino-irmaos-russo-dizem-que-doutor-destino-sera-inspirado-por-dracula-e-frankenstein",
+      "featured": false,
+      "breaking": false,
+      "title": "I Russo: il Doctor Doom di «Avengers: Doomsday» nasce dalla narrativa gotica",
+      "summary": "Joe e Anthony Russo spiegano l'atmosfera cupa che circonda Victor von Doom in «Avengers: Doomsday». «Amiamo anche la narrativa gotica», ha dichiarato Joe Russo in un'intervista al sito brasiliano Omelete, citando come riferimenti i personaggi di Bram Stoker e Mary Shelley, cioè Dracula e Frankenstein. Secondo il regista, attorno a Doom c'è un'aura che «solo Robert Downey poteva portare» e che porta il personaggio agli «estremi gotici». L'obiettivo, ha aggiunto, era costruire un villain «nella grande tradizione» di quelle figure.",
+      "category": "Film",
+      "kind": "Notizia",
+      "project": "Avengers: Doomsday",
+      "spoiler": false,
+      "embed": {
+        "provider": "photo",
+        "url": "https://pbs.twimg.com/media/HZWxyK_aoAAKPyO?format=jpg&name=large",
+        "credit": "Foto: via social · fonte citata: omelete"
+      }
+    },
+    {
       "id": "638f22712bb8dcb2",
       "date": "2026-12-13T01:30:00+00:00",
       "source": "Redazione",
@@ -922,6 +1017,25 @@
       }
     },
     {
+      "id": "73f20dd4b9e4a696",
+      "date": "2026-12-12T22:44:02+00:00",
+      "source": "wdwnt.com",
+      "source_url": "https://wdwnt.com/2026/12/photos-doctor-doom-and-haazareth-witches-meet-greet-debuts-at-avengers-campus",
+      "featured": false,
+      "breaking": false,
+      "title": "Emerald, Amethyst e Heliodor: ecco i nomi delle streghe di Latveria di Doctor Doom",
+      "summary": "Le tre streghe di Latveria al servizio di Doctor Doom in «Avengers: Doomsday» hanno un nome: Haazareth Emerald, Haazareth Amethyst e Haazareth Heliodor. Secondo quanto comunicato da Disney e riportato da WDW News Today, il trio – noto anche come «Haazareth Three» – mette magia e manipolazione al servizio incondizionato di Doom. Il nome Haazareth arriva direttamente dai fumetti Marvel. Il film esce nelle sale il 18 dicembre.",
+      "category": "Film",
+      "kind": "Notizia",
+      "project": "Avengers: Doomsday",
+      "spoiler": false,
+      "embed": {
+        "provider": "photo",
+        "url": "https://pbs.twimg.com/media/HZX4FqIbAAAGb3A?format=jpg&name=large",
+        "credit": "Foto: via social"
+      }
+    },
+    {
       "id": "b46b78f79948f299",
       "date": "2026-12-12T20:34:21+00:00",
       "source": "Redazione",
@@ -941,22 +1055,22 @@
       }
     },
     {
-      "id": "f4b4a132389409ad",
-      "date": "2026-12-12T15:39:00+00:00",
-      "source": "comicbookmovie.com",
-      "source_url": "https://comicbookmovie.com/avengers/avengers-doomsday/spider-man-no-way-home-star-andrew-garfield-reveals-whether-hes-in-avengers-doomsday-a231480",
+      "id": "af024f5d9dbb6bf1",
+      "date": "2026-12-12T16:31:36+00:00",
+      "source": "screenrant.com",
+      "source_url": "https://screenrant.com/your-friendly-neighborhood-spider-man-season-2-synopsis-venom-gwen-stacy",
       "featured": false,
       "breaking": false,
-      "title": "Andrew Garfield: «Non sono in Avengers: Doomsday»",
-      "summary": "Andrew Garfield ha escluso una sua partecipazione ad «Avengers: Doomsday». Sul red carpet del suo nuovo film «Artificial», alla domanda su quale sarebbe la sua prima battuta da Peter Parker nel film, l'attore ha risposto di non farne parte: «Sono entusiasta di vedere il film, ma non ci sono nemmeno lontanamente». L'intervista, diffusa da Entertainment Tonight, è stata ripresa da ComicBookMovie.com, secondo cui al momento l'attore non è atteso nel film.",
-      "category": "Film",
+      "title": "«Your Friendly Neighborhood Spider-Man»: la prima sinossi della seconda stagione",
+      "summary": "Disney+ ha diffuso la sinossi della seconda stagione di «Your Friendly Neighborhood Spider-Man», al via il 13 gennaio 2027. Spider-Man affronta il secondo anno di liceo mentre si radunano forze oscure, tra cui un malvagio simbionte alieno; Lonnie, Harry, Nico e Gwen Stacy vivranno ciascuno la propria trasformazione, mettendo alla prova la loro lealtà. La battaglia più grande di Peter sarà per la sua anima e per il destino delle persone a cui tiene. Il testo è riportato da Screen Rant.",
+      "category": "Serie TV",
       "kind": "Notizia",
-      "project": "Avengers: Doomsday",
+      "project": "Your Friendly Neighborhood Spider-Man",
       "spoiler": false,
       "embed": {
         "provider": "photo",
-        "url": "https://pbs.twimg.com/media/HZV5QwBbEAAg_UY?format=jpg&name=large",
-        "credit": "Foto: via social · fonte citata: etnow"
+        "url": "https://pbs.twimg.com/media/HZWizx2aMAAlqmA?format=jpg&name=large",
+        "credit": "Foto: via social"
       }
     },
     {
@@ -998,84 +1112,65 @@
       }
     },
     {
-      "id": "af024f5d9dbb6bf1",
-      "date": "2026-12-12T13:00:18+00:00",
-      "source": "screenrant.com",
-      "source_url": "https://screenrant.com/your-friendly-neighborhood-spider-man-season-2-synopsis-venom-gwen-stacy",
+      "id": "f4b4a132389409ad",
+      "date": "2026-12-12T13:29:58+00:00",
+      "source": "comicbookmovie.com",
+      "source_url": "https://comicbookmovie.com/avengers/avengers-doomsday/spider-man-no-way-home-star-andrew-garfield-reveals-whether-hes-in-avengers-doomsday-a231480",
       "featured": false,
       "breaking": false,
-      "title": "«Your Friendly Neighborhood Spider-Man»: la prima sinossi della seconda stagione",
-      "summary": "Disney+ ha diffuso la sinossi della seconda stagione di «Your Friendly Neighborhood Spider-Man», al via il 13 gennaio 2027. Spider-Man affronta il secondo anno di liceo mentre si radunano forze oscure, tra cui un malvagio simbionte alieno; Lonnie, Harry, Nico e Gwen Stacy vivranno ciascuno la propria trasformazione, mettendo alla prova la loro lealtà. La battaglia più grande di Peter sarà per la sua anima e per il destino delle persone a cui tiene. Il testo è riportato da Screen Rant.",
-      "category": "Serie TV",
-      "kind": "Notizia",
-      "project": "Your Friendly Neighborhood Spider-Man",
-      "spoiler": false,
-      "embed": {
-        "provider": "photo",
-        "url": "https://pbs.twimg.com/media/HZWizx2aMAAlqmA?format=jpg&name=large",
-        "credit": "Foto: via social"
-      }
-    },
-    {
-      "id": "90c46b0662134b57",
-      "date": "2026-12-12T04:34:42+00:00",
-      "source": "hindustantimes.com",
-      "source_url": "https://www.hindustantimes.com/entertainment/hollywood/avengers-doomsday-advance-booking-400-million-a-week-before-release-marvel-film-beats-dhurandhar-2-record-in-india-101797048825458.html",
-      "featured": false,
-      "breaking": false,
-      "title": "«Avengers: Doomsday» a quota 400 milioni di dollari di prevendite nel mondo",
-      "summary": "Secondo i tracker globali citati dall'Hindustan Times, entro il 10 dicembre, a una settimana dall'uscita, «Avengers: Doomsday» aveva già raccolto 400 milioni di dollari in prevendite, con numeri record in mercati come India, Cina, Regno Unito e Australia. Gli analisti stimano che il film possa raggiungere già nel weekend d'esordio il punto di pareggio, fissato intorno al miliardo di dollari. Il dato era stato rilanciato anche dall'account specializzato Global Box Office.",
+      "title": "Andrew Garfield: «Non sono in Avengers: Doomsday»",
+      "summary": "Andrew Garfield ha escluso una sua partecipazione ad «Avengers: Doomsday». Sul red carpet del suo nuovo film «Artificial», alla domanda su quale sarebbe la sua prima battuta da Peter Parker nel film, l'attore ha risposto di non farne parte: «Sono entusiasta di vedere il film, ma non ci sono nemmeno lontanamente». L'intervista, diffusa da Entertainment Tonight, è stata ripresa da ComicBookMovie.com, secondo cui al momento l'attore non è atteso nel film.",
       "category": "Film",
       "kind": "Notizia",
       "project": "Avengers: Doomsday",
       "spoiler": false,
       "embed": {
         "provider": "photo",
-        "url": "https://pbs.twimg.com/media/HZSbDZUa0AAoJXu?format=jpg&name=large",
-        "credit": "Foto: via social · fonte citata: GlobalBoxOffice"
+        "url": "https://pbs.twimg.com/media/HZV5QwBbEAAg_UY?format=jpg&name=large",
+        "credit": "Foto: via social · fonte citata: etnow"
       }
     },
     {
-      "id": "73f20dd4b9e4a696",
-      "date": "2026-12-11T20:58:20+00:00",
-      "source": "wdwnt.com",
-      "source_url": "https://wdwnt.com/2026/12/photos-doctor-doom-and-haazareth-witches-meet-greet-debuts-at-avengers-campus",
+      "id": "bc9e03724cbb19f5",
+      "date": "2026-12-12T13:28:46+00:00",
+      "source": "ABC News",
+      "source_url": "https://abcnews.com/GMA/Culture/avengers-doomsday-stars-talks-set-experience-sebastian-stan/story?id=138753975",
       "featured": false,
       "breaking": false,
-      "title": "Emerald, Amethyst e Heliodor: ecco i nomi delle streghe di Latveria di Doctor Doom",
-      "summary": "Le tre streghe di Latveria al servizio di Doctor Doom in «Avengers: Doomsday» hanno un nome: Haazareth Emerald, Haazareth Amethyst e Haazareth Heliodor. Secondo quanto comunicato da Disney e riportato da WDW News Today, il trio – noto anche come «Haazareth Three» – mette magia e manipolazione al servizio incondizionato di Doom. Il nome Haazareth arriva direttamente dai fumetti Marvel. Il film esce nelle sale il 18 dicembre.",
+      "title": "Sebastian Stan: in «Avengers: Doomsday» Bucky assume un ruolo da leader",
+      "summary": "Intervistato da «Good Morning America» a Londra insieme a Simu Liu, Channing Tatum e Vanessa Kirby, Sebastian Stan ha spiegato che il suo Bucky Barnes si è evoluto verso una posizione di leadership con i Thunderbolts, o, come preferisce dire, con i New Avengers, ed è in questa veste che il film lo esplora. L'attore, che interpreta il personaggio da 15 anni, ha aggiunto che c'è un potenziale che potrebbe essere esplorato oppure no. Secondo ABC News, il film arriva nelle sale il 18 dicembre 2026.",
       "category": "Film",
       "kind": "Notizia",
       "project": "Avengers: Doomsday",
       "spoiler": false,
       "embed": {
         "provider": "photo",
-        "url": "https://pbs.twimg.com/media/HZX4FqIbAAAGb3A?format=jpg&name=large",
-        "credit": "Foto: via social"
+        "url": "https://pbs.twimg.com/media/HZV4_80bwAA8pXA?format=jpg&name=large",
+        "credit": "Foto: via social · fonte citata: GMA"
       }
     },
     {
-      "id": "be901485fb4c7472",
-      "date": "2026-12-11T14:59:36+00:00",
-      "source": "Disney Parks Blog",
-      "source_url": "https://disneyparksblog.com/disney-experiences/avengers-doomsday-at-disney-parks",
+      "id": "64f205b32ddfb4ff",
+      "date": "2026-12-12T03:00:01+00:00",
+      "source": "ABS-CBN",
+      "source_url": "https://www.abs-cbn.com/entertainment/showbiz/movies-series/2026/12/9/marvel-studios-president-kevin-feige-doom-was-always-part-of-avengers-plan-even-with-kang-1715",
       "featured": false,
       "breaking": false,
-      "title": "Le streghe Haazareth arrivano nei parchi Disney insieme a Doctor Doom",
-      "summary": "Il Disney Parks Blog annuncia che le Haazareth, trio di streghe di Latveria al servizio di Doctor Doom, saranno presenti per un periodo limitato a Disney California Adventure dall'11 dicembre, a Disneyland Paris dal 16 e a Hong Kong Disneyland dal 17. Al Disneyland Resort Doom e le tre streghe affronteranno Fantastic Four e Avengers in uno scontro serale. L'iniziativa accompagna l'uscita di «Avengers: Doomsday».",
-      "category": "Altro",
-      "kind": "Ufficiale",
+      "title": "Feige: Doctor Doom doveva comparire a metà film, in «Doomsday» è il centro di tutto",
+      "summary": "In un'intervista ad ABS-CBN News, Kevin Feige ha raccontato che, secondo i piani originali, Doctor Doom sarebbe entrato in scena a metà film e che il personaggio era destinato a comparire nel capitolo precedente a «Secret Wars». Oggi, ha detto, l'intero film ruota attorno a lui. Feige ha anche spiegato che Marvel ha sempre cambiato strada quando servivano idee migliori o per ragioni di produzione.",
+      "category": "Film",
+      "kind": "Notizia",
       "project": "Avengers: Doomsday",
       "spoiler": false,
       "embed": {
         "provider": "photo",
-        "url": "https://pbs.twimg.com/media/HZSbYhDaUAABQHK?format=jpg&name=large",
-        "credit": "Foto: via social"
+        "url": "https://pbs.twimg.com/media/HZRZhwZa8AA2vmg?format=jpg&name=large",
+        "credit": "Foto: via social · fonte citata: ABSCBNNews"
       }
     },
     {
       "id": "35f5911532db2329",
-      "date": "2026-12-11T14:00:00+00:00",
+      "date": "2026-12-11T22:50:41+00:00",
       "source": "GamesRadar+",
       "source_url": "https://www.gamesradar.com/entertainment/marvel-movies/the-russo-brothers-say-there-are-so-many-surprises-in-avengers-doomsday-that-havent-been-revealed-including-unannounced-characters-see-this-sooner-rather-than-later",
       "featured": false,
@@ -1093,22 +1188,197 @@
       }
     },
     {
-      "id": "a602e40e0b724e11",
-      "date": "2026-12-11T13:47:00+00:00",
-      "source": "comicbookmovie.com",
-      "source_url": "https://comicbookmovie.com/avengers/avengers-secret-wars/benedict-cumberbatch-cant-talk-about-avengers-doomsday-but-pretty-much-confirms-secret-wars-return-a231463",
+      "id": "b13a5b097ac9e5bd",
+      "date": "2026-12-11T21:23:17+00:00",
+      "source": "comicbook.com",
+      "source_url": "https://comicbook.com/movies/news/avengers-vs-x-men-fight-revealed-in-new-doomsday-clip-and-cyclops-is-officially-mvp",
       "featured": false,
       "breaking": false,
-      "title": "Benedict Cumberbatch lascia intendere il ritorno di Doctor Strange in «Avengers: Secret Wars»",
-      "summary": "Benedict Cumberbatch ha raccontato di stare preparando un paio di progetti per il prossimo anno: «Uno è uno spettacolo teatrale e l'altro è un film in cui potrei esserci o non esserci». L'attore ha aggiunto di dover restare misterioso; il film a cui si riferisce è «Avengers: Secret Wars», dove tornerebbe nei panni di Doctor Strange.",
+      "title": "Avengers contro X-Men: una clip più lunga di «Avengers: Doomsday»",
+      "summary": "Marvel Studios ha diffuso una versione estesa della clip di «Avengers: Doomsday» dedicata allo scontro tra Avengers e X-Men nella scuola di Xavier, nell'universo dei film X-Men della Fox. Come riporta ComicBook.com, il filmato è stato affidato in esclusiva al content creator Jenkins Peeler e mette in risalto il Ciclope di James Marsden, che usa i raggi ottici sia per attaccare sia per spostarsi, e uno Shang-Chi sempre più padrone dei Dieci Anelli.",
       "category": "Film",
-      "kind": "Notizia",
-      "project": "Avengers: Secret Wars",
+      "kind": "Trailer",
+      "project": "Avengers: Doomsday",
+      "spoiler": false,
+      "embed": {
+        "provider": "video",
+        "url": "https://video.twimg.com/amplify_video/2131500045438685184/vid/avc1/720x1280/GqBHUfK7tFlu6Gpv.mp4",
+        "poster": "https://pbs.twimg.com/amplify_video_thumb/2131500045438685184/img/doQFgaFdnqSqZZ1J.jpg",
+        "credit": "Video: via social"
+      }
+    },
+    {
+      "id": "be901485fb4c7472",
+      "date": "2026-12-11T21:20:31+00:00",
+      "source": "Disney Parks Blog",
+      "source_url": "https://disneyparksblog.com/disney-experiences/avengers-doomsday-at-disney-parks",
+      "featured": false,
+      "breaking": false,
+      "title": "Le streghe Haazareth arrivano nei parchi Disney insieme a Doctor Doom",
+      "summary": "Il Disney Parks Blog annuncia che le Haazareth, trio di streghe di Latveria al servizio di Doctor Doom, saranno presenti per un periodo limitato a Disney California Adventure dall'11 dicembre, a Disneyland Paris dal 16 e a Hong Kong Disneyland dal 17. Al Disneyland Resort Doom e le tre streghe affronteranno Fantastic Four e Avengers in uno scontro serale. L'iniziativa accompagna l'uscita di «Avengers: Doomsday».",
+      "category": "Altro",
+      "kind": "Ufficiale",
+      "project": "Avengers: Doomsday",
       "spoiler": false,
       "embed": {
         "provider": "photo",
-        "url": "https://pbs.twimg.com/media/HZOEAY7bkAA_Ba_?format=jpg&name=large",
+        "url": "https://pbs.twimg.com/media/HZSbYhDaUAABQHK?format=jpg&name=large",
         "credit": "Foto: via social"
+      }
+    },
+    {
+      "id": "90c46b0662134b57",
+      "date": "2026-12-11T21:19:04+00:00",
+      "source": "hindustantimes.com",
+      "source_url": "https://www.hindustantimes.com/entertainment/hollywood/avengers-doomsday-advance-booking-400-million-a-week-before-release-marvel-film-beats-dhurandhar-2-record-in-india-101797048825458.html",
+      "featured": false,
+      "breaking": false,
+      "title": "«Avengers: Doomsday» a quota 400 milioni di dollari di prevendite nel mondo",
+      "summary": "Secondo i tracker globali citati dall'Hindustan Times, entro il 10 dicembre, a una settimana dall'uscita, «Avengers: Doomsday» aveva già raccolto 400 milioni di dollari in prevendite, con numeri record in mercati come India, Cina, Regno Unito e Australia. Gli analisti stimano che il film possa raggiungere già nel weekend d'esordio il punto di pareggio, fissato intorno al miliardo di dollari. Il dato era stato rilanciato anche dall'account specializzato Global Box Office.",
+      "category": "Film",
+      "kind": "Notizia",
+      "project": "Avengers: Doomsday",
+      "spoiler": false,
+      "embed": {
+        "provider": "photo",
+        "url": "https://pbs.twimg.com/media/HZSbDZUa0AAoJXu?format=jpg&name=large",
+        "credit": "Foto: via social · fonte citata: GlobalBoxOffice"
+      }
+    },
+    {
+      "id": "4aa777cf8457b79a",
+      "date": "2026-12-11T19:21:11+00:00",
+      "source": "Redazione",
+      "source_url": "",
+      "featured": false,
+      "breaking": false,
+      "title": "Avengers: Doomsday, un nuovo poster nella serata dell'11 dicembre",
+      "summary": "Nuovo poster di «Avengers: Doomsday», il film dei Marvel Studios nelle sale dal 18 dicembre.",
+      "category": "Film",
+      "kind": "Notizia",
+      "project": "Avengers: Doomsday",
+      "spoiler": false,
+      "embed": {
+        "provider": "photo",
+        "url": "https://pbs.twimg.com/media/HZSAE57bAAA0qdc?format=jpg&name=large",
+        "credit": "Foto: via social"
+      }
+    },
+    {
+      "id": "826d2bbbfd0d0f6b",
+      "date": "2026-12-11T17:08:05+00:00",
+      "source": "Redazione",
+      "source_url": "",
+      "featured": false,
+      "breaking": false,
+      "title": "Avengers: Doomsday, ancora un teaser in serata",
+      "summary": "Un ulteriore teaser di «Avengers: Doomsday» è stato diffuso nella serata dell'11 dicembre, in vista dell'uscita del 18 dicembre.",
+      "category": "Film",
+      "kind": "Trailer",
+      "project": "Avengers: Doomsday",
+      "spoiler": false,
+      "embed": {
+        "provider": "video",
+        "url": "https://video.twimg.com/amplify_video/2131276189293518848/vid/avc1/1080x1920/-RZGmGHSkKT0he-8.mp4?tag=16",
+        "poster": "https://pbs.twimg.com/amplify_video_thumb/2131276189293518848/img/ZdUGqbqW3rMA7Hxt.jpg",
+        "credit": "Video: via social"
+      }
+    },
+    {
+      "id": "e19fd216226db5b2",
+      "date": "2026-12-11T16:47:30+00:00",
+      "source": "Redazione",
+      "source_url": "",
+      "featured": false,
+      "breaking": false,
+      "title": "Avengers: Doomsday, cinque nuovi poster a una settimana dall'uscita",
+      "summary": "Sono stati diffusi cinque nuovi poster di «Avengers: Doomsday», il film dei Marvel Studios nelle sale dal 18 dicembre.",
+      "category": "Film",
+      "kind": "Notizia",
+      "project": "Avengers: Doomsday",
+      "spoiler": false,
+      "embed": {
+        "provider": "photo",
+        "url": "https://pbs.twimg.com/media/HZRc3XdaYAEOb2P?format=jpg&name=large",
+        "credit": "Foto: via social"
+      }
+    },
+    {
+      "id": "854e2e09a7d56fc4",
+      "date": "2026-12-11T16:08:10+00:00",
+      "source": "Redazione",
+      "source_url": "",
+      "featured": false,
+      "breaking": false,
+      "title": "Avengers: Doomsday, nuova immagine di Doctor Doom nel pomeriggio dell'11 dicembre",
+      "summary": "Nuova immagine di Doctor Doom tratta da «Avengers: Doomsday», diffusa a pochi giorni dall'uscita del film dei Marvel Studios.",
+      "category": "Film",
+      "kind": "Notizia",
+      "project": "Avengers: Doomsday",
+      "spoiler": false,
+      "embed": {
+        "provider": "photo",
+        "url": "https://pbs.twimg.com/media/HZRT6OmbUAAdTys?format=jpg&name=large",
+        "credit": "Foto: via social"
+      }
+    },
+    {
+      "id": "bb51211cd24b5e7d",
+      "date": "2026-12-11T16:04:13+00:00",
+      "source": "Redazione",
+      "source_url": "",
+      "featured": false,
+      "breaking": false,
+      "title": "Avengers: Doomsday, nuovo teaser a sette giorni dall'uscita",
+      "summary": "Nuovo teaser di «Avengers: Doomsday», diffuso a una settimana dall'arrivo nelle sale del film dei Marvel Studios, il 18 dicembre.",
+      "category": "Film",
+      "kind": "Trailer",
+      "project": "Avengers: Doomsday",
+      "spoiler": false,
+      "embed": {
+        "provider": "video",
+        "url": "https://video.twimg.com/amplify_video/2131409063309168640/vid/avc1/1440x1080/Xvt8vfP1trumYHx7.mp4?tag=16",
+        "poster": "https://pbs.twimg.com/amplify_video_thumb/2131409063309168640/img/miDpZGLOOrjLWvxu.jpg",
+        "credit": "Video: via social"
+      }
+    },
+    {
+      "id": "84d87a7e5bbe2578",
+      "date": "2026-12-11T15:17:42+00:00",
+      "source": "Redazione",
+      "source_url": "",
+      "featured": false,
+      "breaking": false,
+      "title": "Hot Toys presenta un nuovo promo dedicato ad «Avengers: Doomsday»",
+      "summary": "Hot Toys ha pubblicato un nuovo video promozionale legato a «Avengers: Doomsday», in vista dell'arrivo del film nelle sale.",
+      "category": "Film",
+      "kind": "Notizia",
+      "project": "Avengers: Doomsday",
+      "spoiler": false,
+      "embed": {
+        "provider": "video",
+        "url": "https://video.twimg.com/amplify_video/2131408055191638016/vid/avc1/1280x720/0VYLPDN9PSI_RYak.mp4",
+        "poster": "https://pbs.twimg.com/amplify_video_thumb/2131408055191638016/img/U36p89tSO9Oa-2_X.jpg",
+        "credit": "Video: via social"
+      }
+    },
+    {
+      "id": "b63438ab31e61263",
+      "date": "2026-12-11T15:16:21+00:00",
+      "source": "comicbookmovie.com",
+      "source_url": "https://comicbookmovie.com/avengers/avengers-doomsday/avengers-doomsday-willem-dafoe-brushes-off-green-goblin-return-question---i-know-nothing-a231470",
+      "featured": false,
+      "breaking": false,
+      "title": "Willem Dafoe sul ritorno di Green Goblin in «Doomsday»: «Non so niente»",
+      "summary": "Alla domanda se tornerà nei panni di Green Goblin in «Avengers: Doomsday», Willem Dafoe ha risposto senza sbilanciarsi: «I know nothing», ovvero «Non so niente».",
+      "category": "Film",
+      "kind": "Notizia",
+      "project": "Avengers: Doomsday",
+      "spoiler": false,
+      "embed": {
+        "provider": "photo",
+        "url": "https://pbs.twimg.com/media/HZRIAdfaAAA48FL?format=jpg&name=large",
+        "credit": "Foto: via social · fonte citata: enews"
       }
     },
     {
@@ -1363,6 +1633,25 @@
       }
     },
     {
+      "id": "fa8c8867e475e9a4",
+      "date": "2026-12-11T06:10:59+00:00",
+      "source": "murphysmultiverse.com",
+      "source_url": "https://www.murphysmultiverse.com/avengers-doomsday-domestic-presales-200-million-400-million-opening-weekend",
+      "featured": false,
+      "breaking": false,
+      "title": "«Avengers: Doomsday» supera i 200 milioni di dollari di prevendite negli Stati Uniti e batte «Brand New Day»",
+      "summary": "Secondo quanto riportato, «Avengers: Doomsday» ha superato i 200 milioni di dollari di prevendite sul mercato nordamericano, battendo il record di «Spider-Man: Brand New Day». Le stime indicano un totale tra i 300 e i 350 milioni di dollari, o anche più. Le cifre sono state poi superate: le prevendite mondiali hanno oltrepassato i 400 e, di recente, i 500 milioni di dollari.",
+      "category": "Film",
+      "kind": "Notizia",
+      "project": "Avengers: Doomsday",
+      "spoiler": false,
+      "embed": {
+        "provider": "photo",
+        "url": "https://pbs.twimg.com/media/HZPLNrhaIAEpZWQ?format=jpg&name=large",
+        "credit": "Foto: via social · fonte citata: Itsjat32"
+      }
+    },
+    {
       "id": "49c7376eb22dc257",
       "date": "2026-12-11T06:00:02+00:00",
       "source": "Redazione",
@@ -1518,7 +1807,7 @@
     },
     {
       "id": "09eb676aeeb396f8",
-      "date": "2026-12-11T03:03:46+00:00",
+      "date": "2026-12-11T03:07:03+00:00",
       "source": "outputlag.com",
       "source_url": "https://outputlag.com/news/doctor-doom-joins-marvel-rivals-on-january-8-2027-revealed-at-the-game-awards-2026",
       "featured": false,
@@ -1574,6 +1863,25 @@
       }
     },
     {
+      "id": "24c432d8457d2c24",
+      "date": "2026-12-11T02:00:01+00:00",
+      "source": "koreaherald.com",
+      "source_url": "https://www.koreaherald.com/article/10961496",
+      "featured": false,
+      "breaking": false,
+      "title": "Kevin Feige: i fan sudcoreani vedranno «Avengers: Doomsday» due giorni prima del resto del mondo",
+      "summary": "Kevin Feige ha spiegato che il pubblico della Corea del Sud potrà vedere «Avengers: Doomsday» con due giorni di anticipo rispetto alla maggior parte del mondo. «Sarete i primi al mondo a vederlo», ha detto il presidente dei Marvel Studios, aggiungendo di aver chiesto di poter andare in Corea per ritrovare quei fan.",
+      "category": "Film",
+      "kind": "Notizia",
+      "project": "Avengers: Doomsday",
+      "spoiler": false,
+      "embed": {
+        "provider": "photo",
+        "url": "https://pbs.twimg.com/media/HZNukB3bMAA3bq9?format=jpg&name=large",
+        "credit": "Foto: via social · fonte citata: ABSCBNNews"
+      }
+    },
+    {
       "id": "b9b8a83c8e0a7fbf",
       "date": "2026-12-11T01:30:00+00:00",
       "source": "Redazione",
@@ -1612,8 +1920,27 @@
       }
     },
     {
+      "id": "a602e40e0b724e11",
+      "date": "2026-12-11T00:59:53+00:00",
+      "source": "comicbookmovie.com",
+      "source_url": "https://comicbookmovie.com/avengers/avengers-secret-wars/benedict-cumberbatch-cant-talk-about-avengers-doomsday-but-pretty-much-confirms-secret-wars-return-a231463",
+      "featured": false,
+      "breaking": false,
+      "title": "Benedict Cumberbatch lascia intendere il ritorno di Doctor Strange in «Avengers: Secret Wars»",
+      "summary": "Benedict Cumberbatch ha raccontato di stare preparando un paio di progetti per il prossimo anno: «Uno è uno spettacolo teatrale e l'altro è un film in cui potrei esserci o non esserci». L'attore ha aggiunto di dover restare misterioso; il film a cui si riferisce è «Avengers: Secret Wars», dove tornerebbe nei panni di Doctor Strange.",
+      "category": "Film",
+      "kind": "Notizia",
+      "project": "Avengers: Secret Wars",
+      "spoiler": false,
+      "embed": {
+        "provider": "photo",
+        "url": "https://pbs.twimg.com/media/HZOEAY7bkAA_Ba_?format=jpg&name=large",
+        "credit": "Foto: via social"
+      }
+    },
+    {
       "id": "b809bddc65812a47",
-      "date": "2026-12-11T00:38:26+00:00",
+      "date": "2026-12-11T00:49:43+00:00",
       "source": "outputlag.com",
       "source_url": "https://outputlag.com/news/marvels-wolverine-wins-innovation-in-accessibility-at-the-game-awards-2026",
       "featured": false,
@@ -1647,6 +1974,25 @@
         "provider": "photo",
         "url": "https://pbs.twimg.com/media/HZN60oZagAAQj2h?format=jpg&name=large",
         "credit": "Foto: via social"
+      }
+    },
+    {
+      "id": "ae0ff80f795d0542",
+      "date": "2026-12-11T00:17:16+00:00",
+      "source": "darkhorizons.com",
+      "source_url": "https://www.darkhorizons.com/third-dune-losing-screens-to-avengers",
+      "featured": false,
+      "breaking": false,
+      "title": "Alcuni cinema sostituiscono le proiezioni di «Dune: Parte Tre» con «Avengers: Doomsday»",
+      "summary": "A una settimana dall'uscita, alcune sale stanno togliendo schermi e orari a «Dune: Part Three» per assegnarli ad «Avengers: Doomsday», secondo quanto riportato da Collider ed EmpireCityBoxOffice. Il film dei Marvel Studios arriva nelle sale il 18 dicembre.",
+      "category": "Film",
+      "kind": "Notizia",
+      "project": "Avengers: Doomsday",
+      "spoiler": false,
+      "embed": {
+        "provider": "photo",
+        "url": "https://pbs.twimg.com/media/HZN6PacaYAAzB7q?format=jpg&name=large",
+        "credit": "Foto: via social · fonte citata: Collider"
       }
     },
     {
@@ -1705,216 +2051,6 @@
         "provider": "photo",
         "url": "https://pbs.twimg.com/media/HZNg_lObQAA7ipt?format=jpg&name=large",
         "credit": "Foto: via social"
-      }
-    },
-    {
-      "id": "ae0ff80f795d0542",
-      "date": "2026-12-10T21:47:09+00:00",
-      "source": "darkhorizons.com",
-      "source_url": "https://www.darkhorizons.com/third-dune-losing-screens-to-avengers",
-      "featured": false,
-      "breaking": false,
-      "title": "Alcuni cinema sostituiscono le proiezioni di «Dune: Parte Tre» con «Avengers: Doomsday»",
-      "summary": "A una settimana dall'uscita, alcune sale stanno togliendo schermi e orari a «Dune: Part Three» per assegnarli ad «Avengers: Doomsday», secondo quanto riportato da Collider ed EmpireCityBoxOffice. Il film dei Marvel Studios arriva nelle sale il 18 dicembre.",
-      "category": "Film",
-      "kind": "Notizia",
-      "project": "Avengers: Doomsday",
-      "spoiler": false,
-      "embed": {
-        "provider": "photo",
-        "url": "https://pbs.twimg.com/media/HZN6PacaYAAzB7q?format=jpg&name=large",
-        "credit": "Foto: via social · fonte citata: Collider"
-      }
-    },
-    {
-      "id": "b13a5b097ac9e5bd",
-      "date": "2026-12-10T20:00:08+00:00",
-      "source": "comicbook.com",
-      "source_url": "https://comicbook.com/movies/news/avengers-vs-x-men-fight-revealed-in-new-doomsday-clip-and-cyclops-is-officially-mvp",
-      "featured": false,
-      "breaking": false,
-      "title": "Avengers contro X-Men: una clip più lunga di «Avengers: Doomsday»",
-      "summary": "Marvel Studios ha diffuso una versione estesa della clip di «Avengers: Doomsday» dedicata allo scontro tra Avengers e X-Men nella scuola di Xavier, nell'universo dei film X-Men della Fox. Come riporta ComicBook.com, il filmato è stato affidato in esclusiva al content creator Jenkins Peeler e mette in risalto il Ciclope di James Marsden, che usa i raggi ottici sia per attaccare sia per spostarsi, e uno Shang-Chi sempre più padrone dei Dieci Anelli.",
-      "category": "Film",
-      "kind": "Trailer",
-      "project": "Avengers: Doomsday",
-      "spoiler": false,
-      "embed": {
-        "provider": "video",
-        "url": "https://video.twimg.com/amplify_video/2131500045438685184/vid/avc1/720x1280/GqBHUfK7tFlu6Gpv.mp4",
-        "poster": "https://pbs.twimg.com/amplify_video_thumb/2131500045438685184/img/doQFgaFdnqSqZZ1J.jpg",
-        "credit": "Video: via social"
-      }
-    },
-    {
-      "id": "fa8c8867e475e9a4",
-      "date": "2026-12-10T13:48:50+00:00",
-      "source": "murphysmultiverse.com",
-      "source_url": "https://www.murphysmultiverse.com/avengers-doomsday-domestic-presales-200-million-400-million-opening-weekend",
-      "featured": false,
-      "breaking": false,
-      "title": "«Avengers: Doomsday» supera i 200 milioni di dollari di prevendite negli Stati Uniti e batte «Brand New Day»",
-      "summary": "Secondo quanto riportato, «Avengers: Doomsday» ha superato i 200 milioni di dollari di prevendite sul mercato nordamericano, battendo il record di «Spider-Man: Brand New Day». Le stime indicano un totale tra i 300 e i 350 milioni di dollari, o anche più. Le cifre sono state poi superate: le prevendite mondiali hanno oltrepassato i 400 e, di recente, i 500 milioni di dollari.",
-      "category": "Film",
-      "kind": "Notizia",
-      "project": "Avengers: Doomsday",
-      "spoiler": false,
-      "embed": {
-        "provider": "photo",
-        "url": "https://pbs.twimg.com/media/HZPLNrhaIAEpZWQ?format=jpg&name=large",
-        "credit": "Foto: via social · fonte citata: Itsjat32"
-      }
-    },
-    {
-      "id": "73385e712f13cccf",
-      "date": "2026-12-10T10:00:00+00:00",
-      "source": "omelete.com.br",
-      "source_url": "https://www.omelete.com.br/filmes/vingadores-doutor-destino-irmaos-russo-dizem-que-doutor-destino-sera-inspirado-por-dracula-e-frankenstein",
-      "featured": false,
-      "breaking": false,
-      "title": "I Russo: il Doctor Doom di «Avengers: Doomsday» nasce dalla narrativa gotica",
-      "summary": "Joe e Anthony Russo spiegano l'atmosfera cupa che circonda Victor von Doom in «Avengers: Doomsday». «Amiamo anche la narrativa gotica», ha dichiarato Joe Russo in un'intervista al sito brasiliano Omelete, citando come riferimenti i personaggi di Bram Stoker e Mary Shelley, cioè Dracula e Frankenstein. Secondo il regista, attorno a Doom c'è un'aura che «solo Robert Downey poteva portare» e che porta il personaggio agli «estremi gotici». L'obiettivo, ha aggiunto, era costruire un villain «nella grande tradizione» di quelle figure.",
-      "category": "Film",
-      "kind": "Notizia",
-      "project": "Avengers: Doomsday",
-      "spoiler": false,
-      "embed": {
-        "provider": "photo",
-        "url": "https://pbs.twimg.com/media/HZWxyK_aoAAKPyO?format=jpg&name=large",
-        "credit": "Foto: via social · fonte citata: omelete"
-      }
-    },
-    {
-      "id": "a33c0ad642debe7f",
-      "date": "2026-12-09T10:00:00+00:00",
-      "source": "omelete.com.br",
-      "source_url": "https://www.omelete.com.br/filmes/vingadores-doutor-destino-irmaos-russo-multiverso-opiniao-fas-entrevista",
-      "featured": false,
-      "breaking": false,
-      "title": "Avengers: Doomsday, i Russo: «Il film è un giudizio sul multiverso»",
-      "summary": "Joe e Anthony Russo considerano «Avengers: Doomsday» una resa dei conti con il multiverso. In un'intervista esclusiva a Omelete realizzata a Londra, Joe Russo ha spiegato che il Victor von Doom di Robert Downey Jr. è un personaggio capace di incarnare l'idea stessa del multiverso, ricordando che anche nei fumetti ha «un problema multiversale». «Credo che questo film sia una riflessione e un giudizio sul multiverso», ha dichiarato il regista, ammettendo che la Saga del Multiverso ha diviso i fan del MCU.",
-      "category": "Film",
-      "kind": "Notizia",
-      "project": "Avengers: Doomsday",
-      "spoiler": false,
-      "embed": {
-        "provider": "photo",
-        "url": "https://pbs.twimg.com/media/HZb5hdObcAAQQWg?format=jpg&name=large",
-        "credit": "Foto: via social · fonte citata: omelete"
-      }
-    },
-    {
-      "id": "64f205b32ddfb4ff",
-      "date": "2026-12-09T09:15:49+00:00",
-      "source": "ABS-CBN",
-      "source_url": "https://www.abs-cbn.com/entertainment/showbiz/movies-series/2026/12/9/marvel-studios-president-kevin-feige-doom-was-always-part-of-avengers-plan-even-with-kang-1715",
-      "featured": false,
-      "breaking": false,
-      "title": "Feige: Doctor Doom doveva comparire a metà film, in «Doomsday» è il centro di tutto",
-      "summary": "In un'intervista ad ABS-CBN News, Kevin Feige ha raccontato che, secondo i piani originali, Doctor Doom sarebbe entrato in scena a metà film e che il personaggio era destinato a comparire nel capitolo precedente a «Secret Wars». Oggi, ha detto, l'intero film ruota attorno a lui. Feige ha anche spiegato che Marvel ha sempre cambiato strada quando servivano idee migliori o per ragioni di produzione.",
-      "category": "Film",
-      "kind": "Notizia",
-      "project": "Avengers: Doomsday",
-      "spoiler": false,
-      "embed": {
-        "provider": "photo",
-        "url": "https://pbs.twimg.com/media/HZRZhwZa8AA2vmg?format=jpg&name=large",
-        "credit": "Foto: via social · fonte citata: ABSCBNNews"
-      }
-    },
-    {
-      "id": "00dcda4e07dd9147",
-      "date": "2026-12-08T19:08:24+00:00",
-      "source": "omelete.com.br",
-      "source_url": "https://www.omelete.com.br/filmes/vingadores-doutor-destino-irmaos-russo-cena-visionquest-wanda",
-      "featured": false,
-      "breaking": false,
-      "title": "I Russo sul ritorno di Wanda in VisionQuest: un modo per dialogare con i fan",
-      "summary": "Joe e Anthony Russo hanno commentato la scena post-credits di «VisionQuest» in cui Wanda Maximoff (Elizabeth Olsen) viene ritrovata viva da Victor von Doom. In un'intervista esclusiva a Omelete, i registi di «Avengers: Doomsday» hanno spiegato che la scena è un punto della trama ma anche un gesto verso una comunità di fan molto ampia. «Sono personaggi su cui vogliamo saperne di più: come interagiranno con Victor von Doom? Qual è il loro legame?», ha dichiarato Anthony Russo.",
-      "category": "Film",
-      "kind": "Notizia",
-      "project": "Avengers: Doomsday",
-      "spoiler": true,
-      "embed": {
-        "provider": "photo",
-        "url": "https://pbs.twimg.com/media/HZcBg6hbAAAgt6M?format=jpg&name=large",
-        "credit": "Foto: via social · fonte citata: omelete"
-      }
-    },
-    {
-      "id": "bc9e03724cbb19f5",
-      "date": "2026-12-08T17:20:00+00:00",
-      "source": "ABC News",
-      "source_url": "https://abcnews.com/GMA/Culture/avengers-doomsday-stars-talks-set-experience-sebastian-stan/story?id=138753975",
-      "featured": false,
-      "breaking": false,
-      "title": "Sebastian Stan: in «Avengers: Doomsday» Bucky assume un ruolo da leader",
-      "summary": "Intervistato da «Good Morning America» a Londra insieme a Simu Liu, Channing Tatum e Vanessa Kirby, Sebastian Stan ha spiegato che il suo Bucky Barnes si è evoluto verso una posizione di leadership con i Thunderbolts, o, come preferisce dire, con i New Avengers, ed è in questa veste che il film lo esplora. L'attore, che interpreta il personaggio da 15 anni, ha aggiunto che c'è un potenziale che potrebbe essere esplorato oppure no. Secondo ABC News, il film arriva nelle sale il 18 dicembre 2026.",
-      "category": "Film",
-      "kind": "Notizia",
-      "project": "Avengers: Doomsday",
-      "spoiler": false,
-      "embed": {
-        "provider": "photo",
-        "url": "https://pbs.twimg.com/media/HZV4_80bwAA8pXA?format=jpg&name=large",
-        "credit": "Foto: via social · fonte citata: GMA"
-      }
-    },
-    {
-      "id": "02a9f8302a0668c3",
-      "date": "2026-12-07T21:07:21+00:00",
-      "source": "IGN",
-      "source_url": "https://www.ign.com/articles/avengers-doomsday-director-kills-cillian-murphy-theories-by-confirming-robert-downey-jr-is-the-only-victor-von-doom-in-the-film",
-      "featured": false,
-      "breaking": false,
-      "title": "Joe Russo al Tg1: Robert Downey Jr. è l'unico Victor von Doom di «Avengers: Doomsday»",
-      "summary": "Intervistati dal Tg1, Joe e Anthony Russo hanno risposto alla domanda se Robert Downey Jr. sia l'unico Destino del film. Anthony ha detto di non sapere se potessero commentare, mentre Joe ha dichiarato: «Robert Downey è l'unico Victor von Doom nel film». Secondo IGN, la frase smentisce le teorie dei fan su più versioni del personaggio, tra cui quella che voleva Cillian Murphy dietro una delle maschere.",
-      "category": "Film",
-      "kind": "Notizia",
-      "project": "Avengers: Doomsday",
-      "spoiler": false,
-      "embed": {
-        "provider": "photo",
-        "url": "https://pbs.twimg.com/media/HZcESKbbwAAPpLY?format=jpg&name=large",
-        "credit": "Foto: via social · fonte citata: Tg1Rai"
-      }
-    },
-    {
-      "id": "32538cdb16610b38",
-      "date": "2026-12-07T13:47:22+00:00",
-      "source": "ABS-CBN",
-      "source_url": "https://www.abs-cbn.com/entertainment/showbiz/movies-series/2026/12/7/what-made-chris-evans-say-yes-to-steve-rogers-return-in-avengers-doomsday-2147",
-      "featured": false,
-      "breaking": false,
-      "title": "Chris Evans: il ritorno di Robert Downey Jr. mi ha convinto a tornare nel MCU",
-      "summary": "Chris Evans ha spiegato che a convincerlo a tornare nei panni di Steve Rogers in «Avengers: Doomsday» è stato il ritorno di Robert Downey Jr., ora nel ruolo di Destino. Secondo quanto riportato da ABS-CBN, l'attore ha raccontato: «Sono rimasto esitante a lungo. Quando mi hanno detto che Downey sarebbe tornato ho pensato che fosse interessante, poi Joe mi ha presentato il progetto e mi ha dato la stessa sensazione di quei film».",
-      "category": "Film",
-      "kind": "Notizia",
-      "project": "Avengers: Doomsday",
-      "spoiler": false,
-      "embed": {
-        "provider": "photo",
-        "url": "https://pbs.twimg.com/media/HZcD-_pbgAAMdc7?format=jpg&name=large",
-        "credit": "Foto: via social"
-      }
-    },
-    {
-      "id": "24c432d8457d2c24",
-      "date": "2026-12-07T06:24:18+00:00",
-      "source": "koreaherald.com",
-      "source_url": "https://www.koreaherald.com/article/10961496",
-      "featured": false,
-      "breaking": false,
-      "title": "Kevin Feige: i fan sudcoreani vedranno «Avengers: Doomsday» due giorni prima del resto del mondo",
-      "summary": "Kevin Feige ha spiegato che il pubblico della Corea del Sud potrà vedere «Avengers: Doomsday» con due giorni di anticipo rispetto alla maggior parte del mondo. «Sarete i primi al mondo a vederlo», ha detto il presidente dei Marvel Studios, aggiungendo di aver chiesto di poter andare in Corea per ritrovare quei fan.",
-      "category": "Film",
-      "kind": "Notizia",
-      "project": "Avengers: Doomsday",
-      "spoiler": false,
-      "embed": {
-        "provider": "photo",
-        "url": "https://pbs.twimg.com/media/HZNukB3bMAA3bq9?format=jpg&name=large",
-        "credit": "Foto: via social · fonte citata: ABSCBNNews"
       }
     }
   ]
