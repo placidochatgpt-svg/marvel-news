@@ -1,7 +1,26 @@
 {
   "schema": "marvel-news-published-v1",
-  "exported_at": "2026-12-14T18:28:30+00:00",
+  "exported_at": "2026-12-14T18:50:28+00:00",
   "items": [
+    {
+      "id": "e4a1b2b3f2931d0f",
+      "date": "2026-12-14T18:30:00+00:00",
+      "source": "comicbook.com",
+      "source_url": "https://comicbook.com/movies/news/secret-wars-directors-reveal-if-doomsday-response-will-change-the-next-mcu-movie-exclusive",
+      "featured": false,
+      "breaking": false,
+      "title": "I Russo: le reazioni a «Doomsday» non cambieranno «Avengers: Secret Wars»",
+      "summary": "Le reazioni del pubblico ad «Avengers: Doomsday» non modificheranno i piani per «Avengers: Secret Wars». Lo ha detto Joe Russo in un'intervista esclusiva a ComicBook: «Non prendiamo mai decisioni in base alle reazioni», perché il pubblico vuole cose molto diverse da questi film e «tutto ciò che possiamo fare è realizzare un film secondo i nostri gusti». Il regista ha aggiunto di sapere già «dove si concentreranno le polemiche»: i due film sono storie complementari e molte decisioni su «Secret Wars» sono già state prese.",
+      "category": "Film",
+      "kind": "Notizia",
+      "project": "Avengers: Secret Wars",
+      "spoiler": false,
+      "embed": {
+        "provider": "photo",
+        "url": "https://pbs.twimg.com/media/HZhItT8bAAACm1-?format=jpg&name=large",
+        "credit": "Foto: via social · fonte citata: ComicBook"
+      }
+    },
     {
       "id": "19422ed9dc0c4737",
       "date": "2026-12-14T18:15:00+00:00",
