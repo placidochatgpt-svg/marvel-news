@@ -1,6 +1,6 @@
 {
   "schema": "marvel-news-published-v1",
-  "exported_at": "2026-12-14T03:32:18+00:00",
+  "exported_at": "2026-12-14T04:02:43+00:00",
   "items": [
     {
       "id": "579042651bfcb55b",
@@ -1053,6 +1053,25 @@
         "provider": "photo",
         "url": "https://pbs.twimg.com/media/HZV4_80bwAA8pXA?format=jpg&name=large",
         "credit": "Foto: via social · fonte citata: GMA"
+      }
+    },
+    {
+      "id": "02a9f8302a0668c3",
+      "date": "2026-12-07T21:07:21+00:00",
+      "source": "IGN",
+      "source_url": "https://www.ign.com/articles/avengers-doomsday-director-kills-cillian-murphy-theories-by-confirming-robert-downey-jr-is-the-only-victor-von-doom-in-the-film",
+      "featured": false,
+      "breaking": false,
+      "title": "Joe Russo al Tg1: Robert Downey Jr. è l'unico Victor von Doom di «Avengers: Doomsday»",
+      "summary": "Intervistati dal Tg1, Joe e Anthony Russo hanno risposto alla domanda se Robert Downey Jr. sia l'unico Destino del film. Anthony ha detto di non sapere se potessero commentare, mentre Joe ha dichiarato: «Robert Downey è l'unico Victor von Doom nel film». Secondo IGN, la frase smentisce le teorie dei fan su più versioni del personaggio, tra cui quella che voleva Cillian Murphy dietro una delle maschere.",
+      "category": "Film",
+      "kind": "Notizia",
+      "project": "Avengers: Doomsday",
+      "spoiler": false,
+      "embed": {
+        "provider": "photo",
+        "url": "https://pbs.twimg.com/media/HZcESKbbwAAPpLY?format=jpg&name=large",
+        "credit": "Foto: via social · fonte citata: Tg1Rai"
       }
     },
     {
