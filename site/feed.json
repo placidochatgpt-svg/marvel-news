@@ -1,7 +1,27 @@
 {
   "schema": "marvel-news-published-v1",
-  "exported_at": "2026-12-14T22:05:18+00:00",
+  "exported_at": "2026-12-14T22:32:07+00:00",
   "items": [
+    {
+      "id": "d83f6b87fe8a8407",
+      "date": "2026-12-14T22:13:25+00:00",
+      "source": "Redazione",
+      "source_url": "",
+      "featured": false,
+      "breaking": false,
+      "title": "Sebastian Stan: in «Avengers: Doomsday» molti personaggi potrebbero non sopravvivere",
+      "summary": "Sebastian Stan alimenta i timori dei fan alla vigilia dell'uscita di «Avengers: Doomsday». In un'intervista a Entertainment Tonight, l'interprete di Bucky Barnes ha lasciato intendere che molti personaggi potrebbero non uscire vivi dagli eventi del nuovo film corale dei Marvel Studios, diretto dai fratelli Russo. Nelle ultime settimane Stan aveva già fatto discutere riflettendo sul futuro del suo personaggio, dicendo che Bucky «deve evolversi da qualche parte, oppure forse è arrivato il momento».",
+      "category": "Film",
+      "kind": "Notizia",
+      "project": "Avengers: Doomsday",
+      "spoiler": false,
+      "embed": {
+        "provider": "video",
+        "url": "https://video.twimg.com/amplify_video/2132596761512558592/vid/avc1/1080x1920/fJX6zXTv9wOhnpD4.mp4",
+        "poster": "https://pbs.twimg.com/amplify_video_thumb/2132596761512558592/img/is5Gus7ZJKRtQ9pH.jpg",
+        "credit": "Video: via social"
+      }
+    },
     {
       "id": "10a4baa562c05168",
       "date": "2026-12-14T21:42:19+00:00",
