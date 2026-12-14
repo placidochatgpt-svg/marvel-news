@@ -1,7 +1,45 @@
 {
   "schema": "marvel-news-published-v1",
-  "exported_at": "2026-12-14T05:48:12+00:00",
+  "exported_at": "2026-12-14T06:20:02+00:00",
   "items": [
+    {
+      "id": "ce4049ddb2b7f060",
+      "date": "2026-12-14T06:15:00+00:00",
+      "source": "Redazione",
+      "source_url": "",
+      "featured": false,
+      "breaking": false,
+      "title": "Kevin Feige conferma: Michael Waldron scriverà e dirigerà «Nova»",
+      "summary": "È Michael Waldron a guidare il progetto «Nova» dei Marvel Studios. Lo ha confermato Kevin Feige in un'intervista con Brandon Davis: Waldron, già creatore di «Loki» e sceneggiatore di «Doctor Strange nel Multiverso della Follia», ne firmerà sia la sceneggiatura sia la regia. Il progetto è dedicato a Richard Rider, membro dei Nova Corps.",
+      "category": "Film",
+      "kind": "Notizia",
+      "project": "Nova",
+      "spoiler": false,
+      "embed": {
+        "provider": "photo",
+        "url": "https://pbs.twimg.com/media/HZejFqSa4AAx8xW?format=jpg&name=large",
+        "credit": "Foto: via social · fonte citata: BrandonDavisBD"
+      }
+    },
+    {
+      "id": "b540670b50b228ec",
+      "date": "2026-12-14T06:00:02+00:00",
+      "source": "Redazione",
+      "source_url": "",
+      "featured": false,
+      "breaking": false,
+      "title": "Kevin Feige: gli occhi di Robert Downey Jr. sono il cuore del suo Doctor Doom",
+      "summary": "Kevin Feige ha raccontato quanto lo sguardo di Robert Downey Jr. sia centrale nella sua interpretazione di Doctor Doom. Intervistato da Brandon Davis, il presidente dei Marvel Studios ha dichiarato: «Ci sono momenti nel film in cui la camera si avvicina ai suoi occhi, e mi vengono i brividi per quello che Robert riesce a fare attraverso quella maschera». Downey Jr. vestirà i panni del villain in «Avengers: Doomsday».",
+      "category": "Film",
+      "kind": "Notizia",
+      "project": "Avengers: Doomsday",
+      "spoiler": false,
+      "embed": {
+        "provider": "photo",
+        "url": "https://pbs.twimg.com/media/HZebI9saYAEPFZQ?format=jpg&name=large",
+        "credit": "Foto: via social · fonte citata: BrandonDavisBD"
+      }
+    },
     {
       "id": "bef75a22751e2fb0",
       "date": "2026-12-14T05:45:00+00:00",
