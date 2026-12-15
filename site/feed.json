@@ -1,7 +1,26 @@
 {
   "schema": "marvel-news-published-v1",
-  "exported_at": "2026-12-15T05:15:07+00:00",
+  "exported_at": "2026-12-15T06:03:16+00:00",
   "items": [
+    {
+      "id": "416f8498940a6826",
+      "date": "2026-12-15T06:02:06+00:00",
+      "source": "Redazione",
+      "source_url": "",
+      "featured": false,
+      "breaking": false,
+      "title": "«Avengers: Doomsday», arrivano le prime reazioni social dopo la première",
+      "summary": "Dopo la première mondiale di Los Angeles sono arrivate sui social le prime reazioni a «Avengers: Doomsday» da parte di giornalisti e invitati che hanno già visto il nuovo film dei Marvel Studios, diretto da Anthony e Joe Russo.",
+      "category": "Film",
+      "kind": "Notizia",
+      "project": "Avengers: Doomsday",
+      "spoiler": false,
+      "embed": {
+        "provider": "photo",
+        "url": "https://pbs.twimg.com/media/HZjvi1BbsAAStKg?format=jpg&name=large",
+        "credit": "Foto: via social"
+      }
+    },
     {
       "id": "d50353f143feab7c",
       "date": "2026-12-15T05:12:27+00:00",
