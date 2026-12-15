@@ -1,7 +1,26 @@
 {
   "schema": "marvel-news-published-v1",
-  "exported_at": "2026-12-15T06:03:16+00:00",
+  "exported_at": "2026-12-15T07:06:22+00:00",
   "items": [
+    {
+      "id": "53a3a8b16b441695",
+      "date": "2026-12-15T06:56:37+00:00",
+      "source": "The Hollywood Reporter",
+      "source_url": "https://www.hollywoodreporter.com/movies/movie-news/avengers-doomsday-first-reactions-1236776874",
+      "featured": false,
+      "breaking": false,
+      "title": "«Avengers: Doomsday», il Thor di Chris Hemsworth tra i più applauditi delle prime reazioni",
+      "summary": "Tra le prime reazioni a «Avengers: Doomsday» spicca il Thor di Chris Hemsworth. Secondo le testimonianze raccolte da The Hollywood Reporter dopo la première, diversi critici citano l'attore tra i migliori del vastissimo cast: c'è chi lo indica, insieme a Vanessa Kirby, come il vero MVP del film e chi lo vede brillare accanto a Chris Evans e al Doctor Doom di Robert Downey Jr.",
+      "category": "Film",
+      "kind": "Notizia",
+      "project": "Avengers: Doomsday",
+      "spoiler": false,
+      "embed": {
+        "provider": "photo",
+        "url": "https://pbs.twimg.com/media/HZj8AxNasAAptt2?format=jpg&name=large",
+        "credit": "Foto: via social"
+      }
+    },
     {
       "id": "416f8498940a6826",
       "date": "2026-12-15T06:02:06+00:00",
