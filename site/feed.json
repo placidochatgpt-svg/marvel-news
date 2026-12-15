@@ -1,7 +1,26 @@
 {
   "schema": "marvel-news-published-v1",
-  "exported_at": "2026-12-15T04:06:06+00:00",
+  "exported_at": "2026-12-15T04:49:48+00:00",
   "items": [
+    {
+      "id": "57dc4337ed049848",
+      "date": "2026-12-15T04:30:26+00:00",
+      "source": "Redazione",
+      "source_url": "",
+      "featured": false,
+      "breaking": false,
+      "title": "Chris Hemsworth: «Mi piacerebbe interpretare un villain nel Marvel Cinematic Universe»",
+      "summary": "Chris Hemsworth, storico Thor dei Marvel Studios, ha raccontato a Variety che gli piacerebbe vestire i panni di un cattivo nell'MCU. «Ho già interpretato un villain in altri film. Mi piacerebbe provare a essere un cattivo. È divertente. Puoi permetterti molte cose», ha dichiarato l'attore.",
+      "category": "Film",
+      "kind": "Notizia",
+      "project": "MCU",
+      "spoiler": false,
+      "embed": {
+        "provider": "photo",
+        "url": "https://pbs.twimg.com/media/HZjajxCbUAAdwAn?format=jpg&name=large",
+        "credit": "Foto: via social · fonte citata: Variety"
+      }
+    },
     {
       "id": "22744ddb8a8d8268",
       "date": "2026-12-15T04:04:31+00:00",
