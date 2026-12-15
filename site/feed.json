@@ -1,7 +1,45 @@
 {
   "schema": "marvel-news-published-v1",
-  "exported_at": "2026-12-14T22:32:07+00:00",
+  "exported_at": "2026-12-15T00:44:13+00:00",
   "items": [
+    {
+      "id": "353cd8b5d950c81f",
+      "date": "2026-12-15T00:41:52+00:00",
+      "source": "Redazione",
+      "source_url": "",
+      "featured": false,
+      "breaking": false,
+      "title": "Robert Downey Jr. ai fan: non rovinate «Avengers: Doomsday» con gli spoiler",
+      "summary": "Robert Downey Jr., che in «Avengers: Doomsday» interpreta Victor von Doom, ha condiviso un nuovo messaggio rivolto ai fan, invitandoli a non diffondere spoiler sul film. L'appello arriva mentre sono partite le prime proiezioni e si aggiunge a quello già lanciato nei giorni scorsi dai registi Anthony e Joe Russo, che avevano chiesto al pubblico di custodire i segreti della pellicola.",
+      "category": "Film",
+      "kind": "Notizia",
+      "project": "Avengers: Doomsday",
+      "spoiler": false,
+      "embed": {
+        "provider": "photo",
+        "url": "https://pbs.twimg.com/media/HZimP_laUAAceSt?format=jpg&name=large",
+        "credit": "Foto: via social"
+      }
+    },
+    {
+      "id": "1c63915f6bc4c4e6",
+      "date": "2026-12-15T00:41:29+00:00",
+      "source": "Redazione",
+      "source_url": "",
+      "featured": false,
+      "breaking": false,
+      "title": "«Avengers: Doomsday», partite le prime proiezioni: gli spoiler circolano già in rete",
+      "summary": "Sono iniziate le prime proiezioni di «Avengers: Doomsday», il nuovo film corale dei Marvel Studios diretto dai fratelli Russo, e i primi spoiler sulla trama stanno già trapelando online. Chi vuole arrivare in sala senza anticipazioni farà bene a muoversi con cautela sui social e nei commenti nei prossimi giorni.",
+      "category": "Film",
+      "kind": "Notizia",
+      "project": "Avengers: Doomsday",
+      "spoiler": false,
+      "embed": {
+        "provider": "photo",
+        "url": "https://pbs.twimg.com/media/HZimJUNakAADY66?format=jpg&name=large",
+        "credit": "Foto: via social"
+      }
+    },
     {
       "id": "d83f6b87fe8a8407",
       "date": "2026-12-14T22:13:25+00:00",
