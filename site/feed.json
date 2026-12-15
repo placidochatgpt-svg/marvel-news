@@ -1,7 +1,106 @@
 {
   "schema": "marvel-news-published-v1",
-  "exported_at": "2026-12-15T02:28:07+00:00",
+  "exported_at": "2026-12-15T02:46:11+00:00",
   "items": [
+    {
+      "id": "02c5d6541c7cb4ff",
+      "date": "2026-12-15T02:43:14+00:00",
+      "source": "Redazione",
+      "source_url": "",
+      "featured": false,
+      "breaking": false,
+      "title": "Florence Pugh sul red carpet della première di «Avengers: Doomsday»",
+      "summary": "Florence Pugh, Yelena Belova nel Marvel Cinematic Universe, è arrivata alla première mondiale di «Avengers: Doomsday» a Los Angeles, tra le star più attese della serata dei Marvel Studios.",
+      "category": "Film",
+      "kind": "Notizia",
+      "project": "Avengers: Doomsday",
+      "spoiler": false,
+      "embed": {
+        "provider": "video",
+        "url": "https://video.twimg.com/amplify_video/2132667042587373568/vid/avc1/1080x1920/c0jWXe5QoY_b7Ed-.mp4",
+        "poster": "https://pbs.twimg.com/amplify_video_thumb/2132667042587373568/img/5eh8nbaZaZZoSmeT.jpg",
+        "credit": "Video: via social"
+      }
+    },
+    {
+      "id": "a2bc4002d8db2383",
+      "date": "2026-12-15T02:40:27+00:00",
+      "source": "Redazione",
+      "source_url": "",
+      "featured": false,
+      "breaking": false,
+      "title": "Vanessa Kirby arriva alla première mondiale di «Avengers: Doomsday»",
+      "summary": "Vanessa Kirby, Sue Storm dei Fantastici Quattro nel Marvel Cinematic Universe, è arrivata alla première mondiale di «Avengers: Doomsday» a Los Angeles, sfilando sul tappeto rosso della serata.",
+      "category": "Film",
+      "kind": "Notizia",
+      "project": "Avengers: Doomsday",
+      "spoiler": false,
+      "embed": {
+        "provider": "video",
+        "url": "https://video.twimg.com/amplify_video/2132666637559971840/vid/avc1/1080x1920/eHJKYzTBhJwY381S.mp4",
+        "poster": "https://pbs.twimg.com/amplify_video_thumb/2132666637559971840/img/yQbXeMdQt4Fdrrce.jpg",
+        "credit": "Video: via social"
+      }
+    },
+    {
+      "id": "ef22b240db1a3a46",
+      "date": "2026-12-15T02:33:50+00:00",
+      "source": "Redazione",
+      "source_url": "",
+      "featured": false,
+      "breaking": false,
+      "title": "Nuove immagini di Anthony Mackie alla première di «Avengers: Doomsday»",
+      "summary": "Anthony Mackie, Sam Wilson e nuovo Captain America del Marvel Cinematic Universe, è stato di nuovo immortalato sul red carpet della première mondiale di «Avengers: Doomsday» a Los Angeles in nuovi scatti della serata.",
+      "category": "Film",
+      "kind": "Notizia",
+      "project": "Avengers: Doomsday",
+      "spoiler": false,
+      "embed": {
+        "provider": "photo",
+        "url": "https://pbs.twimg.com/media/HZi_3lObIAA7t3E?format=jpg&name=large",
+        "credit": "Foto: via social"
+      }
+    },
+    {
+      "id": "614291d5bf81db01",
+      "date": "2026-12-15T02:32:36+00:00",
+      "source": "Redazione",
+      "source_url": "",
+      "featured": false,
+      "breaking": false,
+      "title": "Pedro Pascal e Robert Downey Jr. insieme alla première di «Avengers: Doomsday»",
+      "summary": "Pedro Pascal, Reed Richards dei Fantastici Quattro, e Robert Downey Jr., il Dottor Destino del film, si sono ritrovati fianco a fianco alla première mondiale di «Avengers: Doomsday» a Los Angeles.",
+      "category": "Film",
+      "kind": "Notizia",
+      "project": "Avengers: Doomsday",
+      "spoiler": false,
+      "embed": {
+        "provider": "video",
+        "url": "https://video.twimg.com/amplify_video/2132664313978798080/vid/avc1/1080x1920/1CHm21rxIZY1HXfT.mp4",
+        "poster": "https://pbs.twimg.com/amplify_video_thumb/2132664313978798080/img/er_KoxcQOoD5nTXv.jpg",
+        "credit": "Video: via social"
+      }
+    },
+    {
+      "id": "d40e348ea509461e",
+      "date": "2026-12-15T02:28:22+00:00",
+      "source": "Redazione",
+      "source_url": "",
+      "featured": false,
+      "breaking": false,
+      "title": "Robert Downey Jr. e Susan Downey alla première mondiale di «Avengers: Doomsday»",
+      "summary": "Robert Downey Jr., che in «Avengers: Doomsday» interpreta Victor von Doom, è arrivato alla première mondiale del film a Los Angeles insieme alla moglie e produttrice Susan Downey. La coppia ha sfilato sul red carpet della serata dei Marvel Studios.",
+      "category": "Film",
+      "kind": "Notizia",
+      "project": "Avengers: Doomsday",
+      "spoiler": false,
+      "embed": {
+        "provider": "video",
+        "url": "https://video.twimg.com/amplify_video/2132663284453257216/vid/avc1/1080x1920/KZMu_oV7zaa9jlKQ.mp4",
+        "poster": "https://pbs.twimg.com/amplify_video_thumb/2132663284453257216/img/0ou_CzK2kATIqWAx.jpg",
+        "credit": "Video: via social"
+      }
+    },
     {
       "id": "23b7bc6a3f3b717d",
       "date": "2026-12-15T02:17:11+00:00",
