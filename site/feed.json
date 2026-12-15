@@ -1,7 +1,26 @@
 {
   "schema": "marvel-news-published-v1",
-  "exported_at": "2026-12-15T19:32:22+00:00",
+  "exported_at": "2026-12-15T22:19:13+00:00",
   "items": [
+    {
+      "id": "3b5211e410ff2888",
+      "date": "2026-12-15T22:10:35+00:00",
+      "source": "whats-on-netflix.com",
+      "source_url": "https://www.whats-on-netflix.com/news/spider-man-brand-new-day-netflix-us-release-date-december-2026",
+      "featured": false,
+      "breaking": false,
+      "title": "«Spider-Man: Brand New Day» arriva su Netflix negli Stati Uniti il 29 dicembre",
+      "summary": "«Spider-Man: Brand New Day» sbarcherà su Netflix negli Stati Uniti martedì 29 dicembre, dove resterà disponibile per 18 mesi grazie all'accordo Pay-1 tra la piattaforma e Sony Pictures. Secondo What's on Netflix, l'arrivo americano è slittato rispetto ai circa 40 Paesi in cui il film è già in catalogo perché Sony ha riportato la pellicola nelle sale con la versione estesa «Spider-Man: [Brand New] Brand New Day», che aggiunge tra i sette e i dieci minuti di scene inedite, tra cui quella di Rosario Dawson nei panni di Claire Temple.",
+      "category": "Film",
+      "kind": "Notizia",
+      "project": "Spider-Man: Brand New Day",
+      "spoiler": false,
+      "embed": {
+        "provider": "photo",
+        "url": "https://pbs.twimg.com/media/HZnNNrGaoAAOwa3?format=jpg&name=large",
+        "credit": "Foto: via social"
+      }
+    },
     {
       "id": "3cf489459ea07bc4",
       "date": "2026-12-15T19:20:11+00:00",
