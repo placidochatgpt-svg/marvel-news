@@ -1,7 +1,103 @@
 {
   "schema": "marvel-news-published-v1",
-  "exported_at": "2026-12-15T03:00:54+00:00",
+  "exported_at": "2026-12-15T03:34:52+00:00",
   "items": [
+    {
+      "id": "2c45ee80c9e38eda",
+      "date": "2026-12-15T03:28:19+00:00",
+      "source": "Redazione",
+      "source_url": "",
+      "featured": false,
+      "breaking": false,
+      "title": "James Marsden consiglia Kit Connor, nuovo Ciclope: «Rendilo tuo e spacca tutto»",
+      "summary": "James Marsden, storico Ciclope della saga «X-Men» tornato nel ruolo per «Avengers: Doomsday», ha rivolto un consiglio a Kit Connor, scelto per interpretare Scott Summers nel nuovo film sugli X-Men dei Marvel Studios. «Rendilo tuo e spacca tutto», ha detto Marsden a Variety.",
+      "category": "Film",
+      "kind": "Notizia",
+      "project": "X-Men",
+      "spoiler": false,
+      "embed": {
+        "provider": "photo",
+        "url": "https://pbs.twimg.com/media/HZjMVjNaQAApMJW?format=jpg&name=large",
+        "credit": "Foto: via social · fonte citata: Variety"
+      }
+    },
+    {
+      "id": "d256f5b2d6aff0db",
+      "date": "2026-12-15T03:13:34+00:00",
+      "source": "Redazione",
+      "source_url": "",
+      "featured": false,
+      "breaking": false,
+      "title": "Lewis Pullman: lui e la sua famiglia hanno firmato accordi di riservatezza per «Avengers: Doomsday»",
+      "summary": "Lewis Pullman ha rivelato a Variety che, prima di partire per Londra per girare «Avengers: Doomsday», sia lui sia la sua famiglia hanno dovuto firmare accordi di riservatezza (NDA). «È emozionante. È quanto di più vicino possiamo arrivare noi attori a sentirci parte della CIA, ma senza rischiare la vita», ha dichiarato l'interprete di Sentry.",
+      "category": "Film",
+      "kind": "Notizia",
+      "project": "Avengers: Doomsday",
+      "spoiler": false,
+      "embed": {
+        "provider": "photo",
+        "url": "https://pbs.twimg.com/media/HZjI9tFaYAEUUi5?format=jpg&name=large",
+        "credit": "Foto: via social · fonte citata: Variety"
+      }
+    },
+    {
+      "id": "cc01e23c0df5dcda",
+      "date": "2026-12-15T03:10:25+00:00",
+      "source": "Redazione",
+      "source_url": "",
+      "featured": false,
+      "breaking": false,
+      "title": "Michael Waldron sta scrivendo «Nova»: «Voglio iniziare presto e passare al casting»",
+      "summary": "Michael Waldron ha raccontato a Variety di essere al lavoro sulla sceneggiatura di «Nova» dei Marvel Studios e di voler far partire il progetto il prima possibile. «Voglio iniziare. Voglio passare al casting. Lo sto scrivendo proprio ora e sto capendo che tipo di film sarà. È molto divertente», ha dichiarato.",
+      "category": "Film",
+      "kind": "Notizia",
+      "project": "Nova",
+      "spoiler": false,
+      "embed": {
+        "provider": "photo",
+        "url": "https://pbs.twimg.com/media/HZjIPGVa4AAYHUc?format=jpg&name=large",
+        "credit": "Foto: via social · fonte citata: Variety"
+      }
+    },
+    {
+      "id": "13627f74b8c071fe",
+      "date": "2026-12-15T03:02:02+00:00",
+      "source": "Redazione",
+      "source_url": "",
+      "featured": false,
+      "breaking": false,
+      "title": "Hayley Atwell e Hannah John-Kamen insieme alla première di «Avengers: Doomsday»",
+      "summary": "Hayley Atwell, la Peggy Carter del Marvel Cinematic Universe, e Hannah John-Kamen, Ghost in «Ant-Man and the Wasp» e «Thunderbolts*», hanno posato insieme sul red carpet della première mondiale di «Avengers: Doomsday» a Los Angeles.",
+      "category": "Film",
+      "kind": "Notizia",
+      "project": "Avengers: Doomsday",
+      "spoiler": false,
+      "embed": {
+        "provider": "photo",
+        "url": "https://pbs.twimg.com/media/HZjGVZQasAAZ4nc?format=jpg&name=large",
+        "credit": "Foto: via social"
+      }
+    },
+    {
+      "id": "d7b43e0cd96ed4d2",
+      "date": "2026-12-15T03:00:29+00:00",
+      "source": "Redazione",
+      "source_url": "",
+      "featured": false,
+      "breaking": false,
+      "title": "Chris Evans arriva alla première mondiale di «Avengers: Doomsday» a Los Angeles",
+      "summary": "Chris Evans, volto di Steve Rogers/Capitan America nel Marvel Cinematic Universe, è arrivato sul red carpet della première mondiale di «Avengers: Doomsday» a Los Angeles, una delle presenze più attese della serata dei Marvel Studios.",
+      "category": "Film",
+      "kind": "Notizia",
+      "project": "Avengers: Doomsday",
+      "spoiler": false,
+      "embed": {
+        "provider": "video",
+        "url": "https://video.twimg.com/amplify_video/2132671433843286016/vid/avc1/1080x1920/2FhOtiHpuB6rK8ud.mp4",
+        "poster": "https://pbs.twimg.com/amplify_video_thumb/2132671433843286016/img/WbiqZ1H6cJAfo3th.jpg",
+        "credit": "Video: via social"
+      }
+    },
     {
       "id": "9455f8dcac351f07",
       "date": "2026-12-15T02:55:22+00:00",
