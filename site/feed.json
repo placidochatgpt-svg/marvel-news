@@ -1,7 +1,27 @@
 {
   "schema": "marvel-news-published-v1",
-  "exported_at": "2026-12-15T03:34:52+00:00",
+  "exported_at": "2026-12-15T03:38:03+00:00",
   "items": [
+    {
+      "id": "47f89cc15259f15e",
+      "date": "2026-12-15T03:29:24+00:00",
+      "source": "IGN",
+      "source_url": "https://www.ign.com/articles/marvel-shares-touching-tribute-to-sir-patrick-stewart-at-london-fan-event-ahead-of-avengers-doomsday-release",
+      "featured": false,
+      "breaking": false,
+      "title": "Marvel pubblica il video tributo in memoria di Sir Patrick Stewart",
+      "summary": "Marvel ha diffuso il video tributo dedicato a Sir Patrick Stewart, scomparso il 28 ottobre 2026. Il filmato, già proiettato all'evento per i fan di «Avengers: Doomsday» a Londra, ripercorre i giorni sul set dell'attore nei panni del Professor X, suo ultimo ruolo, con il discorso di ringraziamento rivolto a cast e troupe e le testimonianze dei colleghi, tra cui Hugh Jackman e Florence Pugh, secondo quanto riportato da IGN.",
+      "category": "Film",
+      "kind": "Notizia",
+      "project": "Avengers: Doomsday",
+      "spoiler": false,
+      "embed": {
+        "provider": "video",
+        "url": "https://video.twimg.com/amplify_video/2132678890141462529/vid/avc1/3840x2160/fNUiVB4mg3TvWMT_.mp4",
+        "poster": "https://pbs.twimg.com/amplify_video_thumb/2132678890141462529/img/pRQ1WBTWyLnuqidr.jpg",
+        "credit": "Video: via social"
+      }
+    },
     {
       "id": "2c45ee80c9e38eda",
       "date": "2026-12-15T03:28:19+00:00",
