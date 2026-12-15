@@ -1,7 +1,307 @@
 {
   "schema": "marvel-news-published-v1",
-  "exported_at": "2026-12-15T00:44:13+00:00",
+  "exported_at": "2026-12-15T02:00:25+00:00",
   "items": [
+    {
+      "id": "7a94c08c8334bef4",
+      "date": "2026-12-15T01:54:29+00:00",
+      "source": "Redazione",
+      "source_url": "",
+      "featured": false,
+      "breaking": false,
+      "title": "Simu Liu alla première mondiale di «Avengers: Doomsday»",
+      "summary": "Simu Liu, protagonista di «Shang-Chi e la leggenda dei Dieci Anelli», è arrivato alla première mondiale di «Avengers: Doomsday», unendosi agli altri volti dell'MCU presenti sul red carpet.",
+      "category": "Film",
+      "kind": "Notizia",
+      "project": "Avengers: Doomsday",
+      "spoiler": false,
+      "embed": {
+        "provider": "video",
+        "url": "https://video.twimg.com/amplify_video/2132654983938256896/vid/avc1/1080x1920/SJ41rC4zGH2shZPH.mp4",
+        "poster": "https://pbs.twimg.com/amplify_video_thumb/2132654983938256896/img/Iuk_EDFECfPx-l-n.jpg",
+        "credit": "Video: via social"
+      }
+    },
+    {
+      "id": "0475cbba2091c43b",
+      "date": "2026-12-15T01:52:29+00:00",
+      "source": "Redazione",
+      "source_url": "",
+      "featured": false,
+      "breaking": false,
+      "title": "Hayley Atwell sul red carpet della première di «Avengers: Doomsday»",
+      "summary": "Hayley Atwell, storica Peggy Carter del Marvel Cinematic Universe, è arrivata alla première mondiale di «Avengers: Doomsday» a Los Angeles.",
+      "category": "Film",
+      "kind": "Notizia",
+      "project": "Avengers: Doomsday",
+      "spoiler": false,
+      "embed": {
+        "provider": "video",
+        "url": "https://video.twimg.com/amplify_video/2132654472577089536/vid/avc1/1080x1920/CJj2LCvcxtq-3uKN.mp4",
+        "poster": "https://pbs.twimg.com/amplify_video_thumb/2132654472577089536/img/l0Z64vQ2xaw9z9eF.jpg",
+        "credit": "Video: via social"
+      }
+    },
+    {
+      "id": "fba1d5f349e38b36",
+      "date": "2026-12-15T01:50:37+00:00",
+      "source": "Redazione",
+      "source_url": "",
+      "featured": false,
+      "breaking": false,
+      "title": "Iman Vellani arriva alla première di «Avengers: Doomsday»",
+      "summary": "Iman Vellani, Kamala Khan/Ms. Marvel nell'MCU, è arrivata alla première mondiale di «Avengers: Doomsday» a Los Angeles, sfilando sul tappeto rosso della serata.",
+      "category": "Film",
+      "kind": "Notizia",
+      "project": "Avengers: Doomsday",
+      "spoiler": false,
+      "embed": {
+        "provider": "video",
+        "url": "https://video.twimg.com/amplify_video/2132654098654863360/vid/avc1/1080x1920/u5tL-qSY17sHGWz0.mp4",
+        "poster": "https://pbs.twimg.com/amplify_video_thumb/2132654098654863360/img/FSYmtH25DVpAGI7L.jpg",
+        "credit": "Video: via social"
+      }
+    },
+    {
+      "id": "a824c721c076dc59",
+      "date": "2026-12-15T01:50:20+00:00",
+      "source": "Redazione",
+      "source_url": "",
+      "featured": false,
+      "breaking": false,
+      "title": "Hannah John-Kamen alla première mondiale di «Avengers: Doomsday»",
+      "summary": "Hannah John-Kamen, Ghost in «Ant-Man and the Wasp» e «Thunderbolts*», ha raggiunto il red carpet della première mondiale di «Avengers: Doomsday» a Los Angeles.",
+      "category": "Film",
+      "kind": "Notizia",
+      "project": "Avengers: Doomsday",
+      "spoiler": false,
+      "embed": {
+        "provider": "video",
+        "url": "https://video.twimg.com/amplify_video/2132653538979561472/vid/avc1/1080x1920/N811Uio7YZkebNYS.mp4",
+        "poster": "https://pbs.twimg.com/amplify_video_thumb/2132653538979561472/img/Qsjg6UViiBkcqoFY.jpg",
+        "credit": "Video: via social"
+      }
+    },
+    {
+      "id": "3f7431da222dc4ee",
+      "date": "2026-12-15T01:50:12+00:00",
+      "source": "Redazione",
+      "source_url": "",
+      "featured": false,
+      "breaking": false,
+      "title": "Letitia Wright sul red carpet di «Avengers: Doomsday»",
+      "summary": "Letitia Wright, Shuri nella saga di «Black Panther», è arrivata alla première mondiale di «Avengers: Doomsday» a Los Angeles, posando sul tappeto rosso della serata.",
+      "category": "Film",
+      "kind": "Notizia",
+      "project": "Avengers: Doomsday",
+      "spoiler": false,
+      "embed": {
+        "provider": "video",
+        "url": "https://video.twimg.com/amplify_video/2132653136619966464/vid/avc1/2160x3840/aE8xP2n1hSrfR8y_.mp4",
+        "poster": "https://pbs.twimg.com/amplify_video_thumb/2132653136619966464/img/aaFpAaxyZ6uOlNel.jpg",
+        "credit": "Video: via social"
+      }
+    },
+    {
+      "id": "a80f95e1b97ab9ce",
+      "date": "2026-12-15T01:49:51+00:00",
+      "source": "Redazione",
+      "source_url": "",
+      "featured": false,
+      "breaking": false,
+      "title": "Joseph Culp, il primo Doctor Doom live action, alla première di «Avengers: Doomsday»",
+      "summary": "Alla première mondiale di «Avengers: Doomsday» a Los Angeles è arrivato anche Joseph Culp, il primo attore ad aver interpretato Doctor Doom in live action. Una presenza dal forte valore simbolico per un film in cui il villain dei Fantastici Quattro ha il volto di Robert Downey Jr.",
+      "category": "Film",
+      "kind": "Notizia",
+      "project": "Avengers: Doomsday",
+      "spoiler": false,
+      "embed": {
+        "provider": "video",
+        "url": "https://video.twimg.com/amplify_video/2132653689940979713/vid/avc1/1080x1920/0Cl_4p0uxoDl9-sV.mp4",
+        "poster": "https://pbs.twimg.com/amplify_video_thumb/2132653689940979713/img/h9ti4lc2RaQoTVWW.jpg",
+        "credit": "Video: via social"
+      }
+    },
+    {
+      "id": "a2dc12d7e56b292f",
+      "date": "2026-12-15T01:48:57+00:00",
+      "source": "Redazione",
+      "source_url": "",
+      "featured": false,
+      "breaking": false,
+      "title": "Kelsey Grammer arriva con la famiglia alla première di «Avengers: Doomsday»",
+      "summary": "Kelsey Grammer, interprete di Bestia nella saga degli X-Men, è arrivato insieme alla sua famiglia alla première mondiale di «Avengers: Doomsday» a Los Angeles.",
+      "category": "Film",
+      "kind": "Notizia",
+      "project": "Avengers: Doomsday",
+      "spoiler": false,
+      "embed": {
+        "provider": "video",
+        "url": "https://video.twimg.com/amplify_video/2132651914743644160/vid/avc1/1080x1920/_N8J7u3m4wtqMMIF.mp4",
+        "poster": "https://pbs.twimg.com/amplify_video_thumb/2132651914743644160/img/SYSyHnwAh5mQ_qF9.jpg",
+        "credit": "Video: via social"
+      }
+    },
+    {
+      "id": "07f0148553b47f8c",
+      "date": "2026-12-15T01:48:31+00:00",
+      "source": "Redazione",
+      "source_url": "",
+      "featured": false,
+      "breaking": false,
+      "title": "Rebecca Romijn alla première mondiale di «Avengers: Doomsday»",
+      "summary": "Rebecca Romijn, la Mystica della trilogia originale degli X-Men, è arrivata alla première mondiale di «Avengers: Doomsday» a Los Angeles, sfilando sul red carpet dell'evento.",
+      "category": "Film",
+      "kind": "Notizia",
+      "project": "Avengers: Doomsday",
+      "spoiler": false,
+      "embed": {
+        "provider": "video",
+        "url": "https://video.twimg.com/amplify_video/2132649599815012352/vid/avc1/1080x1920/9Y3q1jBIk7kXEtSj.mp4",
+        "poster": "https://pbs.twimg.com/amplify_video_thumb/2132649599815012352/img/g_qPGMvC89tTFNbc.jpg",
+        "credit": "Video: via social"
+      }
+    },
+    {
+      "id": "70f3aeabb425d7d1",
+      "date": "2026-12-15T01:48:17+00:00",
+      "source": "Redazione",
+      "source_url": "",
+      "featured": false,
+      "breaking": false,
+      "title": "Xochitl Gomez sul red carpet della première di «Avengers: Doomsday»",
+      "summary": "Xochitl Gomez, America Chavez in «Doctor Strange nel Multiverso della Follia», ha raggiunto il tappeto rosso della première mondiale di «Avengers: Doomsday» a Los Angeles.",
+      "category": "Film",
+      "kind": "Notizia",
+      "project": "Avengers: Doomsday",
+      "spoiler": false,
+      "embed": {
+        "provider": "video",
+        "url": "https://video.twimg.com/amplify_video/2132649041049821184/vid/avc1/1080x1920/uzb-OrzzyhV_Nx4L.mp4",
+        "poster": "https://pbs.twimg.com/amplify_video_thumb/2132649041049821184/img/XGL0bRnokt11li4t.jpg",
+        "credit": "Video: via social"
+      }
+    },
+    {
+      "id": "b1be7c4c6d14eb60",
+      "date": "2026-12-15T01:48:01+00:00",
+      "source": "Redazione",
+      "source_url": "",
+      "featured": false,
+      "breaking": false,
+      "title": "James Marsden arriva alla première di «Avengers: Doomsday»",
+      "summary": "James Marsden, storico Ciclope della saga degli X-Men, è arrivato alla première mondiale di «Avengers: Doomsday» a Los Angeles. La sua presenza sul red carpet è tra le più attese dai fan dopo le immagini dell'attore nel costume del personaggio.",
+      "category": "Film",
+      "kind": "Notizia",
+      "project": "Avengers: Doomsday",
+      "spoiler": false,
+      "embed": {
+        "provider": "video",
+        "url": "https://video.twimg.com/amplify_video/2132647626688655360/vid/avc1/1080x1920/NhwK9QJQ-7I6VlXz.mp4",
+        "poster": "https://pbs.twimg.com/amplify_video_thumb/2132647626688655360/img/gk7OhKwWefW7yldH.jpg",
+        "credit": "Video: via social"
+      }
+    },
+    {
+      "id": "75c64324f1c4e986",
+      "date": "2026-12-15T01:47:24+00:00",
+      "source": "Redazione",
+      "source_url": "",
+      "featured": false,
+      "breaking": false,
+      "title": "Wesley Holloway alla première mondiale di «Avengers: Doomsday»",
+      "summary": "Tra gli ospiti della première mondiale di «Avengers: Doomsday» a Los Angeles c'è anche Wesley Holloway, arrivato sul tappeto rosso della serata dedicata al nuovo kolossal dei Marvel Studios.",
+      "category": "Film",
+      "kind": "Notizia",
+      "project": "Avengers: Doomsday",
+      "spoiler": false,
+      "embed": {
+        "provider": "video",
+        "url": "https://video.twimg.com/amplify_video/2132646399439155201/vid/avc1/2160x3840/Do61sizfKytoGOMe.mp4",
+        "poster": "https://pbs.twimg.com/amplify_video_thumb/2132646399439155201/img/t2GrKR5DWnrgBk1l.jpg",
+        "credit": "Video: via social"
+      }
+    },
+    {
+      "id": "a75cad2e7e93575e",
+      "date": "2026-12-15T01:47:07+00:00",
+      "source": "Redazione",
+      "source_url": "",
+      "featured": false,
+      "breaking": false,
+      "title": "Kathryn Newton sul red carpet di «Avengers: Doomsday»",
+      "summary": "Kathryn Newton, Cassie Lang in «Ant-Man and the Wasp: Quantumania», ha sfilato sul tappeto rosso della première mondiale di «Avengers: Doomsday» a Los Angeles.",
+      "category": "Film",
+      "kind": "Notizia",
+      "project": "Avengers: Doomsday",
+      "spoiler": false,
+      "embed": {
+        "provider": "video",
+        "url": "https://video.twimg.com/amplify_video/2132646093225857024/vid/avc1/1080x1920/g_zhk20KoUj9nDEl.mp4",
+        "poster": "https://pbs.twimg.com/amplify_video_thumb/2132646093225857024/img/Yznh47NTMAXUv0Lo.jpg",
+        "credit": "Video: via social"
+      }
+    },
+    {
+      "id": "474018b9c9e37ef2",
+      "date": "2026-12-15T01:46:51+00:00",
+      "source": "Redazione",
+      "source_url": "",
+      "featured": false,
+      "breaking": false,
+      "title": "Lewis Pullman arriva alla première mondiale di «Avengers: Doomsday»",
+      "summary": "Lewis Pullman, Bob/Sentry in «Thunderbolts*», è arrivato alla première mondiale di «Avengers: Doomsday» a Los Angeles, posando per i fotografi sul tappeto rosso dell'evento.",
+      "category": "Film",
+      "kind": "Notizia",
+      "project": "Avengers: Doomsday",
+      "spoiler": false,
+      "embed": {
+        "provider": "video",
+        "url": "https://video.twimg.com/amplify_video/2132645748852629504/vid/avc1/1080x1920/Q0YIpBXwwP4Du1DP.mp4",
+        "poster": "https://pbs.twimg.com/amplify_video_thumb/2132645748852629504/img/hlZlDH08KiMDbHK-.jpg",
+        "credit": "Video: via social"
+      }
+    },
+    {
+      "id": "8934b8e1ba8459e9",
+      "date": "2026-12-15T01:46:35+00:00",
+      "source": "Redazione",
+      "source_url": "",
+      "featured": false,
+      "breaking": false,
+      "title": "Wyatt Russell alla première mondiale di «Avengers: Doomsday» a Los Angeles",
+      "summary": "Anche Wyatt Russell, John Walker nel Marvel Cinematic Universe, ha raggiunto il red carpet della première mondiale di «Avengers: Doomsday» a Los Angeles. L'attore si aggiunge alla lunga lista di volti dell'MCU presenti alla serata di gala.",
+      "category": "Film",
+      "kind": "Notizia",
+      "project": "Avengers: Doomsday",
+      "spoiler": false,
+      "embed": {
+        "provider": "video",
+        "url": "https://video.twimg.com/amplify_video/2132645237071978496/vid/avc1/1080x1920/KUBbucqGzqX8Wi5n.mp4",
+        "poster": "https://pbs.twimg.com/amplify_video_thumb/2132645237071978496/img/jA23idWYBXiz_ef9.jpg",
+        "credit": "Video: via social"
+      }
+    },
+    {
+      "id": "a571ee76ae187d3f",
+      "date": "2026-12-15T01:46:18+00:00",
+      "source": "Redazione",
+      "source_url": "",
+      "featured": false,
+      "breaking": false,
+      "title": "Tenoch Huerta sul red carpet della première mondiale di «Avengers: Doomsday»",
+      "summary": "Tenoch Huerta, volto di Namor in «Black Panther: Wakanda Forever», è arrivato alla première mondiale di «Avengers: Doomsday» a Los Angeles. L'attore messicano è tra i primi ospiti a sfilare sul tappeto rosso della serata dedicata al nuovo film corale dei Marvel Studios.",
+      "category": "Film",
+      "kind": "Notizia",
+      "project": "Avengers: Doomsday",
+      "spoiler": false,
+      "embed": {
+        "provider": "video",
+        "url": "https://video.twimg.com/amplify_video/2132645023128936448/vid/avc1/1080x1920/SoOPg1Z9cWlXWX1B.mp4",
+        "poster": "https://pbs.twimg.com/amplify_video_thumb/2132645023128936448/img/WIrMckGv5Nb-xiW4.jpg",
+        "credit": "Video: via social"
+      }
+    },
     {
       "id": "353cd8b5d950c81f",
       "date": "2026-12-15T00:41:52+00:00",
