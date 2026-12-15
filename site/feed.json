@@ -1,7 +1,26 @@
 {
   "schema": "marvel-news-published-v1",
-  "exported_at": "2026-12-15T19:21:12+00:00",
+  "exported_at": "2026-12-15T19:32:22+00:00",
   "items": [
+    {
+      "id": "3cf489459ea07bc4",
+      "date": "2026-12-15T19:20:11+00:00",
+      "source": "Redazione",
+      "source_url": "",
+      "featured": false,
+      "breaking": false,
+      "title": "«Avengers: Doomsday» è costato 400 milioni di dollari: tra i film più cari di sempre",
+      "summary": "Secondo quanto riportato da Variety, la produzione di «Avengers: Doomsday» sarebbe costata circa 400 milioni di dollari, cifra che colloca il nuovo kolossal dei Marvel Studios tra i film più costosi mai realizzati. Un investimento enorme che la Disney conta di recuperare già dal weekend d'esordio, quando il film, in uscita il 18 dicembre, punta a un debutto da record al botteghino.",
+      "category": "Film",
+      "kind": "Notizia",
+      "project": "Avengers: Doomsday",
+      "spoiler": false,
+      "embed": {
+        "provider": "photo",
+        "url": "https://pbs.twimg.com/media/HZmmMYra8AANgWf?format=jpg&name=large",
+        "credit": "Foto: via social · fonte citata: Variety"
+      }
+    },
     {
       "id": "3d1d3dac879b57d1",
       "date": "2026-12-15T19:01:58+00:00",
