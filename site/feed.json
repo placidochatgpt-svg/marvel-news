@@ -1,7 +1,122 @@
 {
   "schema": "marvel-news-published-v1",
-  "exported_at": "2026-12-15T03:38:03+00:00",
+  "exported_at": "2026-12-15T04:06:06+00:00",
   "items": [
+    {
+      "id": "22744ddb8a8d8268",
+      "date": "2026-12-15T04:04:31+00:00",
+      "source": "Redazione",
+      "source_url": "",
+      "featured": false,
+      "breaking": false,
+      "title": "Il cast di «Avengers: Doomsday» riunito alla première all'Intuit Dome di Los Angeles",
+      "summary": "Il cast di «Avengers: Doomsday» si è riunito sul palco della première mondiale del film all'Intuit Dome di Los Angeles, al culmine della serata organizzata dai Marvel Studios.",
+      "category": "Film",
+      "kind": "Notizia",
+      "project": "Avengers: Doomsday",
+      "spoiler": false,
+      "embed": {
+        "provider": "video",
+        "url": "https://video.twimg.com/amplify_video/2132687588494610432/vid/avc1/1080x1920/7I1m_BImuuFUs39G.mp4",
+        "poster": "https://pbs.twimg.com/amplify_video_thumb/2132687588494610432/img/emSP6cJrUB8Z3f8I.jpg",
+        "credit": "Video: via social"
+      }
+    },
+    {
+      "id": "6452ae0f11e8fbb1",
+      "date": "2026-12-15T04:03:26+00:00",
+      "source": "Redazione",
+      "source_url": "",
+      "featured": false,
+      "breaking": false,
+      "title": "Simu Liu: «Se potessi interpretare un altro personaggio Marvel sceglierei Gambit»",
+      "summary": "Simu Liu, lo Shang-Chi del Marvel Cinematic Universe, ha raccontato a Variety che, potendo interpretare un altro personaggio dell'MCU, sceglierebbe Gambit. «Channing lo fa sembrare così divertente. Sembra pura gioia dare vita a quel personaggio», ha dichiarato riferendosi a Channing Tatum.",
+      "category": "Film",
+      "kind": "Notizia",
+      "project": "MCU",
+      "spoiler": false,
+      "embed": {
+        "provider": "photo",
+        "url": "https://pbs.twimg.com/media/HZjUYFCaIAAM5pv?format=jpg&name=large",
+        "credit": "Foto: via social · fonte citata: Variety"
+      }
+    },
+    {
+      "id": "fb44995cf8eee4af",
+      "date": "2026-12-15T03:53:22+00:00",
+      "source": "Redazione",
+      "source_url": "",
+      "featured": false,
+      "breaking": false,
+      "title": "Anthony Mackie conferma il ritorno come Capitan America in «Avengers: Secret Wars»",
+      "summary": "Anthony Mackie ha confermato a Variety che tornerà nei panni di Sam Wilson/Capitan America in «Avengers: Secret Wars». «Sono Capitan America, sì!», ha dichiarato l'attore sul red carpet della première di «Avengers: Doomsday».",
+      "category": "Film",
+      "kind": "Notizia",
+      "project": "Avengers: Secret Wars",
+      "spoiler": false,
+      "embed": {
+        "provider": "photo",
+        "url": "https://pbs.twimg.com/media/HZjSElcbsAAB_SG?format=jpg&name=large",
+        "credit": "Foto: via social · fonte citata: Variety"
+      }
+    },
+    {
+      "id": "bce9efb72887f511",
+      "date": "2026-12-15T03:51:50+00:00",
+      "source": "Redazione",
+      "source_url": "",
+      "featured": false,
+      "breaking": false,
+      "title": "Joe Russo: le riprese di «Avengers: Secret Wars» partono tra tre settimane a Londra",
+      "summary": "Le riprese di «Avengers: Secret Wars» cominceranno ufficialmente tra tre settimane a Londra. Lo ha annunciato Joe Russo a Variety durante la première di «Avengers: Doomsday»: «Iniziamo tra tre settimane, di nuovo a Londra», ha dichiarato il regista.",
+      "category": "Film",
+      "kind": "Notizia",
+      "project": "Avengers: Secret Wars",
+      "spoiler": false,
+      "embed": {
+        "provider": "photo",
+        "url": "https://pbs.twimg.com/media/HZjRtrPakAAW_6E?format=jpg&name=large",
+        "credit": "Foto: via social · fonte citata: Variety"
+      }
+    },
+    {
+      "id": "e0a3085e1a5f71b1",
+      "date": "2026-12-15T03:47:13+00:00",
+      "source": "Redazione",
+      "source_url": "",
+      "featured": false,
+      "breaking": false,
+      "title": "Ian McKellen e Patrick Stewart di nuovo insieme sul set di «Avengers: Doomsday»",
+      "summary": "Una nuova foto ritrae Ian McKellen e Patrick Stewart, Magneto e il Professor X della saga «X-Men», insieme sul set di «Avengers: Doomsday», dove i due attori sono tornati a condividere la scena.",
+      "category": "Film",
+      "kind": "Notizia",
+      "project": "Avengers: Doomsday",
+      "spoiler": false,
+      "embed": {
+        "provider": "photo",
+        "url": "https://pbs.twimg.com/media/HZjQrb_bIAAWx_Z?format=jpg&name=large",
+        "credit": "Foto: via social"
+      }
+    },
+    {
+      "id": "205d2b677092a0e2",
+      "date": "2026-12-15T03:46:34+00:00",
+      "source": "Redazione",
+      "source_url": "",
+      "featured": false,
+      "breaking": false,
+      "title": "Sir Patrick Stewart sul set di «Avengers: Doomsday» in una nuova immagine",
+      "summary": "È stata diffusa una nuova immagine di Sir Patrick Stewart sul set di «Avengers: Doomsday», il film in cui l'attore ha interpretato per l'ultima volta Charles Xavier, il Professor X, prima della sua scomparsa.",
+      "category": "Film",
+      "kind": "Notizia",
+      "project": "Avengers: Doomsday",
+      "spoiler": false,
+      "embed": {
+        "provider": "photo",
+        "url": "https://pbs.twimg.com/media/HZjQblGaUAEx4RD?format=jpg&name=large",
+        "credit": "Foto: via social"
+      }
+    },
     {
       "id": "47f89cc15259f15e",
       "date": "2026-12-15T03:29:24+00:00",
