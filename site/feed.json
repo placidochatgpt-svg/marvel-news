@@ -1,7 +1,206 @@
 {
   "schema": "marvel-news-published-v1",
-  "exported_at": "2026-12-15T02:00:25+00:00",
+  "exported_at": "2026-12-15T02:28:07+00:00",
   "items": [
+    {
+      "id": "23b7bc6a3f3b717d",
+      "date": "2026-12-15T02:17:11+00:00",
+      "source": "Redazione",
+      "source_url": "",
+      "featured": false,
+      "breaking": false,
+      "title": "Kai Cenat sul red carpet della première di «Avengers: Doomsday»",
+      "summary": "Lo streamer Kai Cenat è presente alla première mondiale di «Avengers: Doomsday» a Los Angeles, tra gli ospiti che hanno sfilato sul tappeto rosso della serata dei Marvel Studios.",
+      "category": "Film",
+      "kind": "Notizia",
+      "project": "Avengers: Doomsday",
+      "spoiler": false,
+      "embed": {
+        "provider": "photo",
+        "url": "https://pbs.twimg.com/media/HZi8EQ0awAEPjyz?format=jpg&name=large",
+        "credit": "Foto: via social"
+      }
+    },
+    {
+      "id": "2b78f21b29057357",
+      "date": "2026-12-15T02:15:11+00:00",
+      "source": "Redazione",
+      "source_url": "",
+      "featured": false,
+      "breaking": false,
+      "title": "Jason Sudeikis alla première mondiale di «Avengers: Doomsday» a Los Angeles",
+      "summary": "Tra gli ospiti della première mondiale di «Avengers: Doomsday» a Los Angeles c'è anche Jason Sudeikis, arrivato sul red carpet della serata dedicata al nuovo film corale dei Marvel Studios.",
+      "category": "Film",
+      "kind": "Notizia",
+      "project": "Avengers: Doomsday",
+      "spoiler": false,
+      "embed": {
+        "provider": "video",
+        "url": "https://video.twimg.com/amplify_video/2132660259932053504/vid/avc1/1080x1920/KI6UM_M2iNjJU5sJ.mp4",
+        "poster": "https://pbs.twimg.com/amplify_video_thumb/2132660259932053504/img/h6zTTIndi_W0SxZ4.jpg",
+        "credit": "Video: via social"
+      }
+    },
+    {
+      "id": "2216a2811823e5b1",
+      "date": "2026-12-15T02:14:40+00:00",
+      "source": "Redazione",
+      "source_url": "",
+      "featured": false,
+      "breaking": false,
+      "title": "Paul Rudd sul red carpet della première mondiale di «Avengers: Doomsday»",
+      "summary": "Paul Rudd, Scott Lang alias Ant-Man nel Marvel Cinematic Universe, è arrivato alla première mondiale di «Avengers: Doomsday» a Los Angeles, unendosi alle altre star presenti alla serata.",
+      "category": "Film",
+      "kind": "Notizia",
+      "project": "Avengers: Doomsday",
+      "spoiler": false,
+      "embed": {
+        "provider": "video",
+        "url": "https://video.twimg.com/amplify_video/2132660333583986688/vid/avc1/1080x1920/_xpKU0c_KfzbEHJl.mp4",
+        "poster": "https://pbs.twimg.com/amplify_video_thumb/2132660333583986688/img/s3AQGLAaRCDWkFq0.jpg",
+        "credit": "Video: via social"
+      }
+    },
+    {
+      "id": "d266e777d391b69e",
+      "date": "2026-12-15T02:10:36+00:00",
+      "source": "Redazione",
+      "source_url": "",
+      "featured": false,
+      "breaking": false,
+      "title": "Anthony Mackie e Sebastian Stan di nuovo insieme alla première di «Avengers: Doomsday»",
+      "summary": "Anthony Mackie e Sebastian Stan si sono ritrovati insieme sul red carpet della première mondiale di «Avengers: Doomsday» a Los Angeles. La coppia, Sam Wilson e Bucky Barnes nel Marvel Cinematic Universe, ha posato fianco a fianco durante la serata.",
+      "category": "Film",
+      "kind": "Notizia",
+      "project": "Avengers: Doomsday",
+      "spoiler": false,
+      "embed": {
+        "provider": "video",
+        "url": "https://video.twimg.com/amplify_video/2132659232973438976/vid/avc1/1080x1920/6BOx0qITjuJZ_moq.mp4",
+        "poster": "https://pbs.twimg.com/amplify_video_thumb/2132659232973438976/img/g3j6W0lAO-JQIS0-.jpg",
+        "credit": "Video: via social"
+      }
+    },
+    {
+      "id": "73c28438ca17e098",
+      "date": "2026-12-15T02:08:45+00:00",
+      "source": "Redazione",
+      "source_url": "",
+      "featured": false,
+      "breaking": false,
+      "title": "Sebastian Stan alla première mondiale di «Avengers: Doomsday» a Los Angeles",
+      "summary": "Anche Sebastian Stan, interprete di Bucky Barnes, ha raggiunto il red carpet della première mondiale di «Avengers: Doomsday» a Los Angeles, tra i protagonisti più attesi della serata.",
+      "category": "Film",
+      "kind": "Notizia",
+      "project": "Avengers: Doomsday",
+      "spoiler": false,
+      "embed": {
+        "provider": "video",
+        "url": "https://video.twimg.com/amplify_video/2132658575084511232/vid/avc1/1080x1920/NMi0jdzKjbUFnFJt.mp4",
+        "poster": "https://pbs.twimg.com/amplify_video_thumb/2132658575084511232/img/rK8fPmI6oA0B-Eru.jpg",
+        "credit": "Video: via social"
+      }
+    },
+    {
+      "id": "fcee1244732bcba8",
+      "date": "2026-12-15T02:08:25+00:00",
+      "source": "Redazione",
+      "source_url": "",
+      "featured": false,
+      "breaking": false,
+      "title": "Anthony Mackie arriva alla première mondiale di «Avengers: Doomsday»",
+      "summary": "Anthony Mackie, Sam Wilson e nuovo Captain America del Marvel Cinematic Universe, è arrivato alla première mondiale di «Avengers: Doomsday» a Los Angeles, sfilando sul red carpet della serata.",
+      "category": "Film",
+      "kind": "Notizia",
+      "project": "Avengers: Doomsday",
+      "spoiler": false,
+      "embed": {
+        "provider": "video",
+        "url": "https://video.twimg.com/amplify_video/2132658366476619776/vid/avc1/1080x1920/XnrO_a-AyzDzSCnF.mp4",
+        "poster": "https://pbs.twimg.com/amplify_video_thumb/2132658366476619776/img/fnPmjrQHQLzX_CtM.jpg",
+        "credit": "Video: via social"
+      }
+    },
+    {
+      "id": "12c5168fd3085b55",
+      "date": "2026-12-15T02:05:58+00:00",
+      "source": "Redazione",
+      "source_url": "",
+      "featured": false,
+      "breaking": false,
+      "title": "Danny Ramirez sul red carpet di «Avengers: Doomsday» a Los Angeles",
+      "summary": "Danny Ramirez, Joaquin Torres nel Marvel Cinematic Universe, è arrivato alla première mondiale di «Avengers: Doomsday» a Los Angeles, unendosi agli altri volti dell'MCU presenti sul tappeto rosso.",
+      "category": "Film",
+      "kind": "Notizia",
+      "project": "Avengers: Doomsday",
+      "spoiler": false,
+      "embed": {
+        "provider": "video",
+        "url": "https://video.twimg.com/amplify_video/2132657745069543424/vid/avc1/1080x1920/fHgOA7Q1xGDF3sF6.mp4",
+        "poster": "https://pbs.twimg.com/amplify_video_thumb/2132657745069543424/img/Du6euYpQXN7bBoHc.jpg",
+        "credit": "Video: via social"
+      }
+    },
+    {
+      "id": "60159d9a2f2c14f1",
+      "date": "2026-12-15T02:05:37+00:00",
+      "source": "Redazione",
+      "source_url": "",
+      "featured": false,
+      "breaking": false,
+      "title": "Channing Tatum alla première mondiale di «Avengers: Doomsday»",
+      "summary": "Channing Tatum è arrivato alla première mondiale di «Avengers: Doomsday» a Los Angeles. L'attore, legato al personaggio di Gambit, è tra le star che hanno sfilato sul red carpet della serata dedicata al nuovo film dei Marvel Studios.",
+      "category": "Film",
+      "kind": "Notizia",
+      "project": "Avengers: Doomsday",
+      "spoiler": false,
+      "embed": {
+        "provider": "video",
+        "url": "https://video.twimg.com/amplify_video/2132657626538467328/vid/avc1/1080x1920/gCnd9a7A-oQm28EA.mp4",
+        "poster": "https://pbs.twimg.com/amplify_video_thumb/2132657626538467328/img/HhJZTfR_cq7DBauM.jpg",
+        "credit": "Video: via social"
+      }
+    },
+    {
+      "id": "5e1ae1b5c40d0cbe",
+      "date": "2026-12-15T02:02:11+00:00",
+      "source": "Redazione",
+      "source_url": "",
+      "featured": false,
+      "breaking": false,
+      "title": "Michael Waldron sul red carpet della première di «Avengers: Doomsday»",
+      "summary": "Lo sceneggiatore Michael Waldron è arrivato alla première mondiale di «Avengers: Doomsday» a Los Angeles. Waldron, tra le firme più importanti del Marvel Cinematic Universe recente, si è unito al cast e alla troupe sul tappeto rosso della serata.",
+      "category": "Film",
+      "kind": "Notizia",
+      "project": "Avengers: Doomsday",
+      "spoiler": false,
+      "embed": {
+        "provider": "video",
+        "url": "https://video.twimg.com/amplify_video/2132656967877640192/vid/avc1/1080x1920/4U2S-bNVnzQjTzau.mp4",
+        "poster": "https://pbs.twimg.com/amplify_video_thumb/2132656967877640192/img/2NbeNP3wUwvFaGWj.jpg",
+        "credit": "Video: via social"
+      }
+    },
+    {
+      "id": "8bfcaf09e28155d1",
+      "date": "2026-12-15T01:57:49+00:00",
+      "source": "Redazione",
+      "source_url": "",
+      "featured": false,
+      "breaking": false,
+      "title": "I fratelli Russo alla première mondiale di «Avengers: Doomsday» a Los Angeles",
+      "summary": "Anthony e Joe Russo, registi di «Avengers: Doomsday», sono arrivati alla première mondiale del film a Los Angeles. I due fratelli, già alla guida di «Infinity War» ed «Endgame», hanno sfilato sul red carpet della serata dedicata al nuovo capitolo corale dei Marvel Studios.",
+      "category": "Film",
+      "kind": "Notizia",
+      "project": "Avengers: Doomsday",
+      "spoiler": false,
+      "embed": {
+        "provider": "video",
+        "url": "https://video.twimg.com/amplify_video/2132655967901044736/vid/avc1/1080x1920/5VXjLJp7qEpQe2yO.mp4",
+        "poster": "https://pbs.twimg.com/amplify_video_thumb/2132655967901044736/img/2MOw-Rs4cYIthyyx.jpg",
+        "credit": "Video: via social"
+      }
+    },
     {
       "id": "7a94c08c8334bef4",
       "date": "2026-12-15T01:54:29+00:00",
