@@ -1,7 +1,106 @@
 {
   "schema": "marvel-news-published-v1",
-  "exported_at": "2026-12-15T02:46:11+00:00",
+  "exported_at": "2026-12-15T03:00:54+00:00",
   "items": [
+    {
+      "id": "9455f8dcac351f07",
+      "date": "2026-12-15T02:55:22+00:00",
+      "source": "Redazione",
+      "source_url": "",
+      "featured": false,
+      "breaking": false,
+      "title": "Chris Hemsworth arriva alla première mondiale di «Avengers: Doomsday»",
+      "summary": "Chris Hemsworth, il Thor del Marvel Cinematic Universe, è arrivato alla première mondiale di «Avengers: Doomsday» a Los Angeles, tra i volti più attesi del red carpet.",
+      "category": "Film",
+      "kind": "Notizia",
+      "project": "Avengers: Doomsday",
+      "spoiler": false,
+      "embed": {
+        "provider": "video",
+        "url": "https://video.twimg.com/amplify_video/2132670378266984448/vid/avc1/1080x1920/STkQRjjCdGYH7oxr.mp4",
+        "poster": "https://pbs.twimg.com/amplify_video_thumb/2132670378266984448/img/esaYW4tXO2aZ1E1R.jpg",
+        "credit": "Video: via social"
+      }
+    },
+    {
+      "id": "becea773058625cf",
+      "date": "2026-12-15T02:51:49+00:00",
+      "source": "Redazione",
+      "source_url": "",
+      "featured": false,
+      "breaking": false,
+      "title": "Robert Downey Jr. e Pedro Pascal ancora insieme alla première di «Avengers: Doomsday»",
+      "summary": "Nuovi scatti dalla première mondiale di «Avengers: Doomsday»: Robert Downey Jr., il Victor von Doom del film, e Pedro Pascal, Reed Richards dei Fantastici Quattro, sono stati di nuovo fotografati insieme durante la serata.",
+      "category": "Film",
+      "kind": "Notizia",
+      "project": "Avengers: Doomsday",
+      "spoiler": false,
+      "embed": {
+        "provider": "photo",
+        "url": "https://pbs.twimg.com/media/HZjD_9RaUAAhlda?format=jpg&name=large",
+        "credit": "Foto: via social"
+      }
+    },
+    {
+      "id": "4c6e631ca0ea3aa2",
+      "date": "2026-12-15T02:50:41+00:00",
+      "source": "Redazione",
+      "source_url": "",
+      "featured": false,
+      "breaking": false,
+      "title": "Tom Hiddleston e Owen Wilson di nuovo insieme alla première di «Avengers: Doomsday»",
+      "summary": "Reunion targata «Loki» alla première mondiale di «Avengers: Doomsday» a Los Angeles: Tom Hiddleston e Owen Wilson, Loki e Mobius nella serie Marvel, si sono ritrovati insieme sul red carpet della serata.",
+      "category": "Film",
+      "kind": "Notizia",
+      "project": "Avengers: Doomsday",
+      "spoiler": false,
+      "embed": {
+        "provider": "video",
+        "url": "https://video.twimg.com/amplify_video/2132669233423396864/vid/avc1/1080x1920/fAlHdwtpdtb9O3tV.mp4",
+        "poster": "https://pbs.twimg.com/amplify_video_thumb/2132669233423396864/img/nzeCnGbcC6_4OgYU.jpg",
+        "credit": "Video: via social"
+      }
+    },
+    {
+      "id": "1f2a9ee97ff39ecc",
+      "date": "2026-12-15T02:49:58+00:00",
+      "source": "Redazione",
+      "source_url": "",
+      "featured": false,
+      "breaking": false,
+      "title": "Pedro Pascal sul red carpet della première di «Avengers: Doomsday»",
+      "summary": "Pedro Pascal, Reed Richards dei Fantastici Quattro nel Marvel Cinematic Universe, è stato fotografato sul tappeto rosso della première mondiale di «Avengers: Doomsday» a Los Angeles.",
+      "category": "Film",
+      "kind": "Notizia",
+      "project": "Avengers: Doomsday",
+      "spoiler": false,
+      "embed": {
+        "provider": "video",
+        "url": "https://video.twimg.com/amplify_video/2132667863807016960/vid/avc1/1080x1920/c6OO8-R4EQkE0kER.mp4",
+        "poster": "https://pbs.twimg.com/amplify_video_thumb/2132667863807016960/img/fBAzd_thxAubrKPV.jpg",
+        "credit": "Video: via social"
+      }
+    },
+    {
+      "id": "168bca6c1512d89f",
+      "date": "2026-12-15T02:49:32+00:00",
+      "source": "Redazione",
+      "source_url": "",
+      "featured": false,
+      "breaking": false,
+      "title": "Tom Hiddleston arriva alla première mondiale di «Avengers: Doomsday»",
+      "summary": "Tom Hiddleston, storico interprete di Loki nel Marvel Cinematic Universe, è arrivato alla première mondiale di «Avengers: Doomsday» a Los Angeles, sfilando sul red carpet della serata dei Marvel Studios.",
+      "category": "Film",
+      "kind": "Notizia",
+      "project": "Avengers: Doomsday",
+      "spoiler": false,
+      "embed": {
+        "provider": "video",
+        "url": "https://video.twimg.com/amplify_video/2132668883710754816/vid/avc1/1080x1920/LrEl1stRqmo3Driy.mp4",
+        "poster": "https://pbs.twimg.com/amplify_video_thumb/2132668883710754816/img/oDPh3WRHLuU5KIXK.jpg",
+        "credit": "Video: via social"
+      }
+    },
     {
       "id": "02c5d6541c7cb4ff",
       "date": "2026-12-15T02:43:14+00:00",
