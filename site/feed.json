@@ -1,7 +1,45 @@
 {
   "schema": "marvel-news-published-v1",
-  "exported_at": "2026-12-15T07:19:37+00:00",
+  "exported_at": "2026-12-15T13:28:38+00:00",
   "items": [
+    {
+      "id": "16b5a4e1a4b4ddd4",
+      "date": "2026-12-15T13:21:56+00:00",
+      "source": "Redazione",
+      "source_url": "",
+      "featured": false,
+      "breaking": false,
+      "title": "Marvel, il calendario 2027 finora: da «Daredevil: Born Again 3» ad «Avengers: Secret Wars»",
+      "summary": "Il 2027 dei Marvel Studios inizia a prendere forma. Al momento il calendario comprende la seconda stagione di «Your Friendly Neighborhood Spider-Man», la terza stagione di «Daredevil: Born Again», «Marvel Zombies: The Winter Soldier», la terza stagione di «X-Men '97», il film d'animazione «Spider-Man: Beyond the Spider-Verse» e, a chiudere, «Avengers: Secret Wars». Un anno che si preannuncia tra i più ricchi per il franchise, tra serie, animazione e il grande evento cinematografico.",
+      "category": "Film",
+      "kind": "Notizia",
+      "project": "Marvel 2027",
+      "spoiler": false,
+      "embed": {
+        "provider": "photo",
+        "url": "https://pbs.twimg.com/media/HZlUNveaQAAB9UA?format=jpg&name=large",
+        "credit": "Foto: via social"
+      }
+    },
+    {
+      "id": "7b5d464f99cbb4d3",
+      "date": "2026-12-15T13:16:39+00:00",
+      "source": "Redazione",
+      "source_url": "",
+      "featured": false,
+      "breaking": false,
+      "title": "«Avengers: Doomsday», gli spoiler sono già online: attenzione ai social",
+      "summary": "A pochi giorni dall'uscita in sala, prevista per il 18 dicembre, gli spoiler di «Avengers: Doomsday» stanno già girando sui social network. Chi vuole arrivare al cinema senza anticipazioni farà bene a muoversi con cautela online, limitando l'uso dei social e silenziando parole chiave legate al film e ai suoi personaggi fino alla visione.",
+      "category": "Film",
+      "kind": "Notizia",
+      "project": "Avengers: Doomsday",
+      "spoiler": false,
+      "embed": {
+        "provider": "photo",
+        "url": "https://pbs.twimg.com/media/HZlTASQaYAA1xNY?format=jpg&name=large",
+        "credit": "Foto: via social"
+      }
+    },
     {
       "id": "e2088dbccd91c00f",
       "date": "2026-12-15T07:09:39+00:00",
