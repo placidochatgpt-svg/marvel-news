@@ -1,7 +1,26 @@
 {
   "schema": "marvel-news-published-v1",
-  "exported_at": "2026-12-15T13:28:38+00:00",
+  "exported_at": "2026-12-15T18:18:43+00:00",
   "items": [
+    {
+      "id": "eaa9c901ba99be83",
+      "date": "2026-12-15T18:15:59+00:00",
+      "source": "Variety",
+      "source_url": "https://variety.com/2026/film/box-office/avengers-doomsday-box-office-opening-break-record-1236973802",
+      "featured": false,
+      "breaking": false,
+      "title": "«Avengers: Doomsday» punta a 400-425 milioni nel primo weekend: sarebbe il debutto più alto di sempre",
+      "summary": "Secondo le proiezioni riportate da Variety, «Avengers: Doomsday» si prepara a incassare tra i 400 e i 425 milioni di dollari nel weekend d'esordio in Nord America, in circa 4.000 sale. Sarebbe il primo film della storia a superare i 400 milioni in un solo weekend sul mercato domestico, oltre il record di 360 milioni fissato a luglio da «Spider-Man: Brand New Day». All'estero sono attesi almeno 500 milioni da 60 mercati, per un debutto globale sopra i 900 milioni. Il film esce in contemporanea con «Dune: Parte Tre», stimato tra 85 e 90 milioni.",
+      "category": "Film",
+      "kind": "Notizia",
+      "project": "Avengers: Doomsday",
+      "spoiler": false,
+      "embed": {
+        "provider": "photo",
+        "url": "https://pbs.twimg.com/media/HZmXhShaMAAu9Vu?format=jpg&name=large",
+        "credit": "Foto: via social · fonte citata: Variety"
+      }
+    },
     {
       "id": "16b5a4e1a4b4ddd4",
       "date": "2026-12-15T13:21:56+00:00",
