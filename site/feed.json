@@ -1,7 +1,26 @@
 {
   "schema": "marvel-news-published-v1",
-  "exported_at": "2026-12-15T07:06:22+00:00",
+  "exported_at": "2026-12-15T07:19:37+00:00",
   "items": [
+    {
+      "id": "e2088dbccd91c00f",
+      "date": "2026-12-15T07:09:39+00:00",
+      "source": "Redazione",
+      "source_url": "",
+      "featured": false,
+      "breaking": false,
+      "title": "«Avengers: Doomsday», Robert Downey Jr. conquista le prime reazioni nei panni di Doctor Doom",
+      "summary": "Il Doctor Doom di Robert Downey Jr. è tra gli elementi più lodati nelle prime reazioni ad «Avengers: Doomsday» riportate da The Hollywood Reporter. Richard Nebens di MovieWeb lo definisce «terrific», altri parlano di un villain spaventoso e di una delle interpretazioni più magnetiche mai viste in un cinecomic. Non mancano voci più tiepide, ma per molti critici il ritorno dell'attore nel MCU funziona. Il film arriva nelle sale il 18 dicembre.",
+      "category": "Film",
+      "kind": "Notizia",
+      "project": "Avengers: Doomsday",
+      "spoiler": false,
+      "embed": {
+        "provider": "photo",
+        "url": "https://pbs.twimg.com/media/HZj-_rJbwAAqogS?format=jpg&name=large",
+        "credit": "Foto: via social"
+      }
+    },
     {
       "id": "53a3a8b16b441695",
       "date": "2026-12-15T06:56:37+00:00",
