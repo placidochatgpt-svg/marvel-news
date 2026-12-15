@@ -1,7 +1,26 @@
 {
   "schema": "marvel-news-published-v1",
-  "exported_at": "2026-12-15T18:18:43+00:00",
+  "exported_at": "2026-12-15T19:21:12+00:00",
   "items": [
+    {
+      "id": "3d1d3dac879b57d1",
+      "date": "2026-12-15T19:01:58+00:00",
+      "source": "Redazione",
+      "source_url": "",
+      "featured": false,
+      "breaking": false,
+      "title": "«Avengers: Doomsday», svelato un altro poster a tre giorni dall'uscita",
+      "summary": "La campagna promozionale di «Avengers: Doomsday» non si ferma: a tre giorni dal debutto è stato diffuso un nuovo poster del film dei Marvel Studios, accompagnato dalla data di uscita nelle sale fissata al 18 dicembre. Un ultimo assaggio visivo prima dell'arrivo al cinema di uno dei titoli più attesi dell'anno.",
+      "category": "Film",
+      "kind": "Notizia",
+      "project": "Avengers: Doomsday",
+      "spoiler": false,
+      "embed": {
+        "provider": "photo",
+        "url": "https://pbs.twimg.com/media/HZmiCQ-agAAy1iB?format=jpg&name=large",
+        "credit": "Foto: via social"
+      }
+    },
     {
       "id": "eaa9c901ba99be83",
       "date": "2026-12-15T18:15:59+00:00",
