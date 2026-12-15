@@ -1,7 +1,45 @@
 {
   "schema": "marvel-news-published-v1",
-  "exported_at": "2026-12-15T04:49:48+00:00",
+  "exported_at": "2026-12-15T05:15:07+00:00",
   "items": [
+    {
+      "id": "d50353f143feab7c",
+      "date": "2026-12-15T05:12:27+00:00",
+      "source": "Redazione",
+      "source_url": "",
+      "featured": false,
+      "breaking": false,
+      "title": "I fratelli Russo rispondono alle critiche di Martin Scorsese ai film Marvel",
+      "summary": "Anthony e Joe Russo, registi di «Avengers: Doomsday», hanno risposto a Vanity Fair alle critiche mosse da Martin Scorsese ai film Marvel. «Una generazione più anziana non capisce ciò che piace a una generazione più giovane», hanno dichiarato i due fratelli.",
+      "category": "Film",
+      "kind": "Notizia",
+      "project": "MCU",
+      "spoiler": false,
+      "embed": {
+        "provider": "photo",
+        "url": "https://pbs.twimg.com/media/HZjkKg3aAAAp_rl?format=jpg&name=large",
+        "credit": "Foto: via social · fonte citata: VanityFair"
+      }
+    },
+    {
+      "id": "b3b863bda879aa42",
+      "date": "2026-12-15T05:07:55+00:00",
+      "source": "Redazione",
+      "source_url": "",
+      "featured": false,
+      "breaking": false,
+      "title": "Prime reazioni del pubblico ad «Avengers: Doomsday»: «Robert Downey Jr. come Doctor Doom è geniale»",
+      "summary": "Arrivano le prime reazioni senza spoiler degli spettatori usciti dalle sale dopo la première di «Avengers: Doomsday». Uno di loro ha ammesso di essersi ricreduto: «Prima mi sbagliavo, scegliere Robert Downey Jr. come Doctor Doom è stata un'idea assolutamente geniale». Secondo lo spettatore il cast è «più ricco di quanto si pensi», il film è visivamente spettacolare e sorprendentemente emozionante.",
+      "category": "Film",
+      "kind": "Notizia",
+      "project": "Avengers: Doomsday",
+      "spoiler": false,
+      "embed": {
+        "provider": "photo",
+        "url": "https://pbs.twimg.com/media/HZjjJYdaEAAETzU?format=jpg&name=large",
+        "credit": "Foto: via social"
+      }
+    },
     {
       "id": "57dc4337ed049848",
       "date": "2026-12-15T04:30:26+00:00",
