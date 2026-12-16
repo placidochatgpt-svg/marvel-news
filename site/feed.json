@@ -1,7 +1,26 @@
 {
   "schema": "marvel-news-published-v1",
-  "exported_at": "2026-12-16T05:00:25+00:00",
+  "exported_at": "2026-12-16T09:18:41+00:00",
   "items": [
+    {
+      "id": "6ab94b388f0408a7",
+      "date": "2026-12-16T09:15:39+00:00",
+      "source": "Deadline",
+      "source_url": "https://deadline.com/2026/12/doomsday-dune-3-box-office-opening-projection-1237251166",
+      "featured": false,
+      "breaking": false,
+      "title": "«Avengers: Doomsday» punta a un debutto mondiale tra 850 e 976 milioni di dollari",
+      "summary": "Le previsioni per il primo weekend di «Avengers: Doomsday» nel mondo vanno da 850 a 976 milioni di dollari. Secondo Deadline, il film dei fratelli Russo ha già raccolto 250 milioni di dollari in prevendite fuori dagli Stati Uniti e altri 240 milioni in Nord America, un record assoluto. Solo i mercati internazionali dovrebbero valere tra 500 e 576 milioni, con la Cina stimata tra 135 e 195 milioni. Come termine di paragone, «Spider-Man: Brand New Day» aveva debuttato a luglio con 932 milioni nel mondo.",
+      "category": "Film",
+      "kind": "Notizia",
+      "project": "Avengers: Doomsday",
+      "spoiler": false,
+      "embed": {
+        "provider": "photo",
+        "url": "https://pbs.twimg.com/media/HZplbxpaIAA5PN1?format=jpg&name=large",
+        "credit": "Foto: via social · fonte citata: DEADLINE"
+      }
+    },
     {
       "id": "beb299da3aca32a7",
       "date": "2026-12-16T04:53:22+00:00",
