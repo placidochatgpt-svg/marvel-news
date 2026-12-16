@@ -1,7 +1,45 @@
 {
   "schema": "marvel-news-published-v1",
-  "exported_at": "2026-12-16T09:18:41+00:00",
+  "exported_at": "2026-12-16T09:36:32+00:00",
   "items": [
+    {
+      "id": "bb4eabfcd8d7cdc8",
+      "date": "2026-12-16T09:21:37+00:00",
+      "source": "koreaherald.com",
+      "source_url": "https://www.koreaherald.com/article/10971504",
+      "featured": false,
+      "breaking": false,
+      "title": "«Avengers: Doomsday» è già nei cinema in alcuni Paesi, due giorni prima degli Stati Uniti",
+      "summary": "«Avengers: Doomsday» è già in programmazione in alcuni Paesi. La Corea del Sud è stata tra i primi mercati: il film è uscito mercoledì 16 dicembre, due giorni prima del Nord America, in quella che Walt Disney Company Korea ha definito la prima uscita al mondo. Secondo The Korea Herald, alla vigilia del debutto erano già stati venduti quasi 1,6 milioni di biglietti in prevendita, circa otto su dieci di tutti i biglietti anticipati prenotati nel Paese, stando ai dati del Korean Film Council. Negli Stati Uniti il film arriverà venerdì 18 dicembre.",
+      "category": "Film",
+      "kind": "Notizia",
+      "project": "Avengers: Doomsday",
+      "spoiler": false,
+      "embed": {
+        "provider": "photo",
+        "url": "https://pbs.twimg.com/media/HZpmzEIbkAAqVGU?format=jpg&name=large",
+        "credit": "Foto: via social"
+      }
+    },
+    {
+      "id": "762d48f0ec1dff95",
+      "date": "2026-12-16T09:21:00+00:00",
+      "source": "comicbook.com",
+      "source_url": "https://comicbook.com/movies/news/doomsdays-rotten-tomatoes-debut-is-a-record-breaking-low-for-the-avengers-narrowly-avoids-the-mcus-worst-scores",
+      "featured": false,
+      "breaking": false,
+      "title": "«Avengers: Doomsday» scende al 48% su Rotten Tomatoes, tra i punteggi più bassi del MCU",
+      "summary": "Con l'arrivo di nuove recensioni, il punteggio della critica di «Avengers: Doomsday» su Rotten Tomatoes si attesta ora al 48%. Il film resta il capitolo degli Avengers peggio accolto di sempre e si avvicina ai titoli meno apprezzati dell'intero Marvel Cinematic Universe: alla pari con «Eternals» (48%) e appena sopra «Ant-Man and the Wasp: Quantumania» e «Captain America: Brave New World», entrambi al 46%. Secondo ComicBook.com, il punteggio è calcolato su oltre 80 recensioni, un campione che lascia pensare che il dato resterà su questi livelli.",
+      "category": "Film",
+      "kind": "Notizia",
+      "project": "Avengers: Doomsday",
+      "spoiler": false,
+      "embed": {
+        "provider": "photo",
+        "url": "https://pbs.twimg.com/media/HZpmpBMbEAALYgn?format=jpg&name=large",
+        "credit": "Foto: via social"
+      }
+    },
     {
       "id": "6ab94b388f0408a7",
       "date": "2026-12-16T09:15:39+00:00",
