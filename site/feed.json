@@ -1,7 +1,26 @@
 {
   "schema": "marvel-news-published-v1",
-  "exported_at": "2026-12-16T03:06:21+00:00",
+  "exported_at": "2026-12-16T03:46:22+00:00",
   "items": [
+    {
+      "id": "da864275435a3118",
+      "date": "2026-12-16T03:30:00+00:00",
+      "source": "Redazione",
+      "source_url": "",
+      "featured": false,
+      "breaking": false,
+      "title": "Kevin Feige: X-Men, Ghost Rider e Black Panther 3 saranno tre film «molto diversi»",
+      "summary": "Kevin Feige ha parlato dei prossimi tre film dei Marvel Studios in un'intervista con New Rockstars. «Abbiamo già annunciato X-Men per il 2028, che darà sicuramente il via a una saga mutante», ha dichiarato il presidente dello studio. «Poi abbiamo Ghost Rider con Ryan Gosling e Panther 3 di Coogler. L'obiettivo di questi tre film è realizzare tre grandi film, molto diversi tra loro».",
+      "category": "Film",
+      "kind": "Notizia",
+      "project": "X-Men",
+      "spoiler": false,
+      "embed": {
+        "provider": "photo",
+        "url": "https://pbs.twimg.com/media/HZmkZI-aAAATUHF?format=jpg&name=large",
+        "credit": "Foto: via social"
+      }
+    },
     {
       "id": "8a119309e9526d5e",
       "date": "2026-12-16T03:00:02+00:00",
