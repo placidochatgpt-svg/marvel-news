@@ -1,7 +1,26 @@
 {
   "schema": "marvel-news-published-v1",
-  "exported_at": "2026-12-16T15:06:57+00:00",
+  "exported_at": "2026-12-16T20:50:25+00:00",
   "items": [
+    {
+      "id": "7dd51fc1f1960d5d",
+      "date": "2026-12-16T20:39:57+00:00",
+      "source": "Redazione",
+      "source_url": "",
+      "featured": false,
+      "breaking": false,
+      "title": "Rotten Tomatoes, ora «Eternals» supera «Avengers: Doomsday» nel giudizio della critica",
+      "summary": "Nuovo passo indietro per «Avengers: Doomsday» su Rotten Tomatoes: con l'aumentare delle recensioni, il punteggio della critica del film dei fratelli Russo è sceso sotto quello di «Eternals», che sul sito si ferma al 48% su oltre 400 recensioni. Il film di Chloé Zhao era finora tra i titoli MCU meno apprezzati dalla critica insieme a «Captain America: Brave New World». «Avengers: Doomsday» arriva nelle sale il 18 dicembre.",
+      "category": "Film",
+      "kind": "Aggiornamento",
+      "project": "Avengers: Doomsday",
+      "spoiler": false,
+      "embed": {
+        "provider": "photo",
+        "url": "https://pbs.twimg.com/media/HZsCC3iasAEptsG?format=jpg&name=large",
+        "credit": "Foto: via social"
+      }
+    },
     {
       "id": "1fa58af08ac5352f",
       "date": "2026-12-16T15:04:45+00:00",
