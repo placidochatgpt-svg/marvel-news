@@ -1,7 +1,26 @@
 {
   "schema": "marvel-news-published-v1",
-  "exported_at": "2026-12-16T03:46:22+00:00",
+  "exported_at": "2026-12-16T04:14:34+00:00",
   "items": [
+    {
+      "id": "953c32a15ffd97c6",
+      "date": "2026-12-16T04:00:01+00:00",
+      "source": "Redazione",
+      "source_url": "",
+      "featured": false,
+      "breaking": false,
+      "title": "Kevin Feige: la terza stagione di «Daredevil: Born Again» chiude il cerchio di sei stagioni",
+      "summary": "Kevin Feige ha parlato della terza stagione di «Daredevil: Born Again» in un'intervista con New Rockstars. Secondo il presidente dei Marvel Studios, i nuovi episodi rappresentano il compimento di un lungo percorso: «La terza stagione di Daredevil ripaga quelle che sono essenzialmente sei stagioni di grande televisione, con questi grandi attori che interpretano questi personaggi», ha dichiarato.",
+      "category": "Serie TV",
+      "kind": "Notizia",
+      "project": "Daredevil: Born Again",
+      "spoiler": false,
+      "embed": {
+        "provider": "photo",
+        "url": "https://pbs.twimg.com/media/HZmklrXb0AArdFn?format=jpg&name=large",
+        "credit": "Foto: via social · fonte citata: NewRockstars"
+      }
+    },
     {
       "id": "da864275435a3118",
       "date": "2026-12-16T03:30:00+00:00",
