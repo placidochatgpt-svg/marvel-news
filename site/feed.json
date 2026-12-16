@@ -1,7 +1,26 @@
 {
   "schema": "marvel-news-published-v1",
-  "exported_at": "2026-12-16T20:50:25+00:00",
+  "exported_at": "2026-12-16T21:19:05+00:00",
   "items": [
+    {
+      "id": "94e01fdbd5706461",
+      "date": "2026-12-16T21:06:58+00:00",
+      "source": "Redazione",
+      "source_url": "",
+      "featured": false,
+      "breaking": false,
+      "title": "«Avengers: Doomsday» scende al 45% su Rotten Tomatoes: è il film MCU peggio valutato di sempre",
+      "summary": "Il punteggio della critica di «Avengers: Doomsday» su Rotten Tomatoes è sceso al 45%, calcolato su 163 recensioni. Con questo risultato il nuovo film dei fratelli Russo diventa il titolo del Marvel Cinematic Universe con la valutazione più bassa di sempre, sotto «Captain America: Brave New World» (46%) ed «Eternals» (48%). Il film arriva nelle sale il 18 dicembre.",
+      "category": "Film",
+      "kind": "Aggiornamento",
+      "project": "Avengers: Doomsday",
+      "spoiler": false,
+      "embed": {
+        "provider": "photo",
+        "url": "https://pbs.twimg.com/media/HZsIOt9boAAlBUi?format=jpg&name=large",
+        "credit": "Foto: via social"
+      }
+    },
     {
       "id": "7dd51fc1f1960d5d",
       "date": "2026-12-16T20:39:57+00:00",
