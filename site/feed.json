@@ -1,7 +1,45 @@
 {
   "schema": "marvel-news-published-v1",
-  "exported_at": "2026-12-16T00:13:46+00:00",
+  "exported_at": "2026-12-16T01:28:46+00:00",
   "items": [
+    {
+      "id": "d89f043aadeae9da",
+      "date": "2026-12-16T01:08:53+00:00",
+      "source": "9to5marvel.com",
+      "source_url": "https://www.9to5marvel.com/avengers-doomsday-post-credits-scene",
+      "featured": false,
+      "breaking": false,
+      "title": "«Avengers: Doomsday» avrà una sola scena post-credits, visibile solo nelle proiezioni Infinity Vision",
+      "summary": "Chi vuole vedere la scena dopo i titoli di coda di «Avengers: Doomsday» dovrà scegliere una sala Infinity Vision. Secondo quanto riportato dall'insider Daniel Richtman e ripreso da 9to5marvel, il film ha un'unica scena post-credits, presente soltanto nella versione Infinity Vision; quella standard si chiuderebbe invece con il tributo a Patrick Stewart e una schermata di testo. A sostegno dell'indiscrezione c'è la durata: secondo Omelete la versione Infinity Vision dura 79 secondi in più di quella normale.",
+      "category": "Film",
+      "kind": "Rumor",
+      "project": "Avengers: Doomsday",
+      "spoiler": false,
+      "embed": {
+        "provider": "photo",
+        "url": "https://pbs.twimg.com/media/HZn2AxXbIAADadq?format=jpg&name=large",
+        "credit": "Foto: via social"
+      }
+    },
+    {
+      "id": "e25f77e407f331eb",
+      "date": "2026-12-16T01:00:03+00:00",
+      "source": "Redazione",
+      "source_url": "",
+      "featured": false,
+      "breaking": false,
+      "title": "Kevin Feige: il pubblico ha accettato «molto in fretta» Robert Downey Jr. nei panni di Doctor Doom",
+      "summary": "Secondo Kevin Feige, i fan hanno fatto proprio molto rapidamente il ritorno di Robert Downey Jr. nel ruolo di Victor von Doom. Intervistato da New Rockstars, il presidente dei Marvel Studios ha dichiarato: «Molto in fretta, già dal nostro primo trailer, l'accettazione del concetto \"questo è Doom\" è stata ottima». Una risposta alle perplessità nate dalla scelta di affidare il villain di «Avengers: Doomsday» all'ex interprete di Iron Man.",
+      "category": "Film",
+      "kind": "Notizia",
+      "project": "Avengers: Doomsday",
+      "spoiler": false,
+      "embed": {
+        "provider": "photo",
+        "url": "https://pbs.twimg.com/media/HZmg5bEboAAuSzc?format=jpg&name=large",
+        "credit": "Foto: via social · fonte citata: NewRockstars"
+      }
+    },
     {
       "id": "3ac7ee27428f1129",
       "date": "2026-12-16T00:10:14+00:00",
