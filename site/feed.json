@@ -1,7 +1,26 @@
 {
   "schema": "marvel-news-published-v1",
-  "exported_at": "2026-12-16T04:14:34+00:00",
+  "exported_at": "2026-12-16T04:36:57+00:00",
   "items": [
+    {
+      "id": "b39f7ed5ccf11896",
+      "date": "2026-12-16T04:30:00+00:00",
+      "source": "Redazione",
+      "source_url": "",
+      "featured": false,
+      "breaking": false,
+      "title": "Steven Soderbergh aiutò i fratelli Russo a ottenere «Captain America: The Winter Soldier»",
+      "summary": "Dietro il debutto di Joe e Anthony Russo nel Marvel Cinematic Universe c'è anche Steven Soderbergh. Secondo un lungo ritratto dei registi pubblicato da Vanity Fair, Soderbergh parlò con Kevin Feige per raccomandare i due fratelli per «Captain America: The Winter Soldier» e poi telefonò a Joe con una richiesta scherzosa: «Se va bene, mi devi una macchina». Il film fu un successo e aprì ai Russo la strada verso «Civil War» e i successivi «Avengers».",
+      "category": "Film",
+      "kind": "Notizia",
+      "project": "Captain America: The Winter Soldier",
+      "spoiler": false,
+      "embed": {
+        "provider": "photo",
+        "url": "https://pbs.twimg.com/media/HZmlnWibAAA1Mz8?format=jpg&name=large",
+        "credit": "Foto: via social · fonte citata: VanityFair"
+      }
+    },
     {
       "id": "953c32a15ffd97c6",
       "date": "2026-12-16T04:00:01+00:00",
