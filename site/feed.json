@@ -1,7 +1,26 @@
 {
   "schema": "marvel-news-published-v1",
-  "exported_at": "2026-12-16T04:36:57+00:00",
+  "exported_at": "2026-12-16T05:00:25+00:00",
   "items": [
+    {
+      "id": "beb299da3aca32a7",
+      "date": "2026-12-16T04:53:22+00:00",
+      "source": "Redazione",
+      "source_url": "",
+      "featured": false,
+      "breaking": false,
+      "title": "«Avengers: Doomsday», la recensione di 3CFilms: tanto fan service ma problemi evidenti",
+      "summary": "Arriva anche il giudizio di 3CFilms su «Avengers: Doomsday». Secondo il critico, il film offre molti combattimenti divertenti, interazioni tra i personaggi e fan service, che però non riesce a nascondere i grossi problemi della pellicola: gran parte del racconto appare forzata e priva di peso. Nel complesso, 3CFilms dice di essersi divertito abbastanza, ma di uscire dalla visione ancora combattuto.",
+      "category": "Film",
+      "kind": "Notizia",
+      "project": "Avengers: Doomsday",
+      "spoiler": false,
+      "embed": {
+        "provider": "photo",
+        "url": "https://pbs.twimg.com/media/HZopZT0aMAAjGum?format=jpg&name=large",
+        "credit": "Foto: via social"
+      }
+    },
     {
       "id": "b39f7ed5ccf11896",
       "date": "2026-12-16T04:30:00+00:00",
