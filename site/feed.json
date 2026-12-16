@@ -1,7 +1,26 @@
 {
   "schema": "marvel-news-published-v1",
-  "exported_at": "2026-12-16T02:48:31+00:00",
+  "exported_at": "2026-12-16T03:06:21+00:00",
   "items": [
+    {
+      "id": "8a119309e9526d5e",
+      "date": "2026-12-16T03:00:02+00:00",
+      "source": "Redazione",
+      "source_url": "",
+      "featured": false,
+      "breaking": false,
+      "title": "Kevin Feige svela il mistero di Hulk nel Wakanda nel trailer di «Avengers: Infinity War»",
+      "summary": "Kevin Feige ha spiegato una delle inquadrature più discusse del trailer di «Avengers: Infinity War», quella in cui Hulk corre insieme agli eroi nel Wakanda pur non comparendo in quella forma nella scena del film. Parlando con il giornalista Brandon Davis, il presidente dei Marvel Studios ha dichiarato: «Volevamo un'inquadratura di gruppo per il trailer, così li abbiamo aggiunti lì».",
+      "category": "Film",
+      "kind": "Notizia",
+      "project": "Avengers: Infinity War",
+      "spoiler": false,
+      "embed": {
+        "provider": "photo",
+        "url": "https://pbs.twimg.com/media/HZmj0A_bQAErmSo?format=jpg&name=large",
+        "credit": "Foto: via social · fonte citata: BrandonDavisBD"
+      }
+    },
     {
       "id": "b5e6878add6bea88",
       "date": "2026-12-16T02:30:01+00:00",
