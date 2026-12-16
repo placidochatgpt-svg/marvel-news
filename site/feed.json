@@ -1,7 +1,26 @@
 {
   "schema": "marvel-news-published-v1",
-  "exported_at": "2026-12-16T09:36:32+00:00",
+  "exported_at": "2026-12-16T15:06:57+00:00",
   "items": [
+    {
+      "id": "1fa58af08ac5352f",
+      "date": "2026-12-16T15:04:45+00:00",
+      "source": "The Hollywood Reporter",
+      "source_url": "https://www.hollywoodreporter.com/movies/movie-news/imax-screens-release-dates-studios-2027-1236774823",
+      "featured": false,
+      "breaking": false,
+      "title": "«Avengers: Secret Wars» avrà l'esclusiva IMAX dal 17 dicembre 2027",
+      "summary": "«Avengers: Secret Wars», il seguito di «Avengers: Doomsday», uscirà il 17 dicembre 2027 con l'esclusiva delle sale IMAX. Secondo The Hollywood Reporter, Disney ha più film con finestre IMAX il prossimo anno e il nuovo capitolo degli Avengers è tra questi. Al momento il film è destinato a sfidare nello stesso periodo «The Lord of the Rings: The Hunt for Gollum» di Warner Bros., ma questa volta l'esclusiva IMAX sarà di Disney e non di Warner. Secondo la testata, a Hollywood ci si chiede se Warner sposterà «Gollum» dalla finestra natalizia.",
+      "category": "Film",
+      "kind": "Notizia",
+      "project": "Avengers: Secret Wars",
+      "spoiler": false,
+      "embed": {
+        "provider": "photo",
+        "url": "https://pbs.twimg.com/media/HZq1VEMbQAAgKg4?format=jpg&name=large",
+        "credit": "Foto: via social · fonte citata: THR"
+      }
+    },
     {
       "id": "bb4eabfcd8d7cdc8",
       "date": "2026-12-16T09:21:37+00:00",
