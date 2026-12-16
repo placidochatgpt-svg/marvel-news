@@ -1,7 +1,26 @@
 {
   "schema": "marvel-news-published-v1",
-  "exported_at": "2026-12-16T00:04:20+00:00",
+  "exported_at": "2026-12-16T00:13:46+00:00",
   "items": [
+    {
+      "id": "3ac7ee27428f1129",
+      "date": "2026-12-16T00:10:14+00:00",
+      "source": "Redazione",
+      "source_url": "",
+      "featured": false,
+      "breaking": false,
+      "title": "Avengers a confronto su Rotten Tomatoes: «Doomsday» ultimo della saga con il 51%",
+      "summary": "Il confronto con i capitoli precedenti certifica il passo indietro di «Avengers: Doomsday» presso la critica. Su Rotten Tomatoes «Avengers: Endgame» guida la saga con il 94%, seguito da «The Avengers» (91%), «Avengers: Infinity War» (85%) e «Avengers: Age of Ultron» (75%), mentre il nuovo film dei fratelli Russo si ferma per ora al 51%, staccato di oltre venti punti dal penultimo della serie.",
+      "category": "Film",
+      "kind": "Notizia",
+      "project": "Avengers: Doomsday",
+      "spoiler": false,
+      "embed": {
+        "provider": "photo",
+        "url": "https://pbs.twimg.com/media/HZnol_BbkAAqGJ-?format=jpg&name=large",
+        "credit": "Foto: via social"
+      }
+    },
     {
       "id": "341299fcbdd23ad1",
       "date": "2026-12-16T00:02:36+00:00",
