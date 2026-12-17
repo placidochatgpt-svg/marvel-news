@@ -1,7 +1,26 @@
 {
   "schema": "marvel-news-published-v1",
-  "exported_at": "2026-12-16T21:19:05+00:00",
+  "exported_at": "2026-12-17T04:48:36+00:00",
   "items": [
+    {
+      "id": "71ec98c6b4b9f7c2",
+      "date": "2026-12-17T04:29:10+00:00",
+      "source": "Redazione",
+      "source_url": "",
+      "featured": false,
+      "breaking": false,
+      "title": "«Avengers: Doomsday» supera già i 600 milioni di dollari al box office mondiale",
+      "summary": "«Avengers: Doomsday» ha già oltrepassato quota 600 milioni di dollari d'incasso a livello mondiale. Il nuovo kolossal dei Marvel Studios diretto dai fratelli Russo, primo dei due capitoli che chiuderanno la Saga del Multiverso, raggiunge il traguardo nei giorni del suo debutto internazionale, confermando le attese di un esordio da record.",
+      "category": "Film",
+      "kind": "Notizia",
+      "project": "Avengers: Doomsday",
+      "spoiler": false,
+      "embed": {
+        "provider": "photo",
+        "url": "https://pbs.twimg.com/media/HZttdKob0AARuFQ?format=jpg&name=large",
+        "credit": "Foto: via social"
+      }
+    },
     {
       "id": "94e01fdbd5706461",
       "date": "2026-12-16T21:06:58+00:00",
