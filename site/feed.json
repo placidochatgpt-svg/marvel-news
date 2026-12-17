@@ -1,7 +1,26 @@
 {
   "schema": "marvel-news-published-v1",
-  "exported_at": "2026-12-17T15:33:11+00:00",
+  "exported_at": "2026-12-17T16:34:01+00:00",
   "items": [
+    {
+      "id": "13416224c47b57d5",
+      "date": "2026-12-17T16:30:25+00:00",
+      "source": "Redazione",
+      "source_url": "",
+      "featured": false,
+      "breaking": false,
+      "title": "Avengers: Doomsday, oltre un milione di richieste di rimborso dei biglietti solo in Cina",
+      "summary": "Alla vigilia dell'uscita nelle sale, «Avengers: Doomsday» si trova a fare i conti con milioni di richieste di rimborso dei biglietti in tutto il mondo, secondo quanto riportato. Il dato più eclatante arriva dalla Cina, dove nel giro di poche ore sarebbero state presentate più di un milione di richieste di rimborso per le prevendite del nuovo film dei Marvel Studios.",
+      "category": "Film",
+      "kind": "Notizia",
+      "project": "Avengers: Doomsday",
+      "spoiler": false,
+      "embed": {
+        "provider": "photo",
+        "url": "https://pbs.twimg.com/media/HZwShTfbIAED2BS?format=jpg&name=large",
+        "credit": "Foto: via social"
+      }
+    },
     {
       "id": "bad6b1e4abc856b7",
       "date": "2026-12-17T15:24:35+00:00",
