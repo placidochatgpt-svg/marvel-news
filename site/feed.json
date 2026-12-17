@@ -1,7 +1,26 @@
 {
   "schema": "marvel-news-published-v1",
-  "exported_at": "2026-12-17T13:45:28+00:00",
+  "exported_at": "2026-12-17T15:33:11+00:00",
   "items": [
+    {
+      "id": "bad6b1e4abc856b7",
+      "date": "2026-12-17T15:24:35+00:00",
+      "source": "Redazione",
+      "source_url": "",
+      "featured": false,
+      "breaking": false,
+      "title": "Avengers: Doomsday, ecco gli scatti del servizio fotografico dedicato al cast",
+      "summary": "A poche ore dall'uscita nelle sale di «Avengers: Doomsday», arrivano nuove immagini dal servizio fotografico realizzato con il cast del film. Gli scatti, otto in tutto, ritraggono gli interpreti del nuovo kolossal dei Marvel Studios in posa per la campagna promozionale che ha accompagnato il tour mondiale di presentazione della pellicola, diretta dai fratelli Russo.",
+      "category": "Film",
+      "kind": "Notizia",
+      "project": "Avengers: Doomsday",
+      "spoiler": false,
+      "embed": {
+        "provider": "photo",
+        "url": "https://pbs.twimg.com/media/HZwDYzObwAA1Ark?format=jpg&name=large",
+        "credit": "Foto: via social"
+      }
+    },
     {
       "id": "1342f281c2943590",
       "date": "2026-12-17T13:36:22+00:00",
