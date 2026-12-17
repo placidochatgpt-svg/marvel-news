@@ -1,7 +1,45 @@
 {
   "schema": "marvel-news-published-v1",
-  "exported_at": "2026-12-17T05:19:58+00:00",
+  "exported_at": "2026-12-17T13:45:28+00:00",
   "items": [
+    {
+      "id": "1342f281c2943590",
+      "date": "2026-12-17T13:36:22+00:00",
+      "source": "geektyrant.com",
+      "source_url": "https://geektyrant.com/news/avengers-secret-wars-could-end-the-mcu-as-we-know-it-as-kevin-feige-teases-a-streamlined-marvel-universe",
+      "featured": false,
+      "breaking": false,
+      "title": "Kevin Feige: dopo «Avengers: Secret Wars» un universo Marvel più snello, ma le emozioni restano",
+      "summary": "Kevin Feige guarda oltre «Avengers: Secret Wars». Intervistato da New Rockstars, il presidente dei Marvel Studios ha assicurato che il passato del MCU non verrà cancellato: «Anche con lo stato dell'universo dopo Secret Wars, le emozioni che il pubblico ha provato guardando tutti i nostri film vanno avanti». Feige ha poi scherzato sullo slogan dei fumetti «All-New, All-Different», parlando di un meno accattivante «Some-New, Some-Different» per descrivere il passaggio a «un universo semplificato». Per il 2028 sono già annunciati X-Men, Ghost Rider con Ryan Gosling e Black Panther 3 di Ryan Coogler.",
+      "category": "Film",
+      "kind": "Notizia",
+      "project": "Avengers: Secret Wars",
+      "spoiler": false,
+      "embed": {
+        "provider": "photo",
+        "url": "https://pbs.twimg.com/media/HZvqsLEaoAA4BVp?format=jpg&name=large",
+        "credit": "Foto: via social · fonte citata: NewRockstars"
+      }
+    },
+    {
+      "id": "31d4b39d61966b39",
+      "date": "2026-12-17T13:20:55+00:00",
+      "source": "thedirect.com",
+      "source_url": "https://thedirect.com/article/channing-tatum-gambit-movie-shang-chi-2",
+      "featured": false,
+      "breaking": false,
+      "title": "Channing Tatum spera ancora nel film su Gambit: «Prego che succeda» dopo Avengers: Doomsday",
+      "summary": "Channing Tatum non ha smesso di sognare un film tutto dedicato a Gambit. In un'intervista congiunta con Simu Liu per Kino TV, ripresa da The Direct, l'attore ha risposto alla domanda su un possibile ritorno del mutante in un progetto solista: «Dalla tua bocca alle orecchie di Dio. Lo spero, spero e prego. Ma vedremo come andrà questo, immagino», ha dichiarato, lasciando intendere che molto dipenderà dall'accoglienza di «Avengers: Doomsday». Tatum aveva legato il proprio nome al personaggio oltre dieci anni fa, prima che il film solista venisse cancellato.",
+      "category": "Film",
+      "kind": "Notizia",
+      "project": "Gambit",
+      "spoiler": false,
+      "embed": {
+        "provider": "photo",
+        "url": "https://pbs.twimg.com/media/HZvnJ94bEAEXNB1?format=jpg&name=large",
+        "credit": "Foto: via social"
+      }
+    },
     {
       "id": "4540d0ff2536e1c5",
       "date": "2026-12-17T05:11:54+00:00",
