@@ -1,7 +1,26 @@
 {
   "schema": "marvel-news-published-v1",
-  "exported_at": "2026-12-17T16:34:01+00:00",
+  "exported_at": "2026-12-17T19:13:26+00:00",
   "items": [
+    {
+      "id": "08d10f7c8e189bba",
+      "date": "2026-12-17T19:00:47+00:00",
+      "source": "thedirect.com",
+      "source_url": "https://thedirect.com/article/agents-of-shield-ming-na-wen-marvel-zodiac-spy-series",
+      "featured": false,
+      "breaking": false,
+      "title": "Ming-Na Wen apre a un ritorno come Melinda May nella serie Marvel «Zodiac»",
+      "summary": "Ming-Na Wen non esclude di tornare nei panni dell'agente Melinda May di «Agents of S.H.I.E.L.D.» nella nuova serie spionistica Marvel «Zodiac», attesa su Disney+ nel 2028. In un'intervista esclusiva a The Direct, l'attrice ha dichiarato: «Mi manca moltissimo essere l'agente May. Non mi dispiacerebbe rimettere il mio piccolo gilet di pelle. Vedremo, mai dire mai», precisando però che al momento non c'è nulla in programma. Wen ha aggiunto che le piacerebbe vedere May interagire con altri agenti S.H.I.E.L.D. già apparsi nel MCU, citando la Natasha Romanoff di Scarlett Johansson.",
+      "category": "Serie TV",
+      "kind": "Notizia",
+      "project": "Zodiac",
+      "spoiler": false,
+      "embed": {
+        "provider": "photo",
+        "url": "https://pbs.twimg.com/media/HZw08bjacAA6-Ig?format=jpg&name=large",
+        "credit": "Foto: via social · fonte citata: TheDirect"
+      }
+    },
     {
       "id": "13416224c47b57d5",
       "date": "2026-12-17T16:30:25+00:00",
