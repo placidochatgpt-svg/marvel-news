@@ -1,7 +1,26 @@
 {
   "schema": "marvel-news-published-v1",
-  "exported_at": "2026-12-17T19:13:26+00:00",
+  "exported_at": "2026-12-17T20:00:30+00:00",
   "items": [
+    {
+      "id": "6bdfb0aa06d61b73",
+      "date": "2026-12-17T19:55:24+00:00",
+      "source": "Variety",
+      "source_url": "https://variety.com/2026/film/box-office/avengers-doomsday-box-office-100-million-internationally-opening-day-1236978251",
+      "featured": false,
+      "breaking": false,
+      "title": "«Avengers: Doomsday» incassa 101,3 milioni di dollari all'estero nel primo giorno",
+      "summary": "Esordio da record per «Avengers: Doomsday» fuori dagli Stati Uniti: secondo Variety, il film dei fratelli Russo ha incassato 101,3 milioni di dollari nel giorno d'uscita in 28 mercati internazionali, tra cui l'Italia. In testa c'è la Cina con 39,1 milioni, seguita da Regno Unito (15,4 milioni), Germania (5,6 milioni) e Corea del Sud (5,4 milioni). Le stime indicano un debutto tra 400 e 425 milioni in Nord America e di almeno 500 milioni all'estero, per un totale globale oltre i 900 milioni: sarebbe il primo film a superare i 400 milioni in un solo weekend negli Stati Uniti.",
+      "category": "Film",
+      "kind": "Notizia",
+      "project": "Avengers: Doomsday",
+      "spoiler": false,
+      "embed": {
+        "provider": "photo",
+        "url": "https://pbs.twimg.com/media/HZxBcL1aMAA2xIT?format=jpg&name=large",
+        "credit": "Foto: via social · fonte citata: Variety"
+      }
+    },
     {
       "id": "08d10f7c8e189bba",
       "date": "2026-12-17T19:00:47+00:00",
